@@ -1,0 +1,12 @@
+@font-face { font-family: L; font-weight: 300; src: url(/phong/may-light.woff) format("woff"); }
+@font-face { font-family: L; font-weight: 400; src: url(/phong/may-regular.woff) format("woff"); }
+@font-face { font-family: L; font-weight: 500 700; src: url(/phong/may-medium.woff) format("woff"); }
+html { height: 100%; } .dm body { margin: 0; height: 100%; } .dm body { display: flex; flex-direction: column; background: #0a0c0f; color: #f2f4f7; font: 400 16px/1.4 L, system-ui, sans-serif; overflow: hidden; }
+#thanh { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 8px 14px; background: #14181e; border-bottom: 1px solid #2a303a; font: 400 15px/1.3 L, system-ui, sans-serif; color: #f2f4f7; } #thanh p { margin: 0; color: #a3aebd; }
+#thanh .ve { min-height: 44px; display: inline-flex; align-items: center; padding: 0 14px; border-radius: 12px; border: 1px solid #5a626e; color: inherit; text-decoration: none; } .nhung #thanh .ve { display: none; }
+#thanh .nhom { display: flex; gap: 4px; } #thanh button, #thanh select { font: inherit; min-height: 44px; padding: 0 14px; border-radius: 12px; border: 1px solid #3a424f; background: #1a1e25; color: #f2f4f7; cursor: pointer; } #thanh button[aria-pressed=true] { background: #ffb547; border-color: #ffb547; color: #1a1206; } #thanh label { display: flex; align-items: center; gap: 8px; color: #a3aebd; } #thanh input[type=range] { width: 150px; height: 44px; accent-color: #ffb547; }
+#thanh :focus-visible { outline: 3px solid #ffb547; outline-offset: 2px; }
+.dm #khung { flex: 1; min-height: 0; position: relative; overflow: hidden; } .dm #scr, .dm #khung > canvas { position: absolute; left: 0; top: 0; transform-origin: 0 0; } .dm #khung > canvas { width: 1280px; height: 720px; }
+.chup #thanh, .nhung.dha #thanh, .chup .hass { display: none; } .dha body { height: 100%; display: flex; flex-direction: column; overflow: hidden; } .dha #khung { flex: 1; min-height: 0; position: relative; } .dha .vo { position: absolute; }
+.xoay { display: none; margin: 0; padding: 16px; color: #a3aebd; }
+@media (orientation: portrait) and (max-width: 40rem) { .dm #khung { flex: none; aspect-ratio: 16 / 9; } .dm .xoay { display: block; } }

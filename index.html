@@ -1,2 +1,155 @@
 <!doctype html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Lumio</title></head><body><p>Trang giới thiệu Lumio sắp mở.</p></body></html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self' blob:; font-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types lumio">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Màn hình điều khiển nhà thông minh Home Assistant | Lumio</title>
+<meta name="description" content="Lumio biến máy Sunmi V1s và P1 (4G) thành màn hình điều khiển nhà thông minh gắn tường cho Home Assistant. Thử giao diện ngay trên trang, có tiếng Việt.">
+<link rel="canonical" href="https://lumio.felixnguyen.tech/">
+<link rel="alternate" hreflang="vi" href="https://lumio.felixnguyen.tech/">
+<link rel="alternate" hreflang="en" href="https://lumio.felixnguyen.tech/en/">
+<link rel="alternate" hreflang="x-default" href="https://lumio.felixnguyen.tech/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lumio">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Cả ngôi nhà, ngay trên tường">
+<meta property="og:description" content="Màn hình điều khiển nhà thông minh gắn tường cho Home Assistant. Thử giao diện ngay trên trang.">
+<meta property="og:url" content="https://lumio.felixnguyen.tech/">
+<meta property="og:image" content="https://lumio.felixnguyen.tech/anh/chia-se-vi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Màn Lumio gắn tường đang hiện các ô đèn, điều hòa, rèm cửa">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0e1014" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f4f1">
+<link rel="icon" href="/anh/mark.svg" type="image/svg+xml">
+<link rel="preload" href="/phong/lumio-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/phong/lumio-medium.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/site.css?v=7f0d42ea">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "WebSite", "@id": "https://lumio.felixnguyen.tech/#web", "url": "https://lumio.felixnguyen.tech/", "name": "Lumio", "inLanguage": ["vi", "en"], "publisher": {"@id": "https://lumio.felixnguyen.tech/#felix"}}, {"@type": "SoftwareApplication", "@id": "https://lumio.felixnguyen.tech/#lumio", "name": "Lumio", "url": "https://lumio.felixnguyen.tech/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Android 6 (Sunmi V1s, Sunmi P1 4G)", "inLanguage": ["vi", "en"], "description": "Màn hình điều khiển nhà thông minh gắn tường cho Home Assistant", "image": "https://lumio.felixnguyen.tech/anh/chia-se-vi.jpg", "author": {"@id": "https://lumio.felixnguyen.tech/#felix"}}, {"@type": "FAQPage", "@id": "https://lumio.felixnguyen.tech/#hoi", "inLanguage": "vi", "mainEntity": [{"@type": "Question", "name": "Lumio có phải của Sunmi không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Lumio là dự án độc lập. Sunmi là hãng làm ra phần cứng."}}, {"@type": "Question", "name": "Có cần máy chủ Home Assistant không?", "acceptedAnswer": {"@type": "Answer", "text": "Có. Lumio là màn hình cho Home Assistant đang chạy trong nhà bạn, bản 2026.11 trở lên. Máy và Home Assistant ở cùng mạng trong nhà."}}, {"@type": "Question", "name": "Máy tính bảng khác có cài được không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Lumio chỉ có bản cho Sunmi V1s và Sunmi P1 (4G). Đừng cài lên máy khác, kể cả máy Sunmi đời khác."}}, {"@type": "Question", "name": "Cắm điện suốt, chạy không cần pin được không?", "acceptedAnswer": {"@type": "Answer", "text": "Tùy đời máy. V1s Ver 2 không gắn pin thì phải giữ cảm biến nhiệt của pin ở giắc pin; để hở chân đó, máy đo thử mất kết nối sau khoảng 5 phút. V1s Ver 1 chưa được đo, nên đừng tháo pin. P1 (4G) đang tắt mà không có pin thì không bật lên được. Chưa rõ thì hỏi ở felixnguyen.tech trước khi tháo pin."}}, {"@type": "Question", "name": "Người trong nhà có lỡ tay thoát ra ngoài không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Lumio là màn chính duy nhất trên máy, thanh hệ thống được ẩn, còn Cài đặt có mã PIN."}}, {"@type": "Question", "name": "Máy in và đầu quét mã của máy còn dùng được không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Bản Lumio gỡ phần mềm máy in, quét mã, NFC và thanh toán của máy gốc."}}]}]}</script>
+<script src="/site.js?v=ac236558" defer></script>
+<script src="/vo.js?v=a1cc736b" defer></script>
+</head>
+<body>
+<a class="nhay" href="#chinh">Tới nội dung chính</a>
+<header class="dau">
+ <a class="logo" href="/"><img src="/anh/mark.svg" alt="" width="34" height="36"><img src="/anh/wordmark.svg" alt="Lumio" width="140" height="30"></a>
+ <nav aria-label="Trong trang"><a href="#thu">Chạm thử</a><a href="#vo">Vỏ máy</a><a href="#cai">Cách cài</a><a href="#hoi">Hỏi đáp</a></nav>
+ <a class="tieng" href="/en/" hreflang="en" lang="en">English</a>
+</header>
+<main id="chinh">
+
+<section class="mo">
+ <div class="loi">
+  <h1>Màn hình điều khiển cả ngôi nhà, ngay trên tường</h1>
+  <p>Lumio biến máy Sunmi V1s và P1 (4G) thành màn hình điều khiển nhà thông minh cho Home Assistant. Đi ngang qua, chạm một lần, đèn sáng.</p>
+  <p class="hang"><a class="nut" href="#thu">Chạm thử giao diện</a><a class="nut vienn" href="#cai">Xem cách cài</a></p>
+ </div>
+ <figure class="may">
+  <input class="an" type="checkbox" id="den" aria-label="Xem màn đèn trần">
+  <div class="vien"><div class="kinh">
+   <img class="nha" src="/anh/nha-vi.jpg" width="960" height="540" fetchpriority="high" alt="Màn chính của Lumio: đồng hồ và các ô đèn trần, điều hòa, rèm cửa, tivi, quạt, ổ cắm">
+   <img class="den" src="/anh/den-vi.jpg" width="960" height="540" alt="Màn đèn trần: đang sáng 80%, thanh kéo độ sáng và bốn mức sẵn">
+   <label for="den" class="cham toi"></label><label for="den" class="cham ve"></label>
+  </div></div>
+  <figcaption><span class="c1">Chạm thử ô Đèn trần. Đây là nhà mẫu.</span><span class="c2">Chạm mũi tên để về màn chính.</span></figcaption>
+ </figure>
+ <svg class="xom" viewBox="0 0 1440 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><path id="n" d="M9.79 20.99H5.36A1.92 1.92 0 0 1 3.45 19.08V12.01A1.77 1.77 0 0 1 3.99 10.74L12 3L20.01 10.74A1.77 1.77 0 0 1 20.55 12.01V19.08A1.92 1.92 0 0 1 18.64 20.99H14.21"/></defs><g transform="translate(31 50) scale(0.75)"><use class="toi0" href="#n"/><g class="s s7"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(66 40) scale(0.64)"><use class="toi0" href="#n"/><g class="s s7"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(133 42) scale(0.76)"><use class="toi0" href="#n"/><g class="s s6"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(177 46) scale(0.79)"><use class="toi0" href="#n"/><g class="s s6"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(231 41) scale(0.79)"><use class="toi0" href="#n"/><g class="s s5"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(296 51) scale(0.63)"><use class="toi0" href="#n"/><g class="s s5"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(349 49) scale(0.79)"><use class="toi0" href="#n"/><g class="s s4"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(419 48) scale(0.78)"><use class="toi0" href="#n"/><g class="s s4"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(457 48) scale(0.70)"><use class="toi0" href="#n"/><g class="s s4"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(523 44) scale(0.79)"><use class="toi0" href="#n"/><g class="s s3"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(562 50) scale(0.74)"><use class="toi0" href="#n"/><g class="s s3"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(693 40) scale(0.75)"><use class="toi0" href="#n"/><g class="s s2"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(729 37) scale(0.78)"><use class="toi0" href="#n"/><g class="s s1"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(795 50) scale(0.67)"><use class="toi0" href="#n"/><g class="s s1"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(857 48) scale(0.74)"><use class="toi0" href="#n"/><g class="s s1"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(917 42) scale(0.75)"><use class="toi0" href="#n"/><g class="s s0"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(960 46) scale(0.77)"><use class="toi0" href="#n"/><g class="s s0"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(1015 46) scale(0.64)"><use class="toi0" href="#n"/><g class="s s0"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(1073 42) scale(0.68)"><use class="toi0" href="#n"/><g class="s s1"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(1134 43) scale(0.65)"><use class="toi0" href="#n"/><g class="s s1"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(1336 39) scale(0.75)"><use class="toi0" href="#n"/><g class="s s3"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(27 81) scale(1.03)"><use class="toi0" href="#n"/><g class="s s7"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(94 88) scale(1.02)"><use class="toi0" href="#n"/><g class="s s7"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(175 85) scale(1.07)"><use class="toi0" href="#n"/><g class="s s6"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(224 84) scale(0.89)"><use class="toi0" href="#n"/><g class="s s5"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(307 83) scale(0.99)"><use class="toi0" href="#n"/><g class="s s5"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(364 84) scale(1.00)"><use class="toi0" href="#n"/><g class="s s4"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(423 82) scale(0.89)"><use class="toi0" href="#n"/><g class="s s4"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(578 82) scale(1.04)"><use class="toi0" href="#n"/><g class="s s3"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(622 90) scale(1.04)"><use class="toi0" href="#n"/><g class="s s3"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(762 87) scale(1.05)"><use class="toi0" href="#n"/><g class="s s2"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(846 84) scale(1.02)"><use class="toi0" href="#n"/><g class="s s1"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(929 80) scale(1.06)"><use class="toi0" href="#n"/><g class="s s1"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(982 82) scale(0.97)"><use class="toi0" href="#n"/><g class="s s1"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(1037 77) scale(0.99)"><use class="toi0" href="#n"/><g class="s s1"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(1118 89) scale(1.01)"><use class="toi0" href="#n"/><g class="s s2"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(1180 87) scale(0.87)"><use class="toi0" href="#n"/><g class="s s2"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(1267 84) scale(0.87)"><use class="toi0" href="#n"/><g class="s s2"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(1398 90) scale(1.02)"><use class="toi0" href="#n"/><g class="s s3"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(25 136) scale(1.36)"><use class="toi0" href="#n"/><g class="s s7"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(132 140) scale(1.35)"><use class="toi0" href="#n"/><g class="s s6"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(211 127) scale(1.37)"><use class="toi0" href="#n"/><g class="s s6"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(284 140) scale(1.35)"><use class="toi0" href="#n"/><g class="s s5"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(371 134) scale(1.26)"><use class="toi0" href="#n"/><g class="s s5"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(462 137) scale(1.42)"><use class="toi0" href="#n"/><g class="s s4"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(584 128) scale(1.33)"><use class="toi0" href="#n"/><g class="s s3"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(663 138) scale(1.24)"><use class="toi0" href="#n"/><g class="s s3"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(772 134) scale(1.23)"><use class="toi0" href="#n"/><g class="s s2"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(857 136) scale(1.30)"><use class="toi0" href="#n"/><g class="s s2"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(949 133) scale(1.43)"><use class="toi0" href="#n"/><g class="s s2"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(1040 135) scale(1.37)"><use class="toi0" href="#n"/><g class="s s2"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(1100 136) scale(1.23)"><use class="toi0" href="#n"/><g class="s s2"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(1198 138) scale(1.26)"><use class="toi0" href="#n"/><g class="s s3"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(1285 135) scale(1.34)"><use class="toi0" href="#n"/><g class="s s3"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g><g transform="translate(1368 132) scale(1.39)"><use class="toi0" href="#n"/><g class="s s4"><use href="#n"/><circle cx="12" cy="14.6" r="2.6"/></g></g></svg>
+</section>
+
+<section class="thu" id="thu" aria-labelledby="t-thu">
+ <h2 id="t-thu">Chạm thử trước khi cài</h2>
+ <p class="gt">Bốn bản mô phỏng chạy ngay trong trình duyệt, dùng dữ liệu mẫu, không nối tới nhà của ai.</p>
+ <div class="thukhung" data-chay="Bản mô phỏng" data-xem="Ảnh xem trước"><img src="/anh/thu-man-hinh-vi.jpg" width="960" height="540" loading="lazy" alt="Ảnh xem trước: Màn trên tường"><a class="nut" href="/demo/man-hinh/?l=vi">Chạy bản mô phỏng</a></div>
+ <ul class="thuds">
+  <li><a href="/demo/man-hinh/?l=vi" data-anh="man-hinh"><b>Màn trên tường</b><span>Bảng nhà, màn đèn, và kho giao diện với ba theme. Thử một theme rồi trả lại như cũ.</span></a></li>
+  <li><a href="/demo/the-thiet-bi/?l=vi" data-anh="the-thiet-bi"><b>Thẻ thiết bị</b><span>Đèn, quạt, điều hòa, máy lọc không khí. Ba kiểu vẽ, chạm và kéo được.</span></a></li>
+  <li><a href="/demo/nang-luong/?l=vi" data-anh="nang-luong"><b>Năng lượng</b><span>24 kiểu thẻ cho nhà có điện mặt trời và pin lưu trữ.</span></a></li>
+  <li><a href="/demo/home-assistant/?l=vi" data-anh="home-assistant"><b>Quản lý trong Home Assistant</b><span>Chọn thiết bị hiện trên từng màn, sắp chỗ rồi lưu, từ máy tính hay điện thoại.</span></a></li>
+ </ul>
+ <p class="ban">Bản đang phát hành là 0.5.7. Kho giao diện, ba kiểu thẻ thiết bị, 24 kiểu năng lượng và trang quản lý này sẽ có từ bản 1.0.0, hiện chưa phát hành.</p>
+</section>
+
+<section class="viec" aria-labelledby="t-viec">
+ <h2 id="t-viec">Làm một việc, làm cho trọn</h2>
+ <dl>
+  <div><dt>Mở lên là thấy nhà mình</dt><dd>Máy chỉ chạy Lumio. Không phải mở khóa, không ứng dụng khác chen vào.</dd></div>
+  <div><dt>Dùng Home Assistant bạn đang có</dt><dd>Ghép bằng mã 6 số. Thiết bị lấy từ Home Assistant, không phải khai lại. Màn chờ và hình nền cũng chỉnh từ đó.</dd></div>
+  <div><dt>Nói tiếng Việt</dt><dd>Giao diện tiếng Việt và tiếng Anh. Lời nhắn từ Home Assistant phát thành tiếng qua loa của máy, dùng bộ đọc (TTS) bạn chọn trong Home Assistant.</dd></div>
+  <div><dt>Khách tới cũng dùng được</dt><dd>Chế độ đơn giản chỉ còn 4 đến 6 ô. Phần Cài đặt khóa bằng mã PIN.</dd></div>
+  <div><dt>Chỉ nhận bản có chữ ký</dt><dd>Bản cập nhật không có chữ ký của Lumio thì máy từ chối. Ứng dụng cài hỏng thì tự quay về bản trước. Cập nhật ứng dụng qua mạng sẽ mở sau khi thử đạt trên đủ bốn đời máy. Bản hệ thống mới hiện cài bằng cáp.</dd></div>
+ </dl>
+</section>
+
+<section class="vo" id="vo" aria-labelledby="t-vo">
+ <div class="vodau"><h2 id="t-vo">Vỏ gắn tường, lắp bảy bước</h2><p>Vỏ do Lumio thiết kế cho V1s Ver 2, đang thử nghiệm, chưa phát hành. V1s Ver 1 chưa kiểm, P1 (4G) chưa có vỏ. Kéo hình để xoay, chọn một bước để xem phần nào vào trước.</p></div>
+ <div class="vo3d" data-glb="/vo/lumio-vo.glb?v=1a4c843c" data-man="/anh/nha-vi.jpg">
+  <div class="vokhung"><img src="/anh/vo-tach.webp" width="1200" height="900" loading="lazy" alt="Vỏ máy tách lớp, từ trước ra sau: khung trước, thanh hồi phím, ba phím, khung ép phím, nắp lưng, đế tường và hộp nguồn"><canvas tabindex="0" role="img" aria-label="Mô hình vỏ máy xoay được. Dùng phím mũi tên để xoay."></canvas>
+   <p class="voxoay"><button type="button" data-quay="-0.7" aria-label="Xoay sang trái"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-quay="0.7" aria-label="Xoay sang phải"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></p></div>
+  <div class="vobuoc">
+   <label class="votach">Tách lớp<input type="range" min="0" max="100" value="0"></label>
+   <ol>
+    <li><b>Khung trước</b><span>Khung trước ôm lấy màn hình.</span></li>
+    <li><b>Thanh hồi phím</b><span>Bấm xong, thanh hồi đẩy phím trở lại vị trí cũ.</span></li>
+    <li><b>Ba phím</b><span>Phím nguồn, giảm và tăng âm lượng nằm kín sau lưng máy.</span></li>
+    <li><b>Khung ép phím</b><span>Khung ép giữ ba phím đúng chỗ.</span></li>
+    <li><b>Nắp lưng</b><span>Nắp lưng khép kín thân máy.</span></li>
+    <li><b>Đế tường và hộp nguồn</b><span>Đế tường gắn với hộp nguồn đặt âm trong tường. Hộp này chỉ dành cho điện áp thấp.</span></li>
+    <li><b>Treo máy</b><span>Áp máy vào đế rồi trượt ngang 5,6 mm, máy gài chắc trên tường. Hai vít ở cạnh đáy khóa lại.</span></li>
+   </ol>
+  </div>
+ </div>
+ <p class="ban">Hình dựng từ bản thiết kế. Thân vỏ 154,4 × 94 × 16,6 mm. Hình không có vít, bo mạch và phần máy bên trong.</p>
+</section>
+
+<section class="cho" aria-labelledby="t-cho">
+ <div><h2 id="t-cho">Không ai chạm, tường vẫn đẹp</h2><p>Màn chờ là những cảnh 3D chuyển động chậm, do Lumio tự dựng.</p></div>
+ <ul><li><img src="/anh/canh-dune.jpg" width="480" height="480" loading="lazy" alt="Đĩa cát vàng viền thép, một viên bi lăn trên mặt"></li><li><img src="/anh/canh-lotus.jpg" width="480" height="480" loading="lazy" alt="Búp hoa bằng đồng đang khép"></li><li><img src="/anh/canh-silk.jpg" width="480" height="480" loading="lazy" alt="Hai dải lụa vàng và bạc uốn vào nhau"></li><li><img src="/anh/canh-cosmos.jpg" width="480" height="480" loading="lazy" alt="Hành tinh tím có vành vàng và hai mặt trăng nhỏ"></li><li><img src="/anh/canh-lantern.jpg" width="480" height="480" loading="lazy" alt="Đèn lồng tròn sáng ấm trong khung vàng"></li><li><img src="/anh/canh-tourbillon.jpg" width="480" height="480" loading="lazy" alt="Ba bánh răng đồng hồ trong vòng thép"></li></ul>
+</section>
+
+<section class="tro" aria-labelledby="t-may">
+ <div>
+  <h2 id="t-may">Chạy trên máy nào</h2>
+  <ul class="mays"><li><b>Sunmi V1s</b><span>Ver 1 và Ver 2</span></li><li><b>Sunmi P1 (4G)</b><span>Ver 1. Ver 2 đang ở bản thử</span></li></ul>
+  <p>Lumio không chạy trên máy khác. Khi chạy Lumio, máy chỉ dùng Wi-Fi. SIM, máy in, đầu quét mã và NFC của máy gốc không dùng được.</p>
+  <p>Bản 0.5.7 chưa được thử đủ trên máy thật của từng đời. Xem ghi chú của mỗi đời ở <a href="https://github.com/Felix-Nguyen05/lumio-releases/releases">trang phát hành</a>.</p>
+ </div>
+ <div id="cai">
+  <h2>Cách cài</h2>
+  <ol class="cac">
+   <li>Chuẩn bị máy tính Windows 10 hoặc 11 bản 64-bit có quyền quản trị, cáp USB, và Home Assistant 2026.11 trở lên.</li>
+   <li>Sao lưu máy rồi cài Lumio 0.5.7 bằng LumioFlasher. Công cụ đọc đời máy và chặn bản không khớp. Nếu nó hỏi đời máy mà bạn không biết chắc, bạn hãy dừng lại và hỏi hỗ trợ, đừng đoán: chọn sai có thể làm máy mất USB và không sạc được.</li>
+   <li>Cài tích hợp Lumio Panel vào Home Assistant bằng tài khoản quản trị. Nối Wi-Fi cho máy, rồi nhập mã 6 số trên màn vào Home Assistant.</li>
+   <li>Chọn phòng, chọn thiết bị, rồi đặt máy vào chỗ của nó.</li>
+  </ol>
+  <p class="luu">Cài Lumio là thay hệ điều hành gốc và xóa hết dữ liệu trên máy. Việc này có thể làm hỏng máy và ảnh hưởng bảo hành. Hãy sao lưu trước và giữ nguyên thư mục sao lưu. Riêng P1 (4G) phải mở khóa khởi động: bước này chưa được kiểm đủ trên máy thật, hỏng giữa chừng thì máy có thể không lên lại được và công cụ không sửa được. Bản cho P1 (4G) Ver 2 là bản thử: máy có thể không khởi động, và bản sao lưu cũng chưa chắc đưa máy về như cũ.</p>
+  <p class="hang"><a class="nut" href="https://felixnguyen.tech/du-an/lumio-smarthome/huong-dan-cai-dat/">Đọc hướng dẫn cài</a><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-flasher/releases">Tải LumioFlasher</a><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-ha">Tích hợp cho Home Assistant</a></p>
+ </div>
+</section>
+
+<section class="rieng" aria-labelledby="t-rieng">
+ <h2 id="t-rieng">Máy chỉ báo về Lumio khi bạn bật</h2>
+ <div class="hai">
+  <div><h3>Mặc định là tắt</h3><p>Không bật thì máy vẫn chạy và cập nhật như thường. Bật rồi vẫn tắt được trong Cài đặt, trừ lúc màn đang bị khóa. Tắt thì Lumio xóa số serial, địa chỉ MAC, nhật ký và lịch sử của máy, chỉ giữ mã máy và ghi chép việc đã làm, tối đa 24 tháng.</p></div>
+  <div><h3>Bật để được hỗ trợ từ xa</h3><p>Máy gửi số serial, địa chỉ MAC, đời máy, phiên bản và tình trạng hoạt động. Khi Lumio cần sửa máy, máy gửi thêm nhật ký cập nhật đã che thông tin riêng. Không gửi hình, tiếng, vị trí, phòng hay thiết bị trong nhà. Bật thì Lumio cũng khóa được màn này từ xa.</p></div>
+ </div>
+ <p class="ban">Mục này sẽ có từ bản 1.0.0, hiện chưa phát hành.</p>
+</section>
+
+<section class="hoi" id="hoi" aria-labelledby="t-hoi">
+ <h2 id="t-hoi">Hỏi đáp</h2>
+ <div><details><summary>Lumio có phải của Sunmi không?</summary><p>Không. Lumio là dự án độc lập. Sunmi là hãng làm ra phần cứng.</p></details><details><summary>Có cần máy chủ Home Assistant không?</summary><p>Có. Lumio là màn hình cho Home Assistant đang chạy trong nhà bạn, bản 2026.11 trở lên. Máy và Home Assistant ở cùng mạng trong nhà.</p></details><details><summary>Máy tính bảng khác có cài được không?</summary><p>Không. Lumio chỉ có bản cho Sunmi V1s và Sunmi P1 (4G). Đừng cài lên máy khác, kể cả máy Sunmi đời khác.</p></details><details><summary>Cắm điện suốt, chạy không cần pin được không?</summary><p>Tùy đời máy. V1s Ver 2 không gắn pin thì phải giữ cảm biến nhiệt của pin ở giắc pin; để hở chân đó, máy đo thử mất kết nối sau khoảng 5 phút. V1s Ver 1 chưa được đo, nên đừng tháo pin. P1 (4G) đang tắt mà không có pin thì không bật lên được. Chưa rõ thì hỏi ở felixnguyen.tech trước khi tháo pin.</p></details><details><summary>Người trong nhà có lỡ tay thoát ra ngoài không?</summary><p>Không. Lumio là màn chính duy nhất trên máy, thanh hệ thống được ẩn, còn Cài đặt có mã PIN.</p></details><details><summary>Máy in và đầu quét mã của máy còn dùng được không?</summary><p>Không. Bản Lumio gỡ phần mềm máy in, quét mã, NFC và thanh toán của máy gốc.</p></details></div>
+</section>
+
+<section class="tacgia" id="tac-gia" aria-labelledby="t-tg">
+ <h2 id="t-tg">Felix Nguyễn làm ra Lumio</h2>
+ <div><p>Phần mềm trên máy, tích hợp Home Assistant, công cụ cài và vỏ gắn tường đều do Felix Nguyễn phát triển. Lumio là dự án độc lập, không thuộc Sunmi hay Home Assistant.</p>
+ <p class="hang"><a class="nut" href="https://felixnguyen.tech/" rel="author">Hỏi và liên hệ ở felixnguyen.tech</a><a class="nut vienn" href="https://github.com/Felix-Nguyen05" rel="me">GitHub</a></p></div>
+</section>
+</main>
+<footer><p>Lumio · <a href="https://felixnguyen.tech/">Felix Nguyễn</a></p><p><a href="/en/" hreflang="en" lang="en">English</a></p><p>Sunmi, Home Assistant và các tên hãng trong bản mô phỏng là của chủ sở hữu tương ứng.</p></footer>
+</body>
+</html>
