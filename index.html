@@ -66,11 +66,11 @@
  <div class="thukhung" data-chay="Bản mô phỏng" data-xem="Ảnh xem trước"><img src="/anh/thu-man-hinh-vi.jpg" width="960" height="540" loading="lazy" alt="Ảnh xem trước: Màn trên tường"><a class="nut" href="/demo/man-hinh/?l=vi">Chạy bản mô phỏng</a></div>
  <ul class="thuds">
   <li><a href="/demo/man-hinh/?l=vi" data-anh="man-hinh"><b>Màn trên tường</b><span>Bảng nhà, màn đèn, và kho giao diện với ba theme. Thử một theme rồi trả lại như cũ.</span></a></li>
-  <li><a href="/demo/the-thiet-bi/?l=vi" data-anh="the-thiet-bi"><b>Thẻ thiết bị</b><span>Đèn, quạt, điều hòa, máy lọc không khí. Ba kiểu vẽ, chạm và kéo được.</span></a></li>
-  <li><a href="/demo/nang-luong/?l=vi" data-anh="nang-luong"><b>Năng lượng</b><span>24 kiểu thẻ cho nhà có điện mặt trời và pin lưu trữ.</span></a></li>
+  <li><a href="/demo/the-thiet-bi/?l=vi" data-anh="the-thiet-bi"><b>Thẻ thiết bị</b><span>Đèn, quạt, điều hòa, máy lọc không khí. Đổi kiểu vẽ, chạm và kéo được.</span></a></li>
+  <li><a href="/demo/nang-luong/?l=vi" data-anh="nang-luong"><b>Năng lượng</b><span>Các kiểu thẻ cho nhà có điện mặt trời và pin lưu trữ.</span></a></li>
   <li><a href="/demo/home-assistant/?l=vi" data-anh="home-assistant"><b>Quản lý trong Home Assistant</b><span>Chọn thiết bị hiện trên từng màn, sắp chỗ rồi lưu, từ máy tính hay điện thoại.</span></a></li>
  </ul>
- <p class="ban">Bản đang phát hành là 0.5.7. Kho giao diện, ba kiểu thẻ thiết bị, 24 kiểu năng lượng và trang quản lý này sẽ có từ bản 1.0.0, hiện chưa phát hành.</p>
+ <p class="ban">Bản đang phát hành là 1.0.0, có hai kiểu thẻ thiết bị, 9 kiểu thẻ Điện mặt trời và 6 kiểu thẻ Điện nhà dùng. Trang quản lý cần tích hợp Home Assistant bản 0.5.20 trở lên. Kho giao diện có sẵn trên máy nhưng chưa mở. Bản mô phỏng có thêm vài kiểu chưa có trong bản này.</p>
 </section>
 
 <section class="viec" aria-labelledby="t-viec">
@@ -80,7 +80,7 @@
   <div><dt>Dùng Home Assistant bạn đang có</dt><dd>Ghép bằng mã 6 số. Thiết bị lấy từ Home Assistant, không phải khai lại. Màn chờ và hình nền cũng chỉnh từ đó.</dd></div>
   <div><dt>Nói tiếng Việt</dt><dd>Giao diện tiếng Việt và tiếng Anh. Lời nhắn từ Home Assistant phát thành tiếng qua loa của máy, dùng bộ đọc (TTS) bạn chọn trong Home Assistant.</dd></div>
   <div><dt>Khách tới cũng dùng được</dt><dd>Chế độ đơn giản chỉ còn 4 đến 6 ô. Phần Cài đặt khóa bằng mã PIN.</dd></div>
-  <div><dt>Chỉ nhận bản có chữ ký</dt><dd>Bản cập nhật không có chữ ký của Lumio thì máy từ chối. Ứng dụng cài hỏng thì tự quay về bản trước. Cập nhật ứng dụng qua mạng sẽ mở sau khi thử đạt trên đủ bốn đời máy. Bản hệ thống mới hiện cài bằng cáp.</dd></div>
+  <div><dt>Chỉ nhận bản có chữ ký</dt><dd>Bản cập nhật không có chữ ký của Lumio thì máy từ chối. Bản ứng dụng mới bị hỏng thì máy tự quay về bản đi kèm hệ thống. Cập nhật ứng dụng qua mạng sẽ mở sau khi thử đạt trên đủ bốn đời máy. Hiện nay bản mới nào cũng cài bằng cáp.</dd></div>
  </dl>
 </section>
 
@@ -115,14 +115,14 @@
   <h2 id="t-may">Chạy trên máy nào</h2>
   <ul class="mays"><li><b>Sunmi V1s</b><span>Ver 1 và Ver 2</span></li><li><b>Sunmi P1 (4G)</b><span>Ver 1. Ver 2 đang ở bản thử</span></li></ul>
   <p>Lumio không chạy trên máy khác. Khi chạy Lumio, máy chỉ dùng Wi-Fi. SIM, máy in, đầu quét mã và NFC của máy gốc không dùng được.</p>
-  <p>Bản 0.5.7 chưa được thử đủ trên máy thật của từng đời. Xem ghi chú của mỗi đời ở <a href="https://github.com/Felix-Nguyen05/lumio-releases/releases">trang phát hành</a>.</p>
+  <p>Trước khi phát hành 1.0.0, một bản thử đã chạy trên máy thật V1s Ver 2 và P1 (4G) Ver 1. Trên V1s Ver 1 và P1 (4G) Ver 2, bản này chưa được nạp thử trên máy thật. Trước khi cài, hãy đọc ghi chú của đời máy bạn ở <a href="https://github.com/Felix-Nguyen05/lumio-releases/releases">trang phát hành</a>.</p>
  </div>
  <div id="cai">
   <h2>Cách cài</h2>
   <ol class="cac">
    <li>Chuẩn bị máy tính Windows 10 hoặc 11 bản 64-bit có quyền quản trị, cáp USB, và Home Assistant 2026.11 trở lên.</li>
-   <li>Sao lưu máy rồi cài Lumio 0.5.7 bằng LumioFlasher. Công cụ đọc đời máy và chặn bản không khớp. Nếu nó hỏi đời máy mà bạn không biết chắc, bạn hãy dừng lại và hỏi hỗ trợ, đừng đoán: chọn sai có thể làm máy mất USB và không sạc được.</li>
-   <li>Cài tích hợp Lumio Panel vào Home Assistant bằng tài khoản quản trị. Nối Wi-Fi cho máy, rồi nhập mã 6 số trên màn vào Home Assistant.</li>
+   <li>Sao lưu máy rồi cài Lumio 1.0.0 bằng LumioFlasher 0.22.2 trở lên. Máy đang chạy bản Lumio cũ cũng làm như vậy, và mọi cài đặt trên máy bị xóa. Công cụ đọc đời máy và chặn bản không khớp. Nếu nó hỏi đời máy mà bạn không biết chắc, bạn hãy dừng lại và hỏi hỗ trợ, đừng đoán: chọn sai có thể làm máy mất USB và không sạc được.</li>
+   <li>Cài tích hợp Lumio Panel bản 0.5.20 trở lên vào Home Assistant bằng tài khoản quản trị. Nối Wi-Fi cho máy, rồi nhập mã 6 số trên màn vào Home Assistant.</li>
    <li>Chọn phòng, chọn thiết bị, rồi đặt máy vào chỗ của nó.</li>
   </ol>
   <p class="luu">Cài Lumio là thay hệ điều hành gốc và xóa hết dữ liệu trên máy. Việc này có thể làm hỏng máy và ảnh hưởng bảo hành. Hãy sao lưu trước và giữ nguyên thư mục sao lưu. Riêng P1 (4G) phải mở khóa khởi động: bước này chưa được kiểm đủ trên máy thật, hỏng giữa chừng thì máy có thể không lên lại được và công cụ không sửa được. Bản cho P1 (4G) Ver 2 là bản thử: máy có thể không khởi động, và bản sao lưu cũng chưa chắc đưa máy về như cũ.</p>
@@ -136,7 +136,7 @@
   <div><h3>Mặc định là tắt</h3><p>Không bật thì máy vẫn chạy và cập nhật như thường. Bật rồi vẫn tắt được trong Cài đặt, trừ lúc màn đang bị khóa. Tắt thì Lumio xóa số serial, địa chỉ MAC, nhật ký và lịch sử của máy, chỉ giữ mã máy và ghi chép việc đã làm, tối đa 24 tháng.</p></div>
   <div><h3>Bật để được hỗ trợ từ xa</h3><p>Máy gửi số serial, địa chỉ MAC, đời máy, phiên bản và tình trạng hoạt động. Khi Lumio cần sửa máy, máy gửi thêm nhật ký cập nhật đã che thông tin riêng. Không gửi hình, tiếng, vị trí, phòng hay thiết bị trong nhà. Bật thì Lumio cũng khóa được màn này từ xa.</p></div>
  </div>
- <p class="ban">Mục này sẽ có từ bản 1.0.0, hiện chưa phát hành.</p>
+ <p class="ban">Mục này có từ bản 1.0.0. Việc báo về và nhận lệnh của Lumio qua internet chưa được thử trên máy thật.</p>
 </section>
 
 <section class="hoi" id="hoi" aria-labelledby="t-hoi">

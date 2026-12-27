@@ -66,11 +66,11 @@
  <div class="thukhung" data-chay="Simulation" data-xem="Preview"><img src="/anh/thu-man-hinh-en.jpg" width="960" height="540" loading="lazy" alt="Preview: The wall panel"><a class="nut" href="/demo/man-hinh/?l=en">Start the simulation</a></div>
  <ul class="thuds">
   <li><a href="/demo/man-hinh/?l=en" data-anh="man-hinh"><b>The wall panel</b><span>The home screen, a light, and the theme store with three themes. Try one on, then go back.</span></a></li>
-  <li><a href="/demo/the-thiet-bi/?l=en" data-anh="the-thiet-bi"><b>Device cards</b><span>Lights, fans, air conditioners, air purifiers. Three styles you can tap and drag.</span></a></li>
-  <li><a href="/demo/nang-luong/?l=en" data-anh="nang-luong"><b>Energy</b><span>24 card styles for homes with solar panels and a storage battery.</span></a></li>
+  <li><a href="/demo/the-thiet-bi/?l=en" data-anh="the-thiet-bi"><b>Device cards</b><span>Lights, fans, air conditioners, air purifiers. Switch styles, tap and drag.</span></a></li>
+  <li><a href="/demo/nang-luong/?l=en" data-anh="nang-luong"><b>Energy</b><span>Card styles for homes with solar panels and a storage battery.</span></a></li>
   <li><a href="/demo/home-assistant/?l=en" data-anh="home-assistant"><b>Manage it in Home Assistant</b><span>Choose what shows on each panel, arrange it and save, from a computer or phone.</span></a></li>
  </ul>
- <p class="ban">The current release is 0.5.7. The theme store, the three device card styles, the 24 energy styles and this management page arrive with version 1.0.0, which is not out yet.</p>
+ <p class="ban">The current release is 1.0.0. It has two device card styles, 9 styles for the solar card and 6 for the home usage card. The management page needs version 0.5.20 or later of the Home Assistant integration. The theme store is on the panel but is not open yet. The simulations include a few styles that this release does not have.</p>
 </section>
 
 <section class="viec" aria-labelledby="t-viec">
@@ -80,7 +80,7 @@
   <div><dt>Works with the Home Assistant you have</dt><dd>Pair with a 6-digit code. Devices come from Home Assistant, so there is nothing to set up twice. Screensaver and wallpaper are set there too.</dd></div>
   <div><dt>Speaks Vietnamese</dt><dd>Vietnamese and English on screen. Messages from Home Assistant play through the panel’s speaker, using the text-to-speech service you choose in Home Assistant.</dd></div>
   <div><dt>Easy for guests</dt><dd>Simple mode leaves just 4 to 6 tiles. Settings stay behind a PIN.</dd></div>
-  <div><dt>Signed updates only</dt><dd>The panel turns down any update without Lumio’s signature. If an app update fails, it goes back to the previous version. App updates over the network open once all four device versions have passed testing. New system versions are installed by cable for now.</dd></div>
+  <div><dt>Signed updates only</dt><dd>The panel turns down any update without Lumio’s signature. If a new app version fails, it goes back to the one that came with the system. App updates over the network open once all four device versions have passed testing. For now, every new version is installed by cable.</dd></div>
  </dl>
 </section>
 
@@ -115,14 +115,14 @@
   <h2 id="t-may">Panels it runs on</h2>
   <ul class="mays"><li><b>Sunmi V1s</b><span>Ver 1 and Ver 2</span></li><li><b>Sunmi P1 (4G)</b><span>Ver 1. Ver 2 is a test release</span></li></ul>
   <p>Lumio does not run on other devices. With Lumio installed, the panel uses Wi-Fi only. The original SIM, printer, scanner and NFC do not work.</p>
-  <p>Version 0.5.7 has not been fully tested on a real device of each version. Read the notes for yours on <a href="https://github.com/Felix-Nguyen05/lumio-releases/releases">the releases page</a>.</p>
+  <p>Before 1.0.0 was released, a test build ran on a real V1s Ver 2 and a real P1 (4G) Ver 1. This version has not been installed on a real V1s Ver 1 or P1 (4G) Ver 2 yet. Before you install, read the notes for your model on <a href="https://github.com/Felix-Nguyen05/lumio-releases/releases">the releases page</a>.</p>
  </div>
  <div id="cai">
   <h2>How to install</h2>
   <ol class="cac">
    <li>Have a 64-bit Windows 10 or 11 computer with administrator rights, a USB cable, and Home Assistant 2026.11 or later.</li>
-   <li>Back up the panel, then install Lumio 0.5.7 with LumioFlasher. It reads the version and blocks a mismatched build. If it asks you for the version and you are not certain, stop and ask support. Do not guess: a wrong choice can cost the device its USB and charging.</li>
-   <li>Install the Lumio Panel integration in Home Assistant with an administrator account. Join the panel to your Wi-Fi, then enter the 6-digit code on its screen in Home Assistant.</li>
+   <li>Back up the panel, then install Lumio 1.0.0 with LumioFlasher 0.22.2 or later. A panel on an older Lumio version is updated the same way, and all its settings are erased. LumioFlasher reads the version and blocks a mismatched build. If it asks you for the version and you are not certain, stop and ask support. Do not guess: a wrong choice can cost the device its USB and charging.</li>
+   <li>Install version 0.5.20 or later of the Lumio Panel integration in Home Assistant with an administrator account. Join the panel to your Wi-Fi, then enter the 6-digit code on its screen in Home Assistant.</li>
    <li>Pick rooms, pick devices, and put the panel in its place.</li>
   </ol>
   <p class="luu">Installing Lumio replaces the original system and erases everything on the device. It can damage the device and may affect the warranty. Make a backup first and keep the backup folder unchanged. A P1 (4G) also needs its bootloader unlocked: this step has not been fully tested on real devices, and if it fails partway the device may never start again and the tool cannot repair it. The P1 (4G) Ver 2 build is a test release: the device may not start, and a backup may not bring the original system back.</p>
@@ -136,7 +136,7 @@
   <div><h3>Off by default</h3><p>Leave it off and the panel still works and updates as usual. You can turn it off again in Settings, except while the screen is locked. Lumio then deletes the panel’s serial number, MAC address, logs and history, and keeps only the panel code and a record of actions, for up to 24 months.</p></div>
   <div><h3>Turn it on for remote help</h3><p>The panel sends its serial number, MAC address, model, versions and running state. When Lumio needs to fix it, the panel also sends its update log with private details hidden. It does not send pictures, sound, location, or your rooms and devices. When it is on, Lumio can also lock the screen from afar.</p></div>
  </div>
- <p class="ban">This setting arrives with version 1.0.0, which is not out yet.</p>
+ <p class="ban">This setting is available from version 1.0.0. Reporting to Lumio and receiving its commands over the internet have not been tried on a real device yet.</p>
 </section>
 
 <section class="hoi" id="hoi" aria-labelledby="t-hoi">
