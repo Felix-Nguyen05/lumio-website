@@ -209,4 +209,4 @@ if (!Q.get('shot') && !Q.get('check')) setInterval(() => {
   if (doi) ve();
 }, 1000);
 khoi({ nn: LUMIO_NN, man: 'home', tt: 'rong', noi: Q.get('noi') === 'den' ? 'den' : 'home', ...(Q.get('man') === 'kho' ? { man: 'kho' } : {}) }); ve(); LUMIO_CO($('#scr'));
-LUMIO_NHOM(LUMIO_T('Mở', 'Open'), [['home', LUMIO_T('Màn chính', 'Home')], ['kho', LUMIO_T('Kho giao diện', 'Theme store')]], S.man, v => { HD.man(v); ve(); });
+LUMIO_NHOM(LUMIO_T('Mở', 'Open'), [['home', LUMIO_T('Màn chính', 'Home')], ['kho', LUMIO_T('Kho giao diện', 'Lumio store')]], S.man, v => { HD.man(v); ve(); });
