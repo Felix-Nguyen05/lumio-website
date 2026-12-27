@@ -28,7 +28,7 @@
 <link rel="icon" href="/anh/mark.svg" type="image/svg+xml">
 <link rel="preload" href="/phong/lumio-regular.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="/phong/lumio-medium.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/site.css?v=7f0d42ea">
+<link rel="stylesheet" href="/site.css?v=034dbf4f">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "WebSite", "@id": "https://lumio.felixnguyen.tech/#web", "url": "https://lumio.felixnguyen.tech/", "name": "Lumio", "inLanguage": ["vi", "en"], "publisher": {"@id": "https://lumio.felixnguyen.tech/#felix"}}, {"@type": "SoftwareApplication", "@id": "https://lumio.felixnguyen.tech/#lumio", "name": "Lumio", "url": "https://lumio.felixnguyen.tech/en/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Android 6 (Sunmi V1s, Sunmi P1 4G)", "inLanguage": ["vi", "en"], "description": "Wall panel for Home Assistant", "image": "https://lumio.felixnguyen.tech/anh/chia-se-en.jpg", "author": {"@id": "https://lumio.felixnguyen.tech/#felix"}}, {"@type": "FAQPage", "@id": "https://lumio.felixnguyen.tech/en/#hoi", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Is Lumio made by Sunmi?", "acceptedAnswer": {"@type": "Answer", "text": "No. Lumio is an independent project. Sunmi makes the hardware."}}, {"@type": "Question", "name": "Do I need a Home Assistant server?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Lumio is a screen for the Home Assistant that already runs in your home, version 2026.11 or later. The panel and Home Assistant share the same home network."}}, {"@type": "Question", "name": "Can I install it on another tablet?", "acceptedAnswer": {"@type": "Answer", "text": "No. Lumio is built only for the Sunmi V1s and Sunmi P1 (4G). Do not install it on anything else, including other Sunmi models."}}, {"@type": "Question", "name": "Can it run on mains power without a battery?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the version. A V1s Ver 2 without a battery must keep the battery’s temperature sensor on the connector; with that pin left open, a test device dropped its connection after about 5 minutes. The V1s Ver 1 has not been measured, so leave its battery in. A P1 (4G) that is switched off will not start without a battery. If you are unsure, ask at felixnguyen.tech before you remove one."}}, {"@type": "Question", "name": "Can someone leave the app by accident?", "acceptedAnswer": {"@type": "Answer", "text": "No. Lumio is the only home screen on the panel, the system bars are hidden, and Settings ask for a PIN."}}, {"@type": "Question", "name": "Do the built-in printer and scanner still work?", "acceptedAnswer": {"@type": "Answer", "text": "No. Lumio removes the original printer, scanner, NFC and payment software."}}]}]}</script>
 <script src="/site.js?v=ac236558" defer></script>
 <script src="/vo.js?v=a1cc736b" defer></script>
@@ -38,6 +38,7 @@
 <header class="dau">
  <a class="logo" href="/en/"><img src="/anh/mark.svg" alt="" width="34" height="36"><img src="/anh/wordmark.svg" alt="Lumio" width="140" height="30"></a>
  <nav aria-label="On this page"><a href="#thu">Try it</a><a href="#vo">Wall case</a><a href="#cai">Install</a><a href="#hoi">Questions</a></nav>
+ <a class="tieng" href="/may/">My panels</a>
  <a class="tieng" href="/" hreflang="vi" lang="vi">Tiếng Việt</a>
 </header>
 <main id="chinh">
@@ -136,7 +137,8 @@
   <div><h3>Off by default</h3><p>Leave it off and the panel still works and updates as usual. You can turn it off again in Settings, except while the screen is locked. Lumio then deletes the panel’s serial number, MAC address, logs and history, and keeps only the panel code and a record of actions, for up to 24 months.</p></div>
   <div><h3>Turn it on for remote help</h3><p>The panel sends its serial number, MAC address, model, versions and running state. When Lumio needs to fix it, the panel also sends its update log with private details hidden. It does not send pictures, sound, location, or your rooms and devices. When it is on, Lumio can also lock the screen from afar.</p></div>
  </div>
- <p class="ban">This setting is available from version 1.0.0. Reporting to Lumio and receiving its commands over the internet have not been tried on a real device yet.</p>
+ <p class="ban">This setting is available from version 1.0.0. Reporting to Lumio and receiving its commands over the internet have not been tried on a real device yet. <a href="/en/privacy/">Read the privacy policy</a></p>
+ <p class="ban">Once it is on, you can link the panel to an account, then check, lock or delete it from afar on <a href="/may/">the My panels page</a>.</p>
 </section>
 
 <section class="hoi" id="hoi" aria-labelledby="t-hoi">
@@ -150,6 +152,6 @@
  <p class="hang"><a class="nut" href="https://felixnguyen.tech/" rel="author">Ask and get in touch at felixnguyen.tech</a><a class="nut vienn" href="https://github.com/Felix-Nguyen05" rel="me">GitHub</a></p></div>
 </section>
 </main>
-<footer><p>Lumio · <a href="https://felixnguyen.tech/">Felix Nguyễn</a></p><p><a href="/" hreflang="vi" lang="vi">Tiếng Việt</a></p><p>Sunmi, Home Assistant and the brand names in the simulations belong to their respective owners.</p></footer>
+<footer><p>Lumio · <a href="https://felixnguyen.tech/">Felix Nguyễn</a></p><p><a href="/en/privacy/">Privacy</a><a href="/" hreflang="vi" lang="vi">Tiếng Việt</a></p><p>Sunmi, Home Assistant and the brand names in the simulations belong to their respective owners.</p></footer>
 </body>
 </html>

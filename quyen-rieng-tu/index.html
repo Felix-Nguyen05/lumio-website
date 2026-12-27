@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self' blob:; font-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types lumio">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Quyền riêng tư khi đăng ký máy | Lumio</title>
+<meta name="description" content="Máy Lumio gửi gì khi bạn bật Đăng ký máy, không gửi gì, Lumio làm được gì từ xa, giữ dữ liệu bao lâu và cách xóa.">
+<link rel="canonical" href="https://lumio.felixnguyen.tech/quyen-rieng-tu/">
+<link rel="alternate" hreflang="vi" href="https://lumio.felixnguyen.tech/quyen-rieng-tu/">
+<link rel="alternate" hreflang="en" href="https://lumio.felixnguyen.tech/en/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://lumio.felixnguyen.tech/quyen-rieng-tu/">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="/anh/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/site.css?v=034dbf4f">
+</head>
+<body>
+<a class="nhay" href="#chinh">Tới nội dung chính</a>
+<header class="dau">
+ <a class="logo" href="/"><img src="/anh/mark.svg" alt="" width="34" height="36"><img src="/anh/wordmark.svg" alt="Lumio" width="140" height="30"></a>
+ <a class="tieng" href="/en/privacy/" hreflang="en" lang="en">English</a>
+</header>
+<main id="chinh" class="van">
+<h1>Quyền riêng tư khi đăng ký máy với Lumio</h1>
+<p class="gt">Mục “Đăng ký máy với Lumio” mặc định tắt. Khi tắt, máy không gửi gì về Lumio qua mục này, vẫn chạy và cập nhật như thường. Trang này nói rõ điều gì xảy ra khi bạn bật.</p>
+<p class="ban">Áp dụng từ bản Lumio 1.0.0.</p>
+
+<h2>Máy gửi gì</h2>
+<h3>Lúc đăng ký, và khi phải đăng ký lại</h3>
+<ul><li>Số serial và địa chỉ MAC của Wi-Fi</li><li>Đời máy; phiên bản hệ thống, Lumio Panel và Lumio Core</li><li>Giờ bạn bấm đồng ý</li><li>Khóa nhận dạng công khai của máy</li></ul>
+<h3>Khoảng mỗi giờ</h3>
+<p>Trong một giờ sau khi có lệnh gửi tới máy, máy báo dày hơn, khoảng 5 phút một lần.</p>
+<ul><li>Phiên bản hệ thống, Lumio Panel và Lumio Core; kênh cập nhật; ngôn ngữ</li><li>Đang cắm điện hay chạy pin</li><li>Bộ nhớ trống theo năm mức, không phải số chính xác</li><li>Số nhóm phát hành từ 0 đến 99</li><li>Tình trạng và mã lỗi cập nhật</li><li>Máy có đang bị khóa từ xa và tới khi nào</li><li>Kết quả các lệnh đã nhận</li><li>Mã nhận dạng, số thứ tự và chữ ký, để Lumio biết đúng là máy này gửi</li></ul>
+<h3>Khi Lumio lấy nhật ký để sửa lỗi</h3>
+<p>Tối đa 5.000 dòng nhật ký gần nhất của Lumio Core, phần lo việc cập nhật. Trước khi gửi, máy tìm và che token, địa chỉ web, email, tên Wi-Fi, MAC, IP, số điện thoại, serial và mã thiết bị trong Home Assistant. Mục đăng ký đang bật thì máy tự gửi khi Lumio yêu cầu, không hỏi bạn từng lần.</p>
+<h3>Báo cáo đi đường nào</h3>
+<p>Máy gửi thẳng tới máy chủ Lumio. Khi nối thẳng hỏng ba lần liền, máy gửi nhờ báo cáo hằng giờ qua Home Assistant của chính bạn, với ít mục hơn khi gửi thẳng. Khi không nối thẳng được, yêu cầu đăng ký và yêu cầu xóa cũng đi đường này, trong gói mã hóa mà Home Assistant không đọc được. Gói đăng ký có số serial và địa chỉ MAC. Nhật ký không bao giờ đi đường này. Home Assistant chỉ chuyển tiếp, không lưu và không thêm thông tin gì về nhà bạn. Lumio biết báo cáo tới bằng đường nào. Nếu máy nối Home Assistant bằng địa chỉ http, báo cáo hằng giờ không được mã hóa trên đoạn đi trong mạng nhà.</p>
+<p>Máy chủ thấy địa chỉ IP lúc nhận nhưng không ghi vào dữ liệu của máy, chỉ giữ một dạng băm trong một tới hai ngày để chặn phá hoại. Kết nối tới Lumio đi qua Cloudflare. Cloudflare thấy địa chỉ IP và về kỹ thuật đọc được nội dung đi qua, gồm số serial, MAC, nhật ký, và email cùng mã đăng nhập nếu bạn dùng tài khoản.</p>
+
+<h2>Không bao giờ gửi</h2>
+<p>Hình camera, âm thanh, vị trí, tên Wi-Fi, thiết bị và phòng trong nhà, địa chỉ hay mật khẩu Home Assistant.</p>
+
+<h2>Lumio làm được gì từ xa</h2>
+<ul><li>Khởi động lại ứng dụng Lumio, xóa bộ nhớ đệm của ứng dụng</li><li>Bảo máy tìm bản cập nhật; máy chỉ cài trong khung giờ đêm</li><li>Đưa kênh cập nhật về mặc định, hoãn một bản cập nhật tối đa 14 ngày</li><li>Lấy nhật ký như ở trên</li><li>Khóa màn hình</li><li>Mở khóa màn hình, hoặc xem mã mở, kể cả khóa do bạn đặt</li><li>Ngừng đăng ký máy; máy vẫn chạy và cập nhật như thường</li></ul>
+<h3>Về việc khóa màn hình</h3>
+<p>Lumio chỉ khóa màn từ xa khi chủ máy yêu cầu, khi máy thuê, trả góp có hợp đồng ghi rõ, hoặc khi máy chưa bán bị thất lạc. Mỗi lần khóa tối đa 30 ngày, màn ghi nơi hỗ trợ và ngày tự mở. Nếu máy mất mạng và sai giờ vì mất điện, 30 ngày tính theo thời gian máy chạy. Đèn và thiết bị vẫn điều khiển được bằng công tắc và ứng dụng Home Assistant.</p>
+<p>Bạn cũng tự khóa và tự mở được máy đã gắn vào tài khoản của mình. Máy do Lumio khóa thì chỉ Lumio mở được, hoặc đưa mã mở cho bạn.</p>
+<p>Máy còn hiểu một lệnh ngừng dùng không hạn: không tự mở, không có mã mở và che cả báo động của nhà. Lệnh này chỉ ký được bằng một chìa ký số giữ ngoài mạng, và máy chủ Lumio hiện chưa gửi được.</p>
+<p>Đang bị khóa thì chưa tắt được mục đăng ký, chưa xóa được máy và chưa chuyển sang tài khoản khác được. Khóa không phải cách chống trộm: người có cáp vẫn cài lại được máy.</p>
+
+<h2>Giữ bao lâu</h2>
+<table><tbody>
+<tr><th scope="row">Số serial, địa chỉ MAC</th><td>Mã hóa khi lưu, trừ 4 ký tự cuối để tìm máy. Người của Lumio có quyền vẫn mở xem được số đầy đủ khi hỗ trợ, mỗi lần xem đều được ghi lại. Giữ tới khi máy được xóa</td></tr>
+<tr><th scope="row">Email của bạn, nếu có tài khoản</th><td>Mã hóa; giữ tới khi bạn xóa tài khoản, hoặc sau 12 tháng không đăng nhập và không còn máy nào</td></tr>
+<tr><th scope="row">Nhật ký để sửa lỗi</th><td>30 ngày</td></tr>
+<tr><th scope="row">Ngày nào máy có báo, mấy lần</th><td>180 ngày</td></tr>
+<tr><th scope="row">Sự kiện, lệnh, ghi chép việc nhân viên làm và việc bạn khóa, mở máy</th><td>24 tháng</td></tr>
+<tr><th scope="row">Máy không báo gì</th><td>Xóa sau 24 tháng</td></tr>
+<tr><th scope="row">Máy bị ngừng đăng ký</th><td>Xóa sau 30 ngày, hoặc ngay khi bạn xóa máy</td></tr>
+<tr><th scope="row">Máy đăng ký xong rồi không báo lại, chưa gắn tài khoản, trừ máy do Lumio nạp sẵn</th><td>Xóa sau 7 ngày</td></tr>
+</tbody></table>
+
+<h2>Tắt và xóa</h2>
+<p>Trên máy: Cài đặt, Thông tin máy, Đăng ký máy với Lumio, rồi tắt công tắc. Máy gửi yêu cầu xóa thẳng tới Lumio; không nối thẳng được thì gửi nhờ qua Home Assistant của bạn, cần tích hợp Lumio từ bản 0.5.20. Có tài khoản thì xóa được cả trên trang Máy của tôi.</p>
+<p>Hai cách xóa như nhau. Khi Lumio nhận được yêu cầu, số serial, MAC, nhật ký, lệnh và lịch sử của máy được xóa trong 24 giờ, khỏi bản sao lưu trong 30 ngày, và máy rời khỏi tài khoản của bạn. Nếu việc sao lưu bị hỏng kéo dài, bản sao cũ có thể còn tới khi sao lưu chạy lại.</p>
+<p>Sau khi xóa, Lumio còn giữ tối đa 24 tháng: ghi chép việc đã làm, và một mã nhận dạng riêng của máy, không phải số serial, kèm giờ xóa và giờ bạn đồng ý đăng ký, để máy không tự đăng ký lại. Mỗi dòng ghi chép có ngày giờ, mã máy, việc gì, lý do nếu có, và tên nhân viên hoặc chữ “Khách” nếu có người làm; không có email, số serial, MAC hay tên bạn đặt cho máy. Ai từng ghi lại mã máy của bạn thì vẫn đối chiếu được với các dòng này. Email vẫn còn tới khi bạn xóa tài khoản.</p>
+<p>Nếu còn một lệnh khóa chưa tới máy, hoặc máy chưa kịp báo lại, dữ liệu chưa bị xóa ngay. Máy tự hỏi lại, và dữ liệu được xóa khi lệnh đó xong hoặc hết hạn, lâu nhất 30 ngày. Cần sớm hơn thì nhắn Lumio.</p>
+<p>Máy đã bị Lumio ngừng đăng ký thì bạn vẫn xóa được như trên. Nếu bạn không làm gì, dữ liệu tự xóa sau 30 ngày kể từ lúc ngừng.</p>
+
+<h2>Nếu bạn có tài khoản</h2>
+<p>Bạn đăng nhập bằng mã 6 số gửi tới email, dùng được 10 phút, không có mật khẩu. Lumio lưu email ở dạng mã hóa, chỉ dùng để gửi mã đăng nhập, gửi mã xác nhận khi bạn khóa máy, mở máy, xem mã mở, gỡ máy hoặc xóa tài khoản, và báo cho bạn khi máy của bạn được gắn sang tài khoản khác. Thư đi từ địa chỉ của felixnguyen.tech, nên dịch vụ gửi thư cũng thấy địa chỉ email và nội dung thư.</p>
+<p>Khi có người xin mã mà không đăng nhập, địa chỉ email đó được giữ ở dạng mã hóa tới lượt dọn hằng đêm. Một dạng băm của email được giữ một tới hai ngày để chặn gửi thư dồn dập.</p>
+<p>Lumio biết máy nào thuộc tài khoản của bạn và tên bạn đặt cho máy. Bạn tải được dữ liệu của từng máy từ lúc gắn: bốn ký tự cuối của số serial và MAC, phiên bản, ngày máy báo, lệnh và nhật ký.</p>
+<p>Muốn xóa cả tài khoản, cùng email và mọi máy trong đó, thì mọi máy phải được mở khóa trước. Thời hạn xóa và phần giữ lại giống như khi xóa từng máy. Số thứ tự của tài khoản, ngày tạo và ngày xóa, không kèm email, được giữ thêm 60 ngày, để bản sao lưu cũ không làm tài khoản sống lại.</p>
+<p>Trước khi bán hay cho máy, hãy xóa máy khỏi tài khoản. Nếu người khác gắn máy sang tài khoản của họ, Lumio gửi thư báo cho bạn; họ không thấy lịch sử cũ, nhưng Lumio vẫn giữ lịch sử đó tới hết hạn ở trên, và bạn không tự xóa được nữa; hãy nhắn Lumio.</p>
+
+<h2>Những thứ khác</h2>
+<p>Số liệu sử dụng ẩn danh, báo cáo lỗi và góp ý là các lựa chọn riêng, có <a href="https://github.com/Felix-Nguyen05/lumio-ha/blob/main/docs/PRIVACY.vi.md">chính sách riêng</a>. Trang giới thiệu không dùng cookie. Trang tài khoản dùng hai cookie. Cookie thứ nhất giữ đăng nhập trong 12 giờ. Cookie thứ hai nhớ rằng trình duyệt này từng đăng nhập bằng email của bạn, để người lạ xin mã bằng email đó không làm bạn hết lượt nhận mã. Cookie này còn 180 ngày từ lần đăng nhập cuối, kể cả khi bạn đã đăng xuất hoặc xóa tài khoản; nó không chứa email và không mở được tài khoản. Lumio không đếm và không theo dõi người xem.</p>
+<p>Để đặt đúng giờ, máy hỏi các máy chủ giờ công cộng như của Google, Cloudflare và pool.ntp.org, kể cả khi bạn không đăng ký máy. Nơi được hỏi thấy địa chỉ IP của mạng nhà bạn; câu hỏi không kèm số serial, tài khoản hay thông tin về nhà bạn. Tắt Giờ tự động ở Cài đặt, Ngày giờ thì ứng dụng Lumio không hỏi nữa; khi đó giờ trên máy có thể sai sau khi mất điện.</p>
+
+<h2>Mục đích và liên hệ</h2>
+<p>Dữ liệu dùng để hỗ trợ và sửa máy, quyết định lúc phát bản cập nhật, và khóa máy trong các trường hợp nêu ở trên. Không dùng cho quảng cáo, không bán. Người chịu trách nhiệm: Felix Nguyễn. Yêu cầu xóa được làm trong 30 ngày. Muốn hỏi hay yêu cầu xóa, nhắn ở <a href="https://felixnguyen.tech/">felixnguyen.tech</a>.</p>
+</main>
+<footer><p>Lumio · <a href="https://felixnguyen.tech/">Felix Nguyễn</a></p><p><a href="/">Trang giới thiệu</a></p></footer>
+</body>
+</html>
