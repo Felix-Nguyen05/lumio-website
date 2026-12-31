@@ -28,13 +28,13 @@
 <h2>Máy gửi gì</h2>
 <h3>Lúc đăng ký, và khi phải đăng ký lại</h3>
 <ul><li>Số serial và địa chỉ MAC của Wi-Fi</li><li>Đời máy; phiên bản hệ thống, Lumio Panel và Lumio Core</li><li>Giờ bạn bấm đồng ý</li><li>Khóa nhận dạng công khai của máy</li></ul>
-<h3>Khoảng mỗi giờ</h3>
-<p>Trong một giờ sau khi có lệnh gửi tới máy, máy báo dày hơn, khoảng 5 phút một lần.</p>
+<h3>Khoảng 5 phút một lần</h3>
+<p>Máy trước bản 1.2.0 báo khoảng mỗi giờ, và khoảng 5 phút một lần trong một giờ sau khi có lệnh gửi tới máy.</p>
 <ul><li>Phiên bản hệ thống, Lumio Panel và Lumio Core; kênh cập nhật; ngôn ngữ</li><li>Đang cắm điện hay chạy pin</li><li>Bộ nhớ trống theo năm mức, không phải số chính xác</li><li>Số nhóm phát hành từ 0 đến 99</li><li>Tình trạng và mã lỗi cập nhật</li><li>Máy có đang bị khóa từ xa và tới khi nào</li><li>Kết quả các lệnh đã nhận</li><li>Mã nhận dạng, số thứ tự và chữ ký, để Lumio biết đúng là máy này gửi</li></ul>
 <h3>Khi Lumio lấy nhật ký để sửa lỗi</h3>
 <p>Tối đa 5.000 dòng nhật ký gần nhất của Lumio Core, phần lo việc cập nhật. Trước khi gửi, máy tìm và che token, địa chỉ web, email, tên Wi-Fi, MAC, IP, số điện thoại, serial và mã thiết bị trong Home Assistant. Mục đăng ký đang bật thì máy tự gửi khi Lumio yêu cầu, không hỏi bạn từng lần.</p>
 <h3>Báo cáo đi đường nào</h3>
-<p>Máy gửi thẳng tới máy chủ Lumio. Khi nối thẳng hỏng ba lần liền, máy gửi nhờ báo cáo hằng giờ qua Home Assistant của chính bạn, với ít mục hơn khi gửi thẳng. Khi không nối thẳng được, yêu cầu đăng ký và yêu cầu xóa cũng đi đường này, trong gói mã hóa mà Home Assistant không đọc được. Gói đăng ký có số serial và địa chỉ MAC. Nhật ký không bao giờ đi đường này. Home Assistant chỉ chuyển tiếp, không lưu và không thêm thông tin gì về nhà bạn. Lumio biết báo cáo tới bằng đường nào. Nếu máy nối Home Assistant bằng địa chỉ http, báo cáo hằng giờ không được mã hóa trên đoạn đi trong mạng nhà.</p>
+<p>Máy gửi thẳng tới máy chủ Lumio. Khi nối thẳng hỏng ba lần liền, máy gửi nhờ báo cáo này qua Home Assistant của chính bạn, với ít mục hơn khi gửi thẳng. Khi không nối thẳng được, yêu cầu đăng ký và yêu cầu xóa cũng đi đường này, trong gói mã hóa mà Home Assistant không đọc được. Gói đăng ký có số serial và địa chỉ MAC. Nhật ký không bao giờ đi đường này. Home Assistant chỉ chuyển tiếp, không lưu và không thêm thông tin gì về nhà bạn. Lumio biết báo cáo tới bằng đường nào. Nếu máy nối Home Assistant bằng địa chỉ http, báo cáo này không được mã hóa trên đoạn đi trong mạng nhà.</p>
 <p>Máy chủ thấy địa chỉ IP lúc nhận nhưng không ghi vào dữ liệu của máy, chỉ giữ một dạng băm trong một tới hai ngày để chặn phá hoại. Kết nối tới Lumio đi qua Cloudflare. Cloudflare thấy địa chỉ IP và về kỹ thuật đọc được nội dung đi qua, gồm số serial, MAC, nhật ký, và email cùng mã đăng nhập nếu bạn dùng tài khoản.</p>
 
 <h2>Không bao giờ gửi</h2>
