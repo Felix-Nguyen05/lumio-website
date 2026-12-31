@@ -28,13 +28,13 @@
 <h2>What the panel sends</h2>
 <h3>When registering, and when it has to register again</h3>
 <ul><li>Serial number and Wi-Fi MAC address</li><li>Hardware version; versions of the system, Lumio Panel and Lumio Core</li><li>The time you agreed</li><li>The panel’s public identity key</li></ul>
-<h3>About every hour</h3>
-<p>For an hour after a command is sent to the panel, it reports more often, about every 5 minutes.</p>
+<h3>About every 5 minutes</h3>
+<p>Panels before version 1.2.0 report about every hour, and about every 5 minutes for an hour after a command is sent to them.</p>
 <ul><li>Versions of the system, Lumio Panel and Lumio Core; update channel; language</li><li>Whether it is plugged in or on battery</li><li>Free storage in five levels, not the exact figure</li><li>A release group number from 0 to 99</li><li>Update state and update error code</li><li>Whether the panel is locked from afar, and until when</li><li>Results of the commands it received</li><li>The panel’s ID, a sequence number and a signature, so Lumio knows this panel sent it</li></ul>
 <h3>When Lumio collects a log to fix a problem</h3>
 <p>Up to 5,000 recent log lines from Lumio Core, the part that handles updates. Before sending, the panel looks for and hides tokens, web addresses, emails, Wi-Fi names, MAC and IP addresses, phone numbers, serial numbers and Home Assistant entity IDs. While registration is on, the panel sends the log when Lumio requests it, without asking you each time.</p>
 <h3>How reports travel</h3>
-<p>The panel sends directly to the Lumio server. If the direct connection fails three times in a row, it sends the hourly report through your own Home Assistant, with fewer items than when it sends directly. When there is no direct connection, the requests to register and to delete also go this way, in an encrypted package that Home Assistant cannot read. The registration package contains the serial number and MAC address. Logs never go this way. Home Assistant only passes it on; it keeps nothing and adds nothing about your home. Lumio can tell which way a report came. If the panel connects to Home Assistant over http, the hourly report is not encrypted inside your home network.</p>
+<p>The panel sends directly to the Lumio server. If the direct connection fails three times in a row, it sends this report through your own Home Assistant, with fewer items than when it sends directly. When there is no direct connection, the requests to register and to delete also go this way, in an encrypted package that Home Assistant cannot read. The registration package contains the serial number and MAC address. Logs never go this way. Home Assistant only passes it on; it keeps nothing and adds nothing about your home. Lumio can tell which way a report came. If the panel connects to Home Assistant over http, this report is not encrypted inside your home network.</p>
 <p>The server sees the IP address when it receives a report but does not store it with the panel’s data. It keeps only a hashed form for one to two days, to stop abuse. Connections to Lumio pass through Cloudflare. Cloudflare sees the IP address and could technically read what passes through, including the serial number, MAC address, logs, and your email and sign-in code if you use an account.</p>
 
 <h2>What it never sends</h2>
