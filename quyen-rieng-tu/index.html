@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="x-default" href="https://lumio.felixnguyen.tech/quyen-rieng-tu/">
 <meta name="color-scheme" content="dark light">
 <link rel="icon" href="/anh/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/site.css?v=46482a9a">
+<link rel="stylesheet" href="/site.css?v=6eae7b61">
 </head>
 <body>
 <a class="nhay" href="#chinh">Tới nội dung chính</a>
@@ -36,9 +36,9 @@
 <h3>Khi bạn tham gia chương trình Beta</h3>
 <p>Có từ bản Lumio 1.2.1, mặc định tắt, bật ở Cài đặt, Máy và cập nhật, Cập nhật. Tham gia thì máy nhận bản mới sớm hơn và bản đó sẽ có nhiều lỗi. Mục đăng ký máy bật cùng. Máy gửi:</p>
 <ul><li>Toàn bộ nhật ký hệ thống từ lúc bạn tham gia: lỗi, lúc treo, lúc khởi động lại và hoạt động của mọi ứng dụng trên máy này</li><li>Bản đang chạy, bộ nhớ, nhiệt độ, nguồn điện, kết quả cập nhật</li></ul>
-<p>Máy gửi khoảng 6 giờ một lần, sớm hơn khi có lỗi, tối đa 5 MB mỗi ngày, thẳng tới máy chủ Lumio. Trước khi lưu và gửi, máy che mật khẩu, mã truy cập, mã PIN, tên Wi-Fi, địa chỉ mạng và web, email, số điện thoại, số serial, MAC và mã thiết bị trong Home Assistant. Máy tự che nên vẫn có thể sót vài chỗ, ví dụ tên thiết bị hay tên phòng mà một ứng dụng ghi vào nhật ký.</p>
+<p>Máy gửi khoảng 6 giờ một lần, sớm hơn khi có lỗi, tối đa 5 MB mỗi ngày, thẳng tới máy chủ Lumio. Trước khi lưu và gửi, máy che mật khẩu, mã truy cập, mã PIN, tên Wi-Fi, tên nhà và phòng, địa chỉ mạng và web, email, số điện thoại, số serial, MAC và mã thiết bị trong Home Assistant. Máy tự che nên vẫn có thể sót vài chỗ, ví dụ tên một thiết bị mà một ứng dụng ghi vào nhật ký.</p>
 <p>Lumio và trợ lý AI Claude của Anthropic đọc nhật ký để tìm và sửa lỗi. Nhật ký nằm ở máy chủ Lumio và một kho riêng tư trên GitHub, dưới một mã riêng của chương trình, không kèm số serial hay tài khoản. GitHub và Claude là dịch vụ ở Hoa Kỳ.</p>
-<p>Bạn rời lúc nào cũng được, ở cùng chỗ đã bật. Máy ngừng gửi ngay, và Lumio xóa nhật ký Beta của máy trong 24 giờ kể từ khi nhận được yêu cầu; phần GitHub tự lưu bên trong có thể còn thêm một thời gian nhưng không mở được từ kho. Bản đang cài ở lại tới khi có bản chính thức mới hơn. Mục đăng ký máy vẫn bật, tắt riêng nếu muốn.</p>
+<p>Bạn rời lúc nào cũng được, ở cùng chỗ đã bật. Máy ngừng gửi ngay, và Lumio xóa nhật ký Beta của máy trong 24 giờ kể từ khi nhận được yêu cầu. Máy không có mạng lại thì nhật ký ở Lumio tự hết sau 30 ngày. Riêng GitHub có thể còn giữ bản cũ bên trong kho riêng tư đó thêm một thời gian mà Lumio không định trước được; chỉ người vào được kho mới mở được. Bản đang cài ở lại tới khi có bản chính thức mới hơn. Mục đăng ký máy vẫn bật, tắt riêng nếu muốn.</p>
 <h3>Báo cáo đi đường nào</h3>
 <p>Máy gửi thẳng tới máy chủ Lumio. Khi nối thẳng hỏng ba lần liền, máy gửi nhờ báo cáo này qua Home Assistant của chính bạn, với ít mục hơn khi gửi thẳng. Khi không nối thẳng được, yêu cầu đăng ký và yêu cầu xóa cũng đi đường này, trong gói mã hóa mà Home Assistant không đọc được. Gói đăng ký có số serial và địa chỉ MAC. Nhật ký không bao giờ đi đường này. Home Assistant chỉ chuyển tiếp, không lưu và không thêm thông tin gì về nhà bạn. Lumio biết báo cáo tới bằng đường nào. Nếu máy nối Home Assistant bằng địa chỉ http, báo cáo này không được mã hóa trên đoạn đi trong mạng nhà.</p>
 <p>Máy chủ thấy địa chỉ IP lúc nhận nhưng không ghi vào dữ liệu của máy, chỉ giữ một dạng băm trong một tới hai ngày để chặn phá hoại. Kết nối tới Lumio đi qua Cloudflare. Cloudflare thấy địa chỉ IP và về kỹ thuật đọc được nội dung đi qua, gồm số serial, MAC, nhật ký, và email cùng mã đăng nhập nếu bạn dùng tài khoản.</p>
@@ -59,7 +59,7 @@
 <tr><th scope="row">Số serial, địa chỉ MAC</th><td>Mã hóa khi lưu, trừ 4 ký tự cuối để tìm máy. Người của Lumio có quyền vẫn mở xem được số đầy đủ khi hỗ trợ, mỗi lần xem đều được ghi lại. Giữ tới khi máy được xóa</td></tr>
 <tr><th scope="row">Email của bạn, nếu có tài khoản</th><td>Mã hóa; giữ tới khi bạn xóa tài khoản, hoặc sau 12 tháng không đăng nhập và không còn máy nào</td></tr>
 <tr><th scope="row">Nhật ký để sửa lỗi</th><td>30 ngày</td></tr>
-<tr><th scope="row">Nhật ký chương trình Beta</th><td>30 ngày, không vào bản sao lưu. Sau đó chỉ còn số đếm từng lỗi, không kèm mã máy, giữ 24 tháng</td></tr>
+<tr><th scope="row">Nhật ký chương trình Beta</th><td>30 ngày, không vào bản sao lưu; bản cũ bên trong GitHub có thể lâu hơn. Sau đó chỉ còn số đếm từng lỗi, không kèm mã máy, giữ 24 tháng</td></tr>
 <tr><th scope="row">Ngày nào máy có báo, mấy lần</th><td>180 ngày</td></tr>
 <tr><th scope="row">Sự kiện, lệnh, ghi chép việc nhân viên làm và việc bạn khóa, mở máy</th><td>24 tháng</td></tr>
 <tr><th scope="row">Máy không báo gì</th><td>Xóa sau 24 tháng</td></tr>
