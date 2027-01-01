@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self' blob:; font-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types lumio">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Separate Wi-Fi for smart home devices and Home Assistant</title>
+<meta name="description" content="Which network Home Assistant, Lumio panels and smart devices belong on. Three ways to separate your Wi-Fi, step by step, and the ports Lumio uses.">
+<link rel="canonical" href="https://lumio.felixnguyen.tech/en/home-network/">
+<link rel="alternate" hreflang="vi" href="https://lumio.felixnguyen.tech/mang-wifi/">
+<link rel="alternate" hreflang="en" href="https://lumio.felixnguyen.tech/en/home-network/">
+<link rel="alternate" hreflang="x-default" href="https://lumio.felixnguyen.tech/mang-wifi/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lumio">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Separate Wi-Fi for your smart home">
+<meta property="og:description" content="Three ways, step by step, and the ports Lumio uses.">
+<meta property="og:url" content="https://lumio.felixnguyen.tech/en/home-network/">
+<meta property="og:image" content="https://lumio.felixnguyen.tech/anh/link-mang-wifi-en-2.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="A Lumio panel showing a QR code for guest Wi-Fi">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0e1014" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f4f1">
+<link rel="icon" href="/anh/icon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="/anh/icon-96.png" sizes="96x96" type="image/png">
+<link rel="icon" href="/anh/icon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="/anh/icon-lumio.svg" sizes="any" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/anh/icon-180.png">
+<link rel="preload" href="/phong/lumio-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/site.css?v=cb52a0c5">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumio", "item": "https://lumio.felixnguyen.tech/en/"}, {"@type": "ListItem", "position": 2, "name": "Separate Wi-Fi", "item": "https://lumio.felixnguyen.tech/en/home-network/"}]}]}</script>
+</head>
+<body class="sk fl">
+<a class="nhay" href="#chinh">Skip to content</a>
+<header class="dau">
+ <a class="logo" href="/en/"><img src="/anh/mark.svg" alt="" width="34" height="36"><img src="/anh/wordmark.svg" alt="Lumio" width="140" height="30"></a>
+ <nav aria-label="Main"><a href="/en/lumioflasher/">LumioFlasher</a><a href="/en/home-assistant/">Home Assistant</a><a href="/en/guides/">Guides</a><a href="/en/ai-assistant/">AI skill</a><a href="/en/whats-new/">What’s new</a></nav>
+ <a class="tieng rong" href="/may/">My panels</a>
+ <a class="tieng rong" href="/mang-wifi/" hreflang="vi" lang="vi">Tiếng Việt</a>
+ <a class="nut nuttai" href="/en/#tai">Download</a>
+ <details class="menu"><summary>Menu</summary><div><a href="/en/lumioflasher/">LumioFlasher: install Lumio</a><a href="/en/home-assistant/">Home Assistant integration</a><a href="/en/guides/">Guides for every feature</a><a href="/en/ai-assistant/">Skill for AI agents</a><a href="/en/#theme">Themes and screensavers</a><a href="/en/supported-devices/">Supported devices</a><a href="/en/#vo">Wall case</a><a href="/en/whats-new/">What’s new</a><a href="/en/#hoi">Questions</a><a href="/may/">My panels</a><a href="/mang-wifi/" hreflang="vi" lang="vi">Tiếng Việt</a></div></details>
+</header>
+<main id="chinh">
+
+<section class="mo skmo mtmo">
+ <div class="loi">
+  <h1>Separate Wi-Fi for your smart home</h1>
+  <p>Remember one thing: Home Assistant, the Lumio panels and every device Home Assistant controls at home belong on the same network. Split them and the panels go offline.</p>
+  <p class="hang"><a class="nut nutto" href="#mang-khach">The easy way</a><a class="nut vienn" href="#cong">Ports to open</a></p>
+ </div>
+ <ul class="mtdoi">
+  <li><h2>Guest network</h2><p>Right for most homes. Visitors and the TV go to the guest network, the rest stays.</p></li>
+  <li><h2>A network for devices</h2><p>For homes with many devices. Home Assistant, panels and devices all move together.</p></li>
+  <li><h2>Panels apart from Home Assistant</h2><p>For offices and hotels with a network installer. Two open ports are enough.</p></li>
+ </ul>
+</section>
+
+<section class="skcai" id="mang-khach" aria-labelledby="t-mk">
+ <h2 id="t-mk">1. Turn on the guest network</h2>
+ <div class="skcach"><p>Almost every router has one. The names differ from maker to maker.</p>
+  <ol class="skbuoc">
+   <li><h3>Turn on Guest Network</h3><p>In the router’s settings, with its own name and password.</p></li>
+   <li><h3>Keep it out of the local network</h3><p>Leave access to the local network off, often called Access my local network.</p></li>
+   <li><h3>Choose what moves</h3><p>Visitors’ phones, the TV, the robot vacuum and devices you only use in the maker’s app. Home Assistant, the panels, and the lights and cameras it controls stay.</p></li>
+  </ol></div>
+ <div class="skcach mwso"><div><h3>Main network</h3><ul><li class="nha">Home Assistant</li><li class="nha">Lumio panels</li><li class="nha">Lights, switches, cameras</li><li>Your phones and computers</li></ul></div><p><b class="mwx">✕ No access</b></p><div><h3>Guest network</h3><ul><li>Visitors’ phones</li><li>TV, robot vacuum</li></ul></div></div>
+</section>
+
+<section class="skcai" id="mang-thiet-bi" aria-labelledby="t-mt">
+ <h2 id="t-mt">2. Move the whole smart home</h2>
+ <div class="skcach"><p>First check that the router lets the main network reach the device network. Some block both directions, and then phones at home cannot open Home Assistant. If yours does, use option 1.</p>
+  <ol class="skbuoc">
+   <li><h3>Create the network</h3><p>Choose WPA2 or WPA2/WPA3, turn 2.4 GHz on and client isolation off. A Lumio panel cannot join a WPA3-only network.</p></li>
+   <li><h3>Move Home Assistant first</h3><p>Give it a fixed address in the router.</p></li>
+   <li><h3>Then each panel</h3><p>On the panel: Settings, Connections, Wi-Fi settings, then the new network. Home Assistant finds it again in a few minutes, no pairing needed.</p></li>
+   <li><h3>Move the devices, then set the rule</h3><p>Allow main to devices and block the other way. Change Home Assistant’s address in the phone app if it is a new one.</p></li>
+  </ol></div>
+ <div class="skcach mwso"><div><h3>Main network</h3><ul><li>Phones</li><li>Computers, storage</li></ul></div><p><b class="mwv">Allowed</b><br><b class="mwx mwn">Blocked</b></p><div><h3>Device network</h3><ul><li class="nha">Home Assistant</li><li class="nha">Lumio panels</li><li class="nha">Lights, switches, cameras</li></ul></div></div>
+</section>
+
+<section class="flrom" id="cong" aria-labelledby="t-cong">
+ <h2 id="t-cong">3. Panels apart from Home Assistant</h2>
+ <table class="mtbang">
+  <thead><tr><th scope="col">From → to</th><th scope="col">Port</th><th scope="col">What for</th></tr></thead>
+  <tbody>
+   <tr><th scope="row">Lumio panel → Home Assistant</th><td>TCP 8123</td><td>States, control, camera pictures. Use your own port if you changed it.</td></tr>
+   <tr><th scope="row">Home Assistant → Lumio panel</th><td>TCP 8766</td><td>Pairing, settings, messages, calls between panels</td></tr>
+   <tr><th scope="row">Lumio panel ↔ Home Assistant</th><td>UDP 5353</td><td>Finding each other (mDNS). Without it, type the address.</td></tr>
+   <tr><th scope="row">Lumio panel → Internet</th><td>TCP 443, UDP 123</td><td>Updates, the clock, registration if you turn it on</td></tr>
+   <tr><th scope="row">Lumio panel → Luxpower inverter</th><td>TCP 8000</td><td>Only when the panel reads the inverter itself, from 1.2.1</td></tr>
+   <tr><th scope="row">Lumio panel → MQTT server</th><td>TCP 1883, 8883</td><td>Only if you turn MQTT on</td></tr>
+   <tr><th scope="row">Home Assistant → Tuya devices at home</th><td>TCP 6668, UDP 6666, 6667, 7000</td><td>Must share Home Assistant’s network; open ports are not enough</td></tr>
+  </tbody>
+ </table>
+ <p class="ban">The first two rows are required. Panels never talk to each other directly: messages and calls go through Home Assistant. The ports come from Lumio’s code; we have not tried every router.</p>
+</section>
+
+<section class="skcan" aria-labelledby="t-loi">
+ <h2 id="t-loi">If something stops working</h2>
+ <dl>
+  <div><dt>The panel cannot reach Home Assistant</dt><dd>Check that both are on the same network and that client isolation is off there.</dd></div>
+  <div><dt>Home Assistant shows the panel offline</dt><dd>If the panel still controls your home, port 8766 to the panel is blocked. Otherwise type the panel’s address under Reconfigure. <a href="/en/home-assistant/">Home Assistant guide</a></dd></div>
+  <div><dt>The panel cannot join the new network</dt><dd>Set the network to WPA2 and turn 2.4 GHz on.</dd></div>
+ </dl>
+</section>
+</main>
+<footer class="chan">
+ <nav aria-label="Footer">
+  <div><h2>Downloads</h2><a href="/en/lumioflasher/">LumioFlasher for Windows</a><a href="https://github.com/Felix-Nguyen05/lumio-ha/releases/latest/download/lumio_panel.zip">Home Assistant integration (ZIP)</a><a href="/en/ai-assistant/">Skill for AI agents</a><a href="/en/lumioflasher/#rom">Lumio 1.2.1 ROM</a></div>
+  <div><h2>Guides</h2><a href="/en/lumioflasher/#nap">Install Lumio</a><a href="/en/home-assistant/">Set up Home Assistant</a><a href="/en/guides/">Use every feature</a><a href="/en/home-network/">Separate Wi-Fi</a><a href="/en/#cap-nhat">Update to a new version</a><a href="/en/#hoi">Questions</a></div>
+  <div><h2>Lumio</h2><a href="/en/whats-new/">Release history</a><a href="/en/#thu">Try the interface</a><a href="/en/supported-devices/">Supported devices</a><a href="/en/#vo">Wall case</a><a href="/may/">My panels</a></div>
+  <div><h2>Contact</h2><a href="https://felixnguyen.tech/en/lumio-feedback/">Report a problem</a><a href="https://felixnguyen.tech/">Felix Nguyễn</a><a href="https://github.com/Felix-Nguyen05">GitHub</a><a href="/en/privacy/">Privacy</a></div>
+ </nav>
+ <p>Lumio is an independent project. Sunmi, Home Assistant and the brand names on this site belong to their respective owners.</p>
+</footer>
+</body>
+</html>
