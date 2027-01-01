@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self' blob:; font-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types lumio">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lumio release history: everything from 1.0.0 to 1.2.0</title>
+<meta name="description" content="Every change in Lumio from 1.0.0 to 1.2.0: the wall panel, assistant, device cards, holiday themes, Home Assistant integration and LumioFlasher, with release dates.">
+<link rel="canonical" href="https://lumio.felixnguyen.tech/en/whats-new/">
+<link rel="alternate" hreflang="vi" href="https://lumio.felixnguyen.tech/co-gi-moi/">
+<link rel="alternate" hreflang="en" href="https://lumio.felixnguyen.tech/en/whats-new/">
+<link rel="alternate" hreflang="x-default" href="https://lumio.felixnguyen.tech/co-gi-moi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What’s new in Lumio">
+<meta property="og:image" content="https://lumio.felixnguyen.tech/anh/chia-se-en.jpg">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="/anh/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/site.css?v=3c99cddf">
+</head>
+<body>
+<a class="nhay" href="#chinh">Skip to content</a>
+<header class="dau">
+ <a class="logo" href="/en/"><img src="/anh/mark.svg" alt="" width="34" height="36"><img src="/anh/wordmark.svg" alt="Lumio" width="140" height="30"></a>
+ <a class="tieng" href="/co-gi-moi/" hreflang="vi" lang="vi">Tiếng Việt</a>
+</header>
+<main id="chinh" class="van nhatky">
+<h1>What has changed in Lumio</h1>
+<p class="gt">Everything new since the first official release, latest at the top. Anything tested only in a virtual machine says so.</p>
+<ul class="mucluc"><li><a href="#v120">1.2.0</a></li><li><a href="#v111">1.1.1</a></li><li><a href="#v110">1.1.0</a></li><li><a href="#v100">1.0.0</a></li><li><a href="#ha">Home Assistant</a></li><li><a href="#kho">The store</a></li><li><a href="#flasher">LumioFlasher</a></li></ul>
+
+<article id="v120"><h2>Lumio 1.2.0</h2><p class="ban">1 January 2027, for V1s and P1 (4G)</p>
+ <img src="/anh/m-keo-en.webp" width="1280" height="646" alt="The new pull-down panel: brightness, volume, lights, air conditioner, curtain, fan, door lock">
+ <div class="cot">
+ <div><h3>Home screen</h3><ul>
+  <li>A pull-down panel you arrange yourself: pick lights, curtains and scenes, move and resize tiles.</li>
+  <li>Slide brightness and volume right on the tile.</li>
+  <li>Cards for clock faces, lunar dates and holiday countdowns.</li>
+  <li>A Whole home card that counts lights, air conditioners, locks, cameras, gates, curtains and fans.</li>
+  <li>Scene cards with pictures that show when a scene is running and when it last ran.</li>
+  <li>Find cards by typing their name.</li></ul></div>
+ <div><h3>Assistant</h3><ul>
+  <li>Answers sooner and loses fewer first words.</li>
+  <li>Keeps listening after an answer, so you need not call it again.</li>
+  <li>You can type a question instead of speaking.</li>
+  <li>The panel and Home Assistant now share one set of assistant settings.</li>
+  <li>The wake phrase stays off until you turn it on.</li></ul></div>
+ <div><h3>Connection and settings</h3><ul>
+  <li>When Home Assistant is out of reach, the panel shows which link is broken and lets you retry or pair another server.</li>
+  <li>Settings regrouped into six sections.</li>
+  <li>Turn Home Assistant automations on and off under Connections.</li>
+  <li>Set night hours for the screen to turn off. Off by default.</li></ul></div>
+ <div><h3>Themes and the whole home</h3><ul>
+  <li>Eight holiday sets that switch on by themselves. Tested only in a virtual machine so far.</li>
+  <li>Text messages between panels, maintenance mode, and copying settings from one panel to another. Needs integration 0.7.0. Messages and copying have not been tried between two real panels yet.</li>
+  <li>Registered panels report their state about every 5 minutes; before, it was about every hour.</li></ul></div>
+ </div>
+ <p class="ban">It has run on one real V1s Ver 2, in a short test. The V1s Ver 1 and P1 (4G) builds have only been checked on a computer and in a virtual machine.</p>
+ <p class="hang"><a class="nut" href="/en/#cap-nhat">How to get 1.2.0</a><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-releases/releases">Full notes on GitHub</a></p>
+</article>
+
+<article id="v111"><h2>Lumio 1.1.1</h2><p class="ban">31 December 2026</p>
+ <ul><li>Touching the arrow at the edge changes the page and no longer presses a hidden card.</li>
+ <li>When the screen turns itself off it goes fully black instead of keeping the last picture.</li>
+ <li>Simple mode also needs a one-second hold to open a gate or garage door.</li>
+ <li>Pick cards and card sizes by picture, several at once.</li>
+ <li>A What’s new screen after each update, under a minute long, with a Skip button.</li>
+ <li>Hold to edit is now off by default, so nobody rearranges the home screen by mistake.</li></ul>
+</article>
+
+<article id="v110"><h2>Lumio 1.1.0</h2><p class="ban">31 December 2026</p>
+ <div class="cot">
+ <div><h3>Added</h3><ul>
+  <li>Redrawn cards for 21 kinds of device, now including robot vacuums, water heaters, valves, smoke, gas and leak sensors.</li>
+  <li>Unlocking doors and opening gates, garage doors and valves takes a one-second hold.</li>
+  <li>Automatic screen-off, and the camera can wake it when someone comes near. Off by default, and no pictures are stored.</li>
+  <li>A Power page with voltage, supply type and the temperature inside the case. From 55 °C it warns you and dims the screen.</li>
+  <li>Draws up to 2 A straight from a 5 V supply.</li>
+  <li>A 45-second welcome film, a redrawn first setup and the Warm wood sound set.</li>
+  <li>A Lumio code replaces the Sunmi serial number on the info page.</li>
+  <li>The panel looks for a new system version once a day and tells you. It never installs by itself.</li></ul></div>
+ <div><h3>Fixed</h3><ul>
+  <li>Swiping across a card no longer counts as a tap.</li>
+  <li>Touching a dark screen only wakes it and presses nothing underneath.</li>
+  <li>A panel that is not connected no longer closes the app on the 31st.</li>
+  <li>A refused registration now says so instead of spinning forever.</li>
+  <li>The Bluetooth list no longer shows a printer that is not there.</li></ul></div>
+ </div>
+</article>
+
+<article id="v100"><h2>Lumio 1.0.0</h2><p class="ban">27 December 2026, the first official release</p>
+ <img src="/anh/m-nang-luong-en.webp" width="1280" height="720" loading="lazy" alt="The Energy page: this month’s cost, price tiers and a 24-hour chart">
+ <ul><li>Energy cards: 9 styles for solar, 6 for household use, with Vietnam’s tiered electricity price built in.</li>
+ <li>Two card styles for lights, fans, air conditioners and purifiers.</li>
+ <li>Camera video on the panel.</li>
+ <li>An alarm that is already ringing when the panel starts still shows a red banner and sounds.</li>
+ <li>Register a panel with Lumio for remote help. Off by default.</li></ul>
+</article>
+
+<article id="ha"><h2>Home Assistant integration</h2><p class="ban">0.7.0 on 1 January 2027, 0.6.0 on 31 December 2026</p>
+ <div class="hamay"><img src="/anh/ha-rieng-en.webp" width="780" height="1688" loading="lazy" alt="One panel’s own page"><img src="/anh/ha-phong-en.webp" width="780" height="1688" loading="lazy" alt="The Living room page"><img src="/anh/ha-man-en.webp" width="780" height="1688" loading="lazy" alt="The Lumio panels page"></div>
+ <div class="cot">
+ <div><h3>0.7.0</h3><ul>
+  <li>A page for each panel, and it works on a phone.</li>
+  <li>Set a wallpaper from your phone, copy settings to other panels and undo for 7 days.</li>
+  <li>Change theme and sounds for every panel at once.</li>
+  <li>Two questions after pairing. The voice assistant installs itself with your Google AI Studio key.</li>
+  <li>A Help page with pictures for eight common tasks.</li></ul></div>
+ <div><h3>0.6.0</h3><ul>
+  <li>A Home page that gathers smoke, gas and leak alerts, open doors, low batteries and everything that is on.</li>
+  <li>A Lumio panels page with the state of every panel and one button to update their apps in turn.</li>
+  <li>Turn off a room or the whole home in one tap, with a Turn back on button.</li>
+  <li>Update a panel’s system through Home Assistant.</li></ul></div>
+ </div>
+ <p class="hang"><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-ha/releases">Notes and downloads</a></p>
+</article>
+
+<article id="kho"><h2>The store</h2><p class="ban">104 packs, latest batch on 1 January 2027</p>
+ <img src="/anh/bo-trung-thu-toi-en.webp" width="1280" height="720" loading="lazy" alt="Home screen wearing the Mid-Autumn set">
+ <ul><li>18 themes, 16 card sets, 5 icon sets, 16 sound sets, 23 screensavers and 18 intros.</li>
+ <li>Eight holiday sets: Lunar New Year, Mid-Autumn, Christmas, New Year, Hùng Kings Day, National Day, Flowers and Birthday.</li>
+ <li>Download and switch on the panel, or from Home Assistant.</li></ul>
+</article>
+
+<article id="flasher"><h2>LumioFlasher 0.23.0</h2><p class="ban">1 January 2027</p>
+ <ul><li>Pictures and films of the panel in the new Lumio case show every move and ring the keys to press.</li>
+ <li>Each step tells you what the panel’s own screen should show.</li>
+ <li>It still supports panels in the Sunmi case, and the P1 (4G) gets its own reminders.</li>
+ <li>This version passed automated tests and has not installed a real device yet.</li></ul>
+ <p class="hang"><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-flasher/releases/latest">Get LumioFlasher</a></p>
+</article>
+</main>
+<footer><p>Lumio · <a href="https://felixnguyen.tech/">Felix Nguyễn</a></p><p><a href="/en/">Home page</a><a href="/en/privacy/">Privacy</a></p></footer>
+</body>
+</html>

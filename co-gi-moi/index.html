@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self' blob:; font-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types lumio">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lumio có gì mới: mọi thay đổi từ 1.0.0 tới 1.2.0</title>
+<meta name="description" content="Mọi điểm mới của Lumio từ bản 1.0.0 tới 1.2.0: giao diện trên tường, trợ lý, bộ thẻ, theme theo dịp, tích hợp Home Assistant và LumioFlasher, kèm ngày phát hành.">
+<link rel="canonical" href="https://lumio.felixnguyen.tech/co-gi-moi/">
+<link rel="alternate" hreflang="vi" href="https://lumio.felixnguyen.tech/co-gi-moi/">
+<link rel="alternate" hreflang="en" href="https://lumio.felixnguyen.tech/en/whats-new/">
+<link rel="alternate" hreflang="x-default" href="https://lumio.felixnguyen.tech/co-gi-moi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Lumio có gì mới">
+<meta property="og:image" content="https://lumio.felixnguyen.tech/anh/chia-se-vi.jpg">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="/anh/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/site.css?v=3c99cddf">
+</head>
+<body>
+<a class="nhay" href="#chinh">Tới nội dung chính</a>
+<header class="dau">
+ <a class="logo" href="/"><img src="/anh/mark.svg" alt="" width="34" height="36"><img src="/anh/wordmark.svg" alt="Lumio" width="140" height="30"></a>
+ <a class="tieng" href="/en/whats-new/" hreflang="en" lang="en">English</a>
+</header>
+<main id="chinh" class="van nhatky">
+<h1>Lumio đã đổi những gì</h1>
+<p class="gt">Mọi điểm mới từ bản chính thức đầu tiên tới nay, mới nhất ở trên. Phần nào mới thử trong máy ảo đều ghi rõ.</p>
+<ul class="mucluc"><li><a href="#v120">1.2.0</a></li><li><a href="#v111">1.1.1</a></li><li><a href="#v110">1.1.0</a></li><li><a href="#v100">1.0.0</a></li><li><a href="#ha">Home Assistant</a></li><li><a href="#kho">Kho giao diện</a></li><li><a href="#flasher">LumioFlasher</a></li></ul>
+
+<article id="v120"><h2>Lumio 1.2.0</h2><p class="ban">01/01/2027, cho V1s và P1 (4G)</p>
+ <img src="/anh/m-keo-vi.webp" width="1280" height="646" alt="Bảng kéo xuống mới: độ sáng, âm lượng, đèn, điều hòa, rèm, quạt, khóa cửa">
+ <div class="cot">
+ <div><h3>Màn chính</h3><ul>
+  <li>Bảng kéo xuống tự xếp: chọn đèn, rèm, ngữ cảnh, đổi chỗ và đổi cỡ từng ô.</li>
+  <li>Kéo độ sáng và âm lượng ngay trên ô.</li>
+  <li>Thẻ mặt đồng hồ, lịch âm, đếm ngược ngày lễ.</li>
+  <li>Thẻ Cả nhà đếm đèn, điều hòa, khóa, camera, cổng, rèm, quạt.</li>
+  <li>Thẻ ngữ cảnh có tranh, báo đang chạy và lần chạy gần nhất.</li>
+  <li>Tìm thẻ bằng tên, gõ không dấu cũng ra.</li></ul></div>
+ <div><h3>Trợ lý</h3><ul>
+  <li>Trả lời sớm hơn, ít mất chữ đầu câu.</li>
+  <li>Trả lời xong thì nghe tiếp, không phải gọi lại.</li>
+  <li>Gõ được câu hỏi thay vì nói.</li>
+  <li>Cài đặt trợ lý trên máy và trong Home Assistant nay là một.</li>
+  <li>Câu gọi vẫn tắt cho tới khi bạn bật.</li></ul></div>
+ <div><h3>Kết nối và cài đặt</h3><ul>
+  <li>Mất Home Assistant thì máy chỉ ra chặng đang hỏng, cho thử lại hoặc ghép máy chủ khác.</li>
+  <li>Cài đặt xếp lại thành sáu nhóm.</li>
+  <li>Bật, tắt tự động hóa của Home Assistant ở mục Kết nối.</li>
+  <li>Đặt giờ tắt màn ban đêm, mặc định tắt.</li></ul></div>
+ <div><h3>Theme và cả nhà</h3><ul>
+  <li>Tám bộ theme theo dịp, tới ngày lễ máy tự đổi. Mới thử trong máy ảo.</li>
+  <li>Nhắn chữ giữa các màn, chế độ bảo trì, chép cài đặt từ màn này sang màn khác. Cần tích hợp 0.7.0. Nhắn chữ và chép giữa hai màn thật chưa được thử.</li>
+  <li>Máy đã đăng ký báo tình trạng khoảng 5 phút một lần, trước đây khoảng mỗi giờ.</li></ul></div>
+ </div>
+ <p class="ban">Đã chạy trên một máy V1s Ver 2 thật, thời gian thử còn ngắn. V1s Ver 1 và P1 (4G) mới kiểm trên máy tính và máy ảo.</p>
+ <p class="hang"><a class="nut" href="/#cap-nhat">Cách lên 1.2.0</a><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-releases/releases">Ghi chú đầy đủ trên GitHub</a></p>
+</article>
+
+<article id="v111"><h2>Lumio 1.1.1</h2><p class="ban">31/12/2026</p>
+ <ul><li>Chạm mũi tên ở mép màn chính thì sang trang, không còn bấm trúng thẻ đang khuất.</li>
+ <li>Màn tự tắt thì đen hẳn, không giữ hình cũ bên dưới.</li>
+ <li>Chế độ Đơn giản cũng phải giữ một giây mới mở cổng, cửa cuốn.</li>
+ <li>Chọn thẻ và cỡ thẻ bằng hình, thêm nhiều thẻ một lần.</li>
+ <li>Sau mỗi lần cập nhật có màn Có gì mới, chưa đầy một phút, có nút Bỏ qua.</li>
+ <li>Giữ thẻ để chỉnh sửa nay tắt sẵn, để khỏi đổi nhầm màn chính.</li></ul>
+</article>
+
+<article id="v110"><h2>Lumio 1.1.0</h2><p class="ban">31/12/2026</p>
+ <div class="cot">
+ <div><h3>Thêm mới</h3><ul>
+  <li>Bộ thẻ vẽ mới cho 21 loại thiết bị, có thêm robot hút bụi, bình nóng lạnh, van, báo khói, báo gas, rò nước.</li>
+  <li>Mở khóa, mở cổng, cửa cuốn và van phải giữ một giây.</li>
+  <li>Tự tắt màn hình, mở lại khi camera thấy người. Mặc định tắt, hình không lưu.</li>
+  <li>Trang Nguồn điện: điện áp, loại nguồn, nhiệt độ khoang máy. Từ 55 °C máy báo nóng và giảm sáng.</li>
+  <li>Lấy thẳng tới 2 A từ nguồn 5 V.</li>
+  <li>Phim chào 45 giây, phần cài đặt lần đầu vẽ lại, bộ tiếng Gỗ ấm.</li>
+  <li>Mã Lumio thay cho số sê-ri của Sunmi ở trang thông tin máy.</li>
+  <li>Mỗi ngày máy tự tìm bản hệ thống mới và báo, không tự cài.</li></ul></div>
+ <div><h3>Sửa lỗi</h3><ul>
+  <li>Vuốt trên thẻ không còn thành chạm.</li>
+  <li>Chạm lúc màn tối chỉ đánh thức máy, không bấm nhầm nút bên dưới.</li>
+  <li>Máy chưa nối Home Assistant không còn thoát ứng dụng vào ngày 31.</li>
+  <li>Đăng ký máy bị từ chối thì báo rõ, không còn quay mãi.</li>
+  <li>Danh sách Bluetooth không còn máy in giả.</li></ul></div>
+ </div>
+</article>
+
+<article id="v100"><h2>Lumio 1.0.0</h2><p class="ban">27/12/2026, bản chính thức đầu tiên</p>
+ <img src="/anh/m-nang-luong-vi.webp" width="1280" height="720" loading="lazy" alt="Trang Năng lượng: tiền điện tháng này, bậc giá EVN và biểu đồ 24 giờ">
+ <ul><li>Thẻ năng lượng: 9 kiểu cho điện mặt trời, 6 kiểu cho điện nhà dùng, tính được tiền điện theo bậc EVN.</li>
+ <li>Hai kiểu thẻ cho đèn, quạt, điều hòa và máy lọc.</li>
+ <li>Xem camera bằng video ngay trên màn.</li>
+ <li>Báo động đang kêu lúc máy khởi động vẫn hiện băng đỏ và phát tiếng.</li>
+ <li>Đăng ký máy với Lumio để được hỗ trợ từ xa, mặc định tắt.</li></ul>
+</article>
+
+<article id="ha"><h2>Tích hợp Home Assistant</h2><p class="ban">0.7.0 phát hành 01/01/2027, 0.6.0 phát hành 31/12/2026</p>
+ <div class="hamay"><img src="/anh/ha-rieng-vi.webp" width="780" height="1688" loading="lazy" alt="Trang riêng của một màn"><img src="/anh/ha-phong-vi.webp" width="780" height="1688" loading="lazy" alt="Trang Phòng khách"><img src="/anh/ha-man-vi.webp" width="780" height="1688" loading="lazy" alt="Trang Màn Lumio"></div>
+ <div class="cot">
+ <div><h3>0.7.0</h3><ul>
+  <li>Mỗi màn một trang riêng, dùng được trên điện thoại.</li>
+  <li>Chọn hình nền từ điện thoại, chép cài đặt sang màn khác và hoàn tác trong 7 ngày.</li>
+  <li>Đổi theme và bộ tiếng cho cả nhà một lần.</li>
+  <li>Ghép xong chỉ trả lời hai câu. Trợ lý giọng nói tự cài bằng khóa Google AI Studio của bạn.</li>
+  <li>Trang Hướng dẫn có ảnh cho tám việc hay hỏi.</li></ul></div>
+ <div><h3>0.6.0</h3><ul>
+  <li>Trang Nhà: khói, gas, rò nước, cửa đang mở, pin yếu, thiết bị đang bật, thấy hết ở một chỗ.</li>
+  <li>Trang Màn Lumio: trạng thái mọi màn, cập nhật ứng dụng lần lượt bằng một nút.</li>
+  <li>Tắt đèn cả phòng hay cả nhà bằng một chạm, có nút Bật lại.</li>
+  <li>Cập nhật hệ thống của màn qua Home Assistant.</li></ul></div>
+ </div>
+ <p class="hang"><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-ha/releases">Ghi chú và tải về</a></p>
+</article>
+
+<article id="kho"><h2>Kho giao diện</h2><p class="ban">104 gói, đợt mới nhất 01/01/2027</p>
+ <img src="/anh/bo-trung-thu-toi-vi.webp" width="1280" height="720" loading="lazy" alt="Màn chính mặc bộ Trung thu">
+ <ul><li>18 theme, 16 bộ thẻ, 5 bộ biểu tượng, 16 bộ tiếng, 23 màn chờ, 18 đoạn giới thiệu.</li>
+ <li>Tám bộ theo dịp: Tết, Trung thu, Giáng sinh, Năm mới, Giỗ Tổ, Quốc khánh, Ngày hoa, Sinh nhật.</li>
+ <li>Tải và đổi ngay trên máy, hoặc đổi từ Home Assistant.</li></ul>
+</article>
+
+<article id="flasher"><h2>LumioFlasher 0.23.0</h2><p class="ban">01/01/2027</p>
+ <ul><li>Hình và phim máy trong vỏ Lumio mới, chỉ từng động tác, khoanh sáng phím phải nhấn.</li>
+ <li>Mỗi bước cho biết màn hình máy phải đang hiện gì.</li>
+ <li>Máy còn vỏ Sunmi vẫn dùng được. P1 (4G) có phần nhắc riêng.</li>
+ <li>Bản này đã qua kiểm thử tự động, chưa nạp thử trên máy thật.</li></ul>
+ <p class="hang"><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-flasher/releases/latest">Tải LumioFlasher</a></p>
+</article>
+</main>
+<footer><p>Lumio · <a href="https://felixnguyen.tech/">Felix Nguyễn</a></p><p><a href="/">Trang giới thiệu</a><a href="/quyen-rieng-tu/">Quyền riêng tư</a></p></footer>
+</body>
+</html>
