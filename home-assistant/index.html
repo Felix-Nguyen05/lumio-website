@@ -32,7 +32,7 @@
 <link rel="apple-touch-icon" href="/anh/icon-180.png">
 <link rel="preload" href="/phong/lumio-regular.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="/site.css?v=d37c3daa">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumio", "item": "https://lumio.felixnguyen.tech/"}, {"@type": "ListItem", "position": 2, "name": "Home Assistant", "item": "https://lumio.felixnguyen.tech/home-assistant/"}]}, {"@id": "https://lumio.felixnguyen.tech/home-assistant/#app", "name": "Lumio Panel", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Home Assistant 2026.11", "softwareVersion": "0.8.1", "downloadUrl": "https://github.com/Felix-Nguyen05/lumio-ha/releases/latest/download/lumio_panel.zip", "description": "Tích hợp Home Assistant để ghép, quản lý, sao lưu và cập nhật màn Lumio", "screenshot": "https://lumio.felixnguyen.tech/anh/hd-man-vi.webp", "@type": "SoftwareApplication", "url": "https://lumio.felixnguyen.tech/home-assistant/", "inLanguage": ["vi", "en"], "author": {"@id": "https://lumio.felixnguyen.tech/#felix"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "VND"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumio", "item": "https://lumio.felixnguyen.tech/"}, {"@type": "ListItem", "position": 2, "name": "Home Assistant", "item": "https://lumio.felixnguyen.tech/home-assistant/"}]}, {"@id": "https://lumio.felixnguyen.tech/home-assistant/#app", "name": "Lumio Panel", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Home Assistant 2026.11", "softwareVersion": "0.9.0", "downloadUrl": "https://github.com/Felix-Nguyen05/lumio-ha/releases/latest/download/lumio_panel.zip", "description": "Tích hợp Home Assistant để ghép, quản lý, sao lưu và cập nhật màn Lumio", "screenshot": "https://lumio.felixnguyen.tech/anh/hd-man-vi.webp", "@type": "SoftwareApplication", "url": "https://lumio.felixnguyen.tech/home-assistant/", "inLanguage": ["vi", "en"], "author": {"@id": "https://lumio.felixnguyen.tech/#felix"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "VND"}}]}</script>
 <script src="/chung.js?v=90329170" defer></script>
 </head>
 <body class="sk fl">
@@ -52,7 +52,7 @@
   <h1>Nối màn Lumio với Home Assistant</h1>
   <p>Cài tích hợp Lumio Panel, nhập mã 6 số trên màn, trả lời hai câu hỏi. Đèn, rèm, điều hòa đã có trong Home Assistant tự hiện lên màn theo từng phòng.</p>
   <p class="hang"><a class="nut nutto" href="https://my.home-assistant.io/redirect/marketplace_repository/?owner=Felix-Nguyen05&amp;repository=lumio-ha&amp;category=integration">Thêm vào Home Assistant</a><a class="nut vienn" href="#ghep">Xem cách ghép màn</a></p>
-  <p class="ban">Miễn phí, mã nguồn mở. Bản 0.8.1, không cần cài thêm thẻ hay tiện ích của bên thứ ba.</p>
+  <p class="ban">Miễn phí, mã nguồn mở. Bản 0.9.0, không cần cài thêm thẻ hay tiện ích của bên thứ ba.</p>
  </div>
  <figure><picture><source media="(max-width: 45rem)" srcset="/anh/hd-nha-nho-vi.webp" width="780" height="1176"><img class="cua" src="/anh/hd-nha-vi.webp" width="1600" height="1080" fetchpriority="high" alt="Trang Lumio trong Home Assistant của một nhà mẫu: thiết bị hay dùng, ngữ cảnh và các phòng"></picture>
   <figcaption>Trang Lumio thật trong Home Assistant, dữ liệu nhà mẫu.</figcaption></figure>
@@ -61,7 +61,7 @@
 <section class="skcan" aria-labelledby="t-can">
  <h2 id="t-can">Cần có ba thứ</h2>
  <dl>
-  <div><dt>Home Assistant 2026.11 trở lên</dt><dd>Đăng nhập bằng tài khoản quản trị. Xem số bản ở Cài đặt, Giới thiệu.</dd></div>
+  <div><dt>Home Assistant 2026.11 trở lên</dt><dd>Đăng nhập bằng tài khoản quản trị. Nên lên từ 2026.12.2, vì bản cũ hơn có một lỗ hổng bảo mật nghiêm trọng. Xem số bản ở Cài đặt, Giới thiệu.</dd></div>
   <div><dt>Một màn đang chạy Lumio</dt><dd>Màn và Home Assistant phải cùng mạng trong nhà. <a href="/lumioflasher/">Máy chưa có Lumio? Cài bằng LumioFlasher</a></dd></div>
   <div><dt>Thiết bị đã gán phòng</dt><dd>Mỗi phòng trong Home Assistant thành một trang trên màn. Thiết bị chưa gán phòng thì chưa tự lên. Báo khói, gas, rò nước và báo động luôn hiện.</dd></div>
  </dl>
@@ -110,7 +110,7 @@
   <li><div><h3><button type="button">4. Dùng trợ lý giọng nói không?</button></h3><p>Cần một khóa Google AI Studio miễn phí. Chưa có thì chọn <b>Để sau</b>, mọi phần khác vẫn chạy. Xong bước này, bấm <b>Thêm trang Lumio vào thanh bên</b> để quản lý màn ngay trong Home Assistant.</p></div>
    <picture><source media="(max-width: 45rem)" srcset="/anh/gh-noi-nho-vi.webp" width="780" height="1000"><img class="cua" src="/anh/gh-noi-vi.webp" width="1200" height="1186" loading="lazy" alt="Câu hỏi Trợ lý giọng nói với hai lựa chọn Dùng trợ lý giọng nói và Để sau"></picture></li>
  </ul>
- <p class="ban">Ảnh chụp trên Home Assistant 2026.12.4 với tích hợp 0.8.1 và một màn mẫu.</p>
+ <p class="ban">Ảnh chụp trên Home Assistant 2026.12.4 với một màn mẫu.</p>
 </section>
 
 <section class="skvi du" id="trang" aria-labelledby="t-trang">
@@ -142,6 +142,8 @@
   <div><dt>Trợ lý giọng nói</dt><dd>Khóa Google AI Studio miễn phí, dán ở Cài nhanh và kiểm tra. Lumio tự tạo trợ lý.</dd></div>
   <div><dt>Gọi bằng lời</dt><dd>openWakeWord qua Wyoming. Trên Home Assistant OS, Lumio tự cài. Hiện dùng câu có sẵn như “Okay Nabu”.</dd></div>
   <div><dt>Giọng đọc không qua đám mây</dt><dd>Piper qua Wyoming. Trên Home Assistant OS, Lumio cũng tự cài. <a href="https://github.com/Felix-Nguyen05/lumio-ha/blob/main/docs/voice-local.vi.md">Cách cài Piper</a></dd></div>
+  <div><dt>Nhắn cho cả nhà bằng giọng nói</dt><dd>Trợ lý giọng nói ở trên, màn có ứng dụng từ 1.2.0. Nói “thông báo cả nhà xuống ăn cơm”, các màn kia hiện chữ lớn và đọc to.</dd></div>
+  <div><dt>Thiết bị Tuya trong mạng nhà</dt><dd>Mở Cài đặt, Thiết bị &amp; dịch vụ, Lumio Panel, bấm nút thêm, chọn <b>Thiết bị Tuya trong nhà</b>, rồi quét mã bằng app Smart Life hoặc Tuya Smart. Không phải cài gì thêm. Thử nghiệm, chưa thử đủ thiết bị thật. <a href="https://github.com/Felix-Nguyen05/lumio-ha/blob/main/README.vi.md#thiết-bị-tuya-trong-mạng-nhà-thử-nghiệm">Cách thêm</a></dd></div>
   <div><dt>Thẻ năng lượng</dt><dd>Bảng Năng lượng của Home Assistant đã khai cảm biến công suất, và Recorder đang bật.</dd></div>
   <div><dt>Tự cập nhật ban đêm</dt><dd>Tạo tự động hóa từ blueprint Lumio · Tự cập nhật tiện ích, chọn giờ chạy. Chỉ dùng được khi cài qua Marketplace.</dd></div>
   <div><dt>MQTT</dt><dd>Đường phụ cho 14 thực thể cơ bản, hợp với Node-RED. Ghép màn và cập nhật vẫn đi qua tích hợp Lumio Panel. <a href="https://github.com/Felix-Nguyen05/lumio-ha/blob/main/docs/mqtt.md">Cách bật MQTT</a></dd></div>
