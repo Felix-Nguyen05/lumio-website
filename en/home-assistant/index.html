@@ -32,7 +32,7 @@
 <link rel="apple-touch-icon" href="/anh/icon-180.png">
 <link rel="preload" href="/phong/lumio-regular.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="/site.css?v=d37c3daa">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumio", "item": "https://lumio.felixnguyen.tech/en/"}, {"@type": "ListItem", "position": 2, "name": "Home Assistant", "item": "https://lumio.felixnguyen.tech/en/home-assistant/"}]}, {"@id": "https://lumio.felixnguyen.tech/home-assistant/#app", "name": "Lumio Panel", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Home Assistant 2026.11", "softwareVersion": "0.8.1", "downloadUrl": "https://github.com/Felix-Nguyen05/lumio-ha/releases/latest/download/lumio_panel.zip", "description": "Home Assistant integration that pairs, manages, backs up and updates Lumio panels", "screenshot": "https://lumio.felixnguyen.tech/anh/hd-man-en.webp", "@type": "SoftwareApplication", "url": "https://lumio.felixnguyen.tech/en/home-assistant/", "inLanguage": ["vi", "en"], "author": {"@id": "https://lumio.felixnguyen.tech/#felix"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "VND"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumio", "item": "https://lumio.felixnguyen.tech/en/"}, {"@type": "ListItem", "position": 2, "name": "Home Assistant", "item": "https://lumio.felixnguyen.tech/en/home-assistant/"}]}, {"@id": "https://lumio.felixnguyen.tech/home-assistant/#app", "name": "Lumio Panel", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Home Assistant 2026.11", "softwareVersion": "0.9.0", "downloadUrl": "https://github.com/Felix-Nguyen05/lumio-ha/releases/latest/download/lumio_panel.zip", "description": "Home Assistant integration that pairs, manages, backs up and updates Lumio panels", "screenshot": "https://lumio.felixnguyen.tech/anh/hd-man-en.webp", "@type": "SoftwareApplication", "url": "https://lumio.felixnguyen.tech/en/home-assistant/", "inLanguage": ["vi", "en"], "author": {"@id": "https://lumio.felixnguyen.tech/#felix"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "VND"}}]}</script>
 <script src="/chung.js?v=90329170" defer></script>
 </head>
 <body class="sk fl">
@@ -52,7 +52,7 @@
   <h1>Connect a Lumio panel to Home Assistant</h1>
   <p>Install the Lumio Panel integration, enter the 6-digit code from the panel and answer two questions. The lights, curtains and air conditioners you already have in Home Assistant then appear on the panel, room by room.</p>
   <p class="hang"><a class="nut nutto" href="https://my.home-assistant.io/redirect/marketplace_repository/?owner=Felix-Nguyen05&amp;repository=lumio-ha&amp;category=integration">Add to Home Assistant</a><a class="nut vienn" href="#ghep">How to pair a panel</a></p>
-  <p class="ban">Free and open source. Version 0.8.1, with no third-party cards or add-ons to install.</p>
+  <p class="ban">Free and open source. Version 0.9.0, with no third-party cards or add-ons to install.</p>
  </div>
  <figure><picture><source media="(max-width: 45rem)" srcset="/anh/hd-nha-nho-en.webp" width="780" height="1176"><img class="cua" src="/anh/hd-nha-en.webp" width="1600" height="1080" fetchpriority="high" alt="The Lumio page in Home Assistant for a sample home: devices you use often, scenes and rooms"></picture>
   <figcaption>The real Lumio page in Home Assistant, with sample data.</figcaption></figure>
@@ -61,7 +61,7 @@
 <section class="skcan" aria-labelledby="t-can">
  <h2 id="t-can">Three things you need</h2>
  <dl>
-  <div><dt>Home Assistant 2026.11 or later</dt><dd>Sign in with an administrator account. The version number is under Settings, About.</dd></div>
+  <div><dt>Home Assistant 2026.11 or later</dt><dd>Sign in with an administrator account. Better still, use 2026.12.2 or later, because older versions have a serious security hole. The version number is under Settings, About.</dd></div>
   <div><dt>A panel that runs Lumio</dt><dd>The panel and Home Assistant must be on the same home network. <a href="/en/lumioflasher/">No Lumio on it yet? Use LumioFlasher</a></dd></div>
   <div><dt>Devices that have a room</dt><dd>Every room in Home Assistant becomes a page on the panel. A device without a room does not appear by itself. Smoke, gas, water leak and security alarms always do.</dd></div>
  </dl>
@@ -110,7 +110,7 @@
   <li><div><h3><button type="button">4. Voice assistant or not?</button></h3><p>It needs a free Google AI Studio key. Without one choose <b>Not now</b>; everything else works. Then choose the link that adds the Lumio page to the sidebar, so you can manage your panels from Home Assistant.</p></div>
    <picture><source media="(max-width: 45rem)" srcset="/anh/gh-noi-nho-en.webp" width="780" height="1000"><img class="cua" src="/anh/gh-noi-en.webp" width="1200" height="1186" loading="lazy" alt="The voice assistant question with two choices, Use the voice assistant and Not now"></picture></li>
  </ul>
- <p class="ban">Pictures taken on Home Assistant 2026.12.4 with version 0.8.1 of the integration and a sample panel.</p>
+ <p class="ban">Pictures taken on Home Assistant 2026.12.4 with a sample panel.</p>
 </section>
 
 <section class="skvi du" id="trang" aria-labelledby="t-trang">
@@ -142,6 +142,8 @@
   <div><dt>Voice assistant</dt><dd>A free Google AI Studio key, pasted in Quick setup and check. Lumio creates the assistant.</dd></div>
   <div><dt>Wake phrase</dt><dd>openWakeWord through Wyoming. Lumio installs it for you on Home Assistant OS. For now you use a ready-made phrase such as “Okay Nabu”.</dd></div>
   <div><dt>Speech without the cloud</dt><dd>Piper through Wyoming. Lumio installs this on Home Assistant OS too. <a href="https://github.com/Felix-Nguyen05/lumio-ha/blob/main/docs/voice-local.md">How to set up Piper</a></dd></div>
+  <div><dt>Tell the whole home by voice</dt><dd>The voice assistant above, and app 1.2.0 or later on the panels. Say “announce that dinner is ready” and the other panels show it in large text and read it aloud.</dd></div>
+  <div><dt>Tuya devices at home</dt><dd>Open Settings, Devices &amp; services, Lumio Panel, press the button to add, choose <b>Tuya devices at home</b>, then scan the code with the Smart Life or Tuya Smart app. Nothing more to install. Experimental, not yet tried with enough real devices. <a href="https://github.com/Felix-Nguyen05/lumio-ha#tuya-devices-at-home-experimental">How to add them</a></dd></div>
   <div><dt>Energy card</dt><dd>Power sensors set in Home Assistant’s Energy dashboard, with Recorder on.</dd></div>
   <div><dt>Updates at night</dt><dd>Make an automation from the blueprint Lumio · Auto-update the integration and pick a time. It needs a Marketplace install.</dd></div>
   <div><dt>MQTT</dt><dd>A second route for 14 basic entities, handy with Node-RED. Pairing and updates still go through the Lumio Panel integration. <a href="https://github.com/Felix-Nguyen05/lumio-ha/blob/main/docs/mqtt.en.md">How to turn on MQTT</a></dd></div>
