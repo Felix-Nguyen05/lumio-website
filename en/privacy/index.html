@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="x-default" href="https://lumio.felixnguyen.tech/quyen-rieng-tu/">
 <meta name="color-scheme" content="dark light">
 <link rel="icon" href="/anh/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/site.css?v=6eae7b61">
+<link rel="stylesheet" href="/site.css?v=e1b277ea">
 </head>
 <body>
 <a class="nhay" href="#chinh">Skip to content</a>
@@ -82,7 +82,11 @@
 <p>Before you sell or give away a panel, delete it from your account. If someone else links it to their account, Lumio emails you; they cannot see the old history, but Lumio keeps it until the periods above end, and you can no longer delete it yourself; write to Lumio instead.</p>
 
 <h2>Other data</h2>
-<p>Anonymous usage stats, crash reports and feedback are separate choices with <a href="https://github.com/Felix-Nguyen05/lumio-ha/blob/main/docs/PRIVACY.md">their own policy</a>. The public pages use no cookies. The account page uses two cookies. The first keeps you signed in for 12 hours. The second remembers that this browser has signed in with your email, so that strangers who request codes for that email cannot use up the codes you can get. It lasts 180 days from your last sign-in, even after you sign out or delete your account; it does not contain your email and cannot open your account. Lumio does not count or track visitors.</p>
+<h3>Usage statistics and feedback</h3>
+<p>These are separate choices, off by default, and you do not have to register the panel. When you turn them on, regular usage statistics come to the Lumio server from your Home Assistant, once a day. They are daily counts: kinds of pages and Settings pages opened, kinds of cards tapped, features used or left unfinished, options that are on, use of the assistant and its waiting time, the state of the panel, errors and versions. They contain no device names, room names, time of any single tap, speech, network addresses or serial numbers. The panel and the home have only random IDs, not linked to the registration.</p>
+<p>Lumio and Claude, an AI assistant by Anthropic, read them to fix bugs and choose what to improve. Daily figures are kept for 30 days. After that only totals of all homes and the kinds of errors remain, without any ID, for at most 24 months. Feedback you send is kept for 90 days; private details are masked automatically, but names you put in it may be missed. The tables of totals and the feedback are in a private GitHub repository; GitHub may keep old copies inside it for longer. To turn this off and delete the data, see <a href="https://github.com/Felix-Nguyen05/lumio-ha/blob/main/docs/PRIVACY.md">the policy of this part</a>.</p>
+<h3>Cookies and the clock</h3>
+<p>The public pages use no cookies. The account page uses two cookies. The first keeps you signed in for 12 hours. The second remembers that this browser has signed in with your email, so that strangers who request codes for that email cannot use up the codes you can get. It lasts 180 days from your last sign-in, even after you sign out or delete your account; it does not contain your email and cannot open your account. Lumio does not count or track visitors.</p>
 <p>To set its clock, the panel asks public time servers such as those of Google, Cloudflare and pool.ntp.org, even if you do not register the panel. The server it asks sees the IP address of your home network; the request carries no serial number, account or information about your home. If you turn off Automatic time in Settings, Date and time, the Lumio app no longer asks; the clock may then be wrong after a power cut.</p>
 
 <h2>Purpose and contact</h2>
