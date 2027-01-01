@@ -10,7 +10,8 @@
       setTimeout(() => { n.textContent = chu; bao.textContent = ''; }, 2500);
     });
   }
-  const vi = $('.skvi'), li = $$('.skvi li'); vi?.classList.add('sd');
-  const mo = l => li.forEach(x => { x.classList.toggle('chon', x === l); $('button', x).setAttribute('aria-pressed', x === l); });
-  li.forEach(l => $('button', l).addEventListener('click', () => mo(l))); if (li[0]) mo(li[0]);
+  for (const vi of $$('.skvi')) {
+    const li = $$('li', vi), mo = l => li.forEach(x => { x.classList.toggle('chon', x === l); $('button', x).setAttribute('aria-pressed', x === l); });
+    vi.classList.add('sd'); li.forEach(l => $('button', l).addEventListener('click', () => mo(l))); if (li[0]) mo(li[0]);
+  }
 })();

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self' blob:; font-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types lumio">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cài Lumio vào Home Assistant và ghép màn</title>
+<meta name="description" content="Hướng dẫn cài tích hợp Lumio Panel cho Home Assistant 2026.11 trở lên: Marketplace hoặc ZIP, ghép màn bằng mã 6 số, có ảnh từng bước và cách sửa lỗi.">
+<link rel="canonical" href="https://lumio.felixnguyen.tech/home-assistant/">
+<link rel="alternate" hreflang="vi" href="https://lumio.felixnguyen.tech/home-assistant/">
+<link rel="alternate" hreflang="en" href="https://lumio.felixnguyen.tech/en/home-assistant/">
+<link rel="alternate" hreflang="x-default" href="https://lumio.felixnguyen.tech/home-assistant/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lumio">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Nối màn Lumio với Home Assistant">
+<meta property="og:description" content="Cài tích hợp, ghép màn bằng mã 6 số, rồi quản lý mọi màn trong nhà từ điện thoại.">
+<meta property="og:url" content="https://lumio.felixnguyen.tech/home-assistant/">
+<meta property="og:image" content="https://lumio.felixnguyen.tech/anh/link-home-assistant-vi-1.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Trang Lumio trong Home Assistant và một màn Lumio">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0e1014" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f4f1">
+<link rel="icon" href="/anh/icon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="/anh/icon-96.png" sizes="96x96" type="image/png">
+<link rel="icon" href="/anh/icon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="/anh/icon-lumio.svg" sizes="any" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/anh/icon-180.png">
+<link rel="preload" href="/phong/lumio-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/site.css?v=d8132420">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumio", "item": "https://lumio.felixnguyen.tech/"}, {"@type": "ListItem", "position": 2, "name": "Home Assistant", "item": "https://lumio.felixnguyen.tech/home-assistant/"}]}, {"@id": "https://lumio.felixnguyen.tech/home-assistant/#app", "name": "Lumio Panel", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Home Assistant 2026.11", "softwareVersion": "0.8.1", "downloadUrl": "https://github.com/Felix-Nguyen05/lumio-ha/releases/latest/download/lumio_panel.zip", "description": "Tích hợp Home Assistant để ghép, quản lý, sao lưu và cập nhật màn Lumio", "screenshot": "https://lumio.felixnguyen.tech/anh/hd-man-vi.webp", "@type": "SoftwareApplication", "url": "https://lumio.felixnguyen.tech/home-assistant/", "inLanguage": ["vi", "en"], "author": {"@id": "https://lumio.felixnguyen.tech/#felix"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "VND"}}]}</script>
+<script src="/chung.js?v=90329170" defer></script>
+</head>
+<body class="sk fl">
+<a class="nhay" href="#chinh">Tới nội dung chính</a>
+<header class="dau">
+ <a class="logo" href="/"><img src="/anh/mark.svg" alt="" width="34" height="36"><img src="/anh/wordmark.svg" alt="Lumio" width="140" height="30"></a>
+ <nav aria-label="Trang chính"><a href="/lumioflasher/">LumioFlasher</a><a href="/home-assistant/" aria-current="page">Home Assistant</a><a href="/tro-ly-ai/">Skill cho AI</a><a href="/#vo">Vỏ máy</a><a href="/co-gi-moi/">Có gì mới</a></nav>
+ <a class="tieng rong" href="/may/">Máy của tôi</a>
+ <a class="tieng rong" href="/en/home-assistant/" hreflang="en" lang="en">English</a>
+ <a class="nut nuttai" href="/#tai">Tải về</a>
+ <details class="menu"><summary>Menu</summary><div><a href="/lumioflasher/">LumioFlasher: cài Lumio lên máy</a><a href="/home-assistant/">Tích hợp Home Assistant</a><a href="/tro-ly-ai/">Skill cho AI Agent</a><a href="/#theme">Theme và màn chờ</a><a href="/may-ho-tro/">Máy Sunmi hỗ trợ</a><a href="/#vo">Vỏ gắn tường</a><a href="/co-gi-moi/">Có gì mới</a><a href="/#hoi">Hỏi đáp</a><a href="/may/">Máy của tôi</a><a href="/en/home-assistant/" hreflang="en" lang="en">English</a></div></details>
+</header>
+<main id="chinh">
+
+<section class="mo skmo">
+ <div class="loi">
+  <h1>Nối màn Lumio với Home Assistant</h1>
+  <p>Cài tích hợp Lumio Panel, nhập mã 6 số trên màn, trả lời hai câu hỏi. Đèn, rèm, điều hòa đã có trong Home Assistant tự hiện lên màn theo từng phòng.</p>
+  <p class="hang"><a class="nut nutto" href="https://my.home-assistant.io/redirect/marketplace_repository/?owner=Felix-Nguyen05&amp;repository=lumio-ha&amp;category=integration">Thêm vào Home Assistant</a><a class="nut vienn" href="#ghep">Xem cách ghép màn</a></p>
+  <p class="ban">Miễn phí, mã nguồn mở. Bản 0.8.1, không cần cài thêm thẻ hay tiện ích của bên thứ ba.</p>
+ </div>
+ <figure><picture><source media="(max-width: 45rem)" srcset="/anh/hd-nha-nho-vi.webp" width="780" height="1176"><img class="cua" src="/anh/hd-nha-vi.webp" width="1600" height="1080" fetchpriority="high" alt="Trang Lumio trong Home Assistant của một nhà mẫu: thiết bị hay dùng, ngữ cảnh và các phòng"></picture>
+  <figcaption>Trang Lumio thật trong Home Assistant, dữ liệu nhà mẫu.</figcaption></figure>
+</section>
+
+<section class="skcan" aria-labelledby="t-can">
+ <h2 id="t-can">Cần có ba thứ</h2>
+ <dl>
+  <div><dt>Home Assistant 2026.11 trở lên</dt><dd>Đăng nhập bằng tài khoản quản trị. Xem số bản ở Cài đặt, Giới thiệu.</dd></div>
+  <div><dt>Một màn đang chạy Lumio</dt><dd>Màn và Home Assistant phải cùng mạng trong nhà. <a href="/lumioflasher/">Máy chưa có Lumio? Cài bằng LumioFlasher</a></dd></div>
+  <div><dt>Thiết bị đã gán phòng</dt><dd>Mỗi phòng trong Home Assistant thành một trang trên màn. Thiết bị chưa gán phòng thì chưa tự lên. Báo khói, gas, rò nước và báo động luôn hiện.</dd></div>
+ </dl>
+</section>
+
+<section class="skcai" id="cai" aria-labelledby="t-cai">
+ <h2 id="t-cai">Cài tích hợp Lumio Panel</h2>
+ <div class="skcach"><h3>Qua Marketplace, nên dùng</h3>
+  <p>Cài cách này thì Home Assistant tự báo khi có bản mới.</p>
+  <ol class="skbuoc">
+   <li><h4>Mở trang Lumio Panel</h4><p>Bấm nút dưới đây, xác nhận địa chỉ Home Assistant của bạn.</p><p class="hang"><a class="nut" href="https://my.home-assistant.io/redirect/marketplace_repository/?owner=Felix-Nguyen05&amp;repository=lumio-ha&amp;category=integration">Thêm vào Home Assistant</a></p></li>
+   <li><h4>Bấm Cài đặt</h4><p>Home Assistant hỏi khởi động lại ở mục Sửa chữa thì làm trước, rồi mới ghép màn.</p></li>
+   <li><h4>Không thấy Lumio Panel?</h4><p>Lumio chưa vào danh mục mặc định. Mở Cài đặt, Marketplace, Add from link, dán địa chỉ này và chọn loại Integration:</p>
+    <div class="skma"><code id="l-kho">https://github.com/Felix-Nguyen05/lumio-ha</code><button class="chep" type="button" data-chep="l-kho" hidden>Chép địa chỉ</button></div></li>
+  </ol></div>
+ <div class="skcach"><h3>Bằng tệp ZIP</h3>
+  <p>Dùng khi Home Assistant không có Marketplace. Cách này không tự báo bản mới, bạn phải tải lại tay.</p>
+  <ol class="skbuoc">
+   <li><h4>Tải tệp</h4><p>Nút này luôn lấy bản mới nhất.</p><p class="hang"><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-ha/releases/latest/download/lumio_panel.zip">Tải lumio_panel.zip</a></p></li>
+   <li><h4>Giải nén đúng chỗ</h4><p>Chép mọi thứ trong tệp vào thư mục dưới đây. Tệp manifest.json phải nằm ngay trong đó, không lồng thêm một thư mục nữa.</p>
+    <div class="skma"><code id="l-thu">/config/custom_components/lumio_panel/</code><button class="chep" type="button" data-chep="l-thu" hidden>Chép đường dẫn</button></div></li>
+   <li><h4>Khởi động lại Home Assistant</h4><p>Chờ Home Assistant lên lại rồi ghép màn.</p></li>
+  </ol></div>
+ <p class="an2" role="status" aria-live="polite" id="baochep" data-xong="Đã chép" data-hong="Không chép được, bạn bôi đen rồi chép tay"></p>
+</section>
+
+<section class="skbam" id="ghep" aria-labelledby="t-ghep">
+ <h2 id="t-ghep">Lấy mã trên màn</h2>
+ <p class="gt">Màn mới tự hiện mã ở bước Home Assistant. Màn đang dùng thì mở mã như sau.</p>
+ <ol class="hdhai">
+  <li><img src="/anh/hd-mo-vi.webp" width="960" height="569" loading="lazy" alt="Trang Cài đặt của màn: số 1 là mục Kết nối, số 2 là Ghép nối với Home Assistant"><p>Chạm bánh răng ở cuối cột trái, chọn <b>Kết nối</b>, rồi <b>Ghép nối với Home Assistant</b>.</p></li>
+  <li><img src="/anh/hd-ma-vi.webp" width="960" height="540" loading="lazy" alt="Hộp ghép nối trên màn: số 1 là mã 6 số, số 2 là địa chỉ và cổng"><p>Quét mã QR bằng điện thoại có ứng dụng Home Assistant, hoặc nhớ <b>mã 6 số</b> để nhập tay. Mã đổi sau vài phút, hết hạn thì bấm Làm mới mã.</p></li>
+ </ol>
+</section>
+
+<section class="skvi du" aria-labelledby="t-noi">
+ <h2 id="t-noi">Nhập mã trong Home Assistant</h2>
+ <p class="gt">Mở Cài đặt, Thiết bị và dịch vụ. Bốn màn hình dưới đây hiện ra lần lượt.</p>
+ <ul>
+  <li class="chon"><div><h3><button type="button">1. Bấm Thêm</button></h3><p>Màn vừa lấy mã nằm ở mục Đã tìm thấy. Không thấy thì bấm <b>Thêm bộ tích hợp</b>, chọn <b>Lumio Panel</b> rồi nhập địa chỉ và cổng ghi trên màn.</p></div>
+   <picture><source media="(max-width: 45rem)" srcset="/anh/gh-thay-nho-vi.webp" width="780" height="640"><img class="cua" src="/anh/gh-thay-vi.webp" width="1200" height="1186" loading="lazy" alt="Trang Bộ tích hợp: màn Phòng khách nằm ở mục Đã tìm thấy, có nút Thêm"></picture></li>
+  <li><div><h3><button type="button">2. Nhập mã 6 số</button></h3><p>Gõ mã đang hiện trên màn rồi bấm <b>Gửi đi</b>. Mã sai hay hết hạn thì lấy mã mới trên màn và gõ lại.</p></div>
+   <picture><source media="(max-width: 45rem)" srcset="/anh/gh-ma-nho-vi.webp" width="780" height="1180"><img class="cua" src="/anh/gh-ma-vi.webp" width="1200" height="1186" loading="lazy" alt="Hộp Nhập mã ghép nối, có ảnh chỉ chỗ xem mã trên màn"></picture></li>
+  <li><div><h3><button type="button">3. Chọn phòng đặt màn</button></h3><p>Nói “tắt hết đèn” với màn là tắt đèn của phòng này. Nhà có thiết bị chưa gán phòng thì bật công tắc bên dưới để đưa chúng lên luôn.</p></div>
+   <picture><source media="(max-width: 45rem)" srcset="/anh/gh-phong-nho-vi.webp" width="780" height="1560"><img class="cua" src="/anh/gh-phong-vi.webp" width="1200" height="1186" loading="lazy" alt="Câu hỏi Phòng đặt máy, đang chọn Phòng khách"></picture></li>
+  <li><div><h3><button type="button">4. Dùng trợ lý giọng nói không?</button></h3><p>Cần một khóa Google AI Studio miễn phí. Chưa có thì chọn <b>Để sau</b>, mọi phần khác vẫn chạy. Xong bước này, bấm <b>Thêm trang Lumio vào thanh bên</b> để quản lý màn ngay trong Home Assistant.</p></div>
+   <picture><source media="(max-width: 45rem)" srcset="/anh/gh-noi-nho-vi.webp" width="780" height="1000"><img class="cua" src="/anh/gh-noi-vi.webp" width="1200" height="1186" loading="lazy" alt="Câu hỏi Trợ lý giọng nói với hai lựa chọn Dùng trợ lý giọng nói và Để sau"></picture></li>
+ </ul>
+ <p class="ban">Ảnh chụp trên Home Assistant 2026.12.4 với tích hợp 0.8.1 và một màn mẫu.</p>
+</section>
+
+<section class="skvi du" id="trang" aria-labelledby="t-trang">
+ <h2 id="t-trang">Quản lý mọi màn từ trang Lumio</h2>
+ <ul>
+  <li class="chon"><div><h3><button type="button">Chỉnh cả nhà một lần</button></h3><p>Trang Màn Lumio đặt độ sáng, âm lượng, màn chờ cho mọi màn, nhắn một câu lên tất cả, và cho biết màn nào mất kết nối, quá nóng hay có bản mới.</p></div>
+   <picture><source media="(max-width: 45rem)" srcset="/anh/hd-man-nho-vi.webp" width="780" height="1150"><img class="cua" src="/anh/hd-man-vi.webp" width="1600" height="800" loading="lazy" alt="Trang Màn Lumio: độ sáng, âm lượng, màn chờ, tiếng chạm và ô nhắn lên mọi màn"></picture></li>
+  <li><div><h3><button type="button">Sửa riêng từng màn</button></h3><p>Mỗi màn một trang, hình của màn đổi theo ngay khi bạn chỉnh. Chủ đề, hình nền và màn chờ chọn bằng hình. Bấm <b>Chép sang</b> để màn khác giống hệt, hoàn tác được trong 7 ngày.</p></div>
+   <picture><source media="(max-width: 45rem)" srcset="/anh/hd-rieng-nho-vi.webp" width="780" height="980"><img class="cua" src="/anh/hd-rieng-vi.webp" width="1600" height="1080" loading="lazy" alt="Trang riêng của một màn: hình màn, độ sáng, âm lượng và sáu nhóm cài đặt"></picture></li>
+  <li><div><h3><button type="button">Sao lưu để đổi máy</button></h3><p>Home Assistant tự giữ bản lưu mỗi ngày và sau mỗi lần sửa. Máy hỏng thì ghép máy mới, chọn máy cũ trong danh sách được thay. Chuyển sang Home Assistant khác thì tải bản lưu về rồi mở ở bên kia. Khôi phục mới thử trong máy ảo.</p></div>
+   <picture><img class="cua" src="/anh/ha-sao-luu-vi.webp" width="1600" height="613" loading="lazy" alt="Mục Sao lưu: mỗi màn có nút Lưu ngay và Khôi phục, bên dưới là Tải tệp về và Mở tệp đã tải"></picture></li>
+ </ul>
+</section>
+
+<section class="skbam" id="man" aria-labelledby="t-man">
+ <h2 id="t-man">Bốn việc hay làm trên màn</h2>
+ <ul class="hdhai">
+  <li><img src="/anh/hd-xep-vi.webp" width="960" height="569" loading="lazy" alt="Trang Giao diện: số 1 là mục Giao diện, số 2 là nút Mở"><h3>Xếp lại màn chính</h3><p>Cài đặt, <b>Giao diện</b>, chạm <b>Mở</b>. Kéo thẻ để đổi chỗ, chạm thẻ để đổi cỡ hoặc bỏ đi.</p></li>
+  <li><img src="/anh/hd-mic-vi.webp" width="960" height="569" loading="lazy" alt="Màn chính, số 1 là nút micro ở cột trái"><h3>Ra lệnh bằng giọng nói</h3><p>Chạm nút micro rồi nói, ví dụ “tắt hết đèn”. Muốn gọi bằng lời thì bật câu gọi “Okay Nabu”; khi đó micro luôn mở lúc màn hình sáng.</p></li>
+  <li><img src="/anh/hd-dien-vi.webp" width="960" height="569" loading="lazy" alt="Trang Năng lượng: số 1 là tiền điện tháng này"><h3>Xem tiền điện tháng này</h3><p>Tính theo bậc thang EVN từ cảm biến điện của nhà bạn. Chưa có số thì mở Cấu hình của màn trong Home Assistant, mục Tiền điện (EVN), chọn cảm biến.</p></li>
+  <li><img src="/anh/hd-cap-nhat-vi.webp" width="960" height="569" loading="lazy" alt="Trang Máy và cập nhật: số 2 là nút Mở màn Cập nhật hệ thống"><h3>Lên bản Lumio mới</h3><p>Cài đặt, <b>Máy và cập nhật</b>, <b>Mở màn Cập nhật hệ thống</b>. Cài đặt giữ nguyên. Đừng rút nguồn khi đang cài. <a href="/#cap-nhat">Đọc phần cho đời máy của bạn</a></p></li>
+ </ul>
+</section>
+
+<section class="skcan" id="them" aria-labelledby="t-them">
+ <h2 id="t-them">Muốn có thêm thì cài thêm gì</h2>
+ <p class="gt">Không bắt buộc. Thiếu phần nào thì chỉ mất đúng tính năng đó.</p>
+ <dl>
+  <div><dt>Trợ lý giọng nói</dt><dd>Khóa Google AI Studio miễn phí, dán ở Cài nhanh và kiểm tra. Lumio tự tạo trợ lý.</dd></div>
+  <div><dt>Gọi bằng lời</dt><dd>openWakeWord qua Wyoming. Trên Home Assistant OS, Lumio tự cài. Hiện dùng câu có sẵn như “Okay Nabu”.</dd></div>
+  <div><dt>Giọng đọc không qua đám mây</dt><dd>Piper qua Wyoming. Trên Home Assistant OS, Lumio cũng tự cài. <a href="https://github.com/Felix-Nguyen05/lumio-ha/blob/main/docs/voice-local.vi.md">Cách cài Piper</a></dd></div>
+  <div><dt>Thẻ năng lượng</dt><dd>Bảng Năng lượng của Home Assistant đã khai cảm biến công suất, và Recorder đang bật.</dd></div>
+  <div><dt>Tự cập nhật ban đêm</dt><dd>Tạo tự động hóa từ blueprint Lumio · Tự cập nhật tiện ích, chọn giờ chạy. Chỉ dùng được khi cài qua Marketplace.</dd></div>
+  <div><dt>MQTT</dt><dd>Đường phụ cho 14 thực thể cơ bản, hợp với Node-RED. Ghép màn và cập nhật vẫn đi qua tích hợp Lumio Panel. <a href="https://github.com/Felix-Nguyen05/lumio-ha/blob/main/docs/mqtt.md">Cách bật MQTT</a></dd></div>
+ </dl>
+</section>
+
+<section class="hoi" id="hoi" aria-labelledby="t-hoi">
+ <div><h2 id="t-hoi">Khi gặp trục trặc</h2><p class="gt">Không muốn tự dò? Đưa skill Lumio cho AI trên máy tính của bạn. AI kiểm Home Assistant, chỉ ra chỗ hỏng và hỏi trước khi sửa.</p><p class="hang sklienhe"><a class="nut" href="/tro-ly-ai/">Nhờ AI kiểm giúp</a><a class="nut vienn" href="https://felixnguyen.tech/gop-y-lumio/">Báo lỗi cho Lumio</a></p></div>
+ <div><details><summary>Home Assistant không tìm thấy màn</summary><p>Kiểm tra màn đã vào Wi-Fi và cùng mạng với Home Assistant. Nhiều router chặn thiết bị Wi-Fi nhìn thấy nhau: tắt mục AP isolation hay mạng khách. Vẫn không thấy thì vào Cài đặt, Thiết bị và dịch vụ, Thêm bộ tích hợp, Lumio Panel, rồi nhập địa chỉ và cổng ghi trên màn, thường là 8766.</p></details><details><summary>Mã 6 số không được chấp nhận</summary><p>Mã hết hạn sau vài phút. Trên màn, mở Cài đặt, Kết nối, Ghép nối với Home Assistant để lấy mã mới. Nhà có nhiều màn thì xem lại bạn đang nhập mã của đúng màn đó.</p></details><details><summary>Ghép xong mà màn chính thiếu thiết bị</summary><p>Thiết bị chưa gán phòng thì không tự lên. Gán phòng cho nó trong Home Assistant, hoặc mở trang Màn Lumio và bật Cho phép tất cả. Màn chính bạn đã tự xếp thì Lumio giữ nguyên, nên hãy thêm thẻ ở trang Thiết bị.</p></details><details><summary>Lỡ đóng cửa sổ trước khi trả lời xong</summary><p>Mở mục Lumio Panel trong Thiết bị và dịch vụ, bấm Cấu hình ở màn đó, chọn Cài nhanh và kiểm tra. Hai câu hỏi hiện lại và trang cuối cho biết phần nào còn thiếu.</p></details><details><summary>Không thấy trang Lumio trong Home Assistant</summary><p>Vào Cài đặt, Dashboard, Thêm bảng điều khiển, chọn Lumio ở nhóm Bảng điều khiển cộng đồng. Chưa thấy Lumio ở đó thì tải lại trang. Lumio không tự tạo hay sửa dashboard của bạn.</p></details><details><summary>Một Home Assistant quản lý được mấy màn?</summary><p>Nhiều màn. Mỗi màn ghép một lần bằng mã của nó, rồi chỉnh chung ở trang Màn Lumio.</p></details><details><summary>Cập nhật tích hợp thế nào?</summary><p>Cài qua Marketplace thì Home Assistant báo bản mới ở Cài đặt, Cập nhật. Cài ở đó rồi khởi động lại khi được nhắc. Cài bằng ZIP thì tải tệp mới ở trang này và chép đè lên thư mục cũ. Các màn vẫn giữ ghép nối.</p></details><details><summary>Mở khóa cửa bằng giọng nói được không?</summary><p>Mặc định là không. Mở khóa, mở cửa và mở cổng bằng giọng nói tắt sẵn. Quản trị viên bật cho từng màn và chọn từng thiết bị.</p></details><details><summary>Muốn gỡ Lumio Panel</summary><p>Để màn đang bật. Vào Cài đặt, Thiết bị và dịch vụ, Lumio Panel, mở menu của màn và chọn Xóa. Sau đó gỡ Lumio Panel trong Marketplace, hoặc xóa thư mục lumio_panel nếu cài bằng ZIP, rồi khởi động lại. Dashboard Lumio thì xóa ở Cài đặt, Dashboard.</p></details></div>
+</section>
+</main>
+<footer class="chan">
+ <nav aria-label="Cuối trang">
+  <div><h2>Tải về</h2><a href="/lumioflasher/">LumioFlasher cho Windows</a><a href="https://github.com/Felix-Nguyen05/lumio-ha/releases/latest/download/lumio_panel.zip">Tích hợp Home Assistant (ZIP)</a><a href="/tro-ly-ai/">Skill cho AI Agent</a><a href="/lumioflasher/#rom">ROM Lumio 1.2.0</a></div>
+  <div><h2>Hướng dẫn</h2><a href="/lumioflasher/#nap">Cài Lumio lên máy</a><a href="/home-assistant/">Cài và ghép Home Assistant</a><a href="/#cap-nhat">Cập nhật lên bản mới</a><a href="/#hoi">Hỏi đáp</a></div>
+  <div><h2>Lumio</h2><a href="/co-gi-moi/">Mọi thay đổi qua từng bản</a><a href="/#thu">Chạm thử giao diện</a><a href="/may-ho-tro/">Máy Sunmi hỗ trợ</a><a href="/#vo">Vỏ gắn tường</a><a href="/may/">Máy của tôi</a></div>
+  <div><h2>Liên hệ</h2><a href="https://felixnguyen.tech/gop-y-lumio/">Báo lỗi, góp ý</a><a href="https://felixnguyen.tech/">Felix Nguyễn</a><a href="https://github.com/Felix-Nguyen05">GitHub</a><a href="/quyen-rieng-tu/">Quyền riêng tư</a></div>
+ </nav>
+ <p>Lumio là dự án độc lập. Sunmi, Home Assistant và các tên hãng trên trang là của chủ sở hữu tương ứng.</p>
+</footer>
+</body>
+</html>
