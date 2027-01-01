@@ -26,7 +26,7 @@
 <link rel="icon" href="/anh/icon-192.png" sizes="192x192" type="image/png">
 <link rel="icon" href="/anh/icon-lumio.svg" sizes="any" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/anh/icon-180.png">
-<link rel="stylesheet" href="/site.css?v=d37c3daa">
+<link rel="stylesheet" href="/site.css?v=e2fc4112">
 <script src="/chung.js?v=90329170" defer></script>
 <script src="/tro-ly.js?v=06170ba3" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumio", "item": "https://lumio.felixnguyen.tech/en/"}, {"@type": "ListItem", "position": 2, "name": "Skill for AI agents", "item": "https://lumio.felixnguyen.tech/en/ai-assistant/"}]}, {"@id": "https://lumio.felixnguyen.tech/tro-ly-ai/#app", "name": "Lumio HA Support", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows, macOS, Linux", "downloadUrl": "https://github.com/Felix-Nguyen05/lumio-ha/raw/main/skills/lumio.zip", "description": "Skill for AI agents that checks and fixes Home Assistant and asks before changing anything", "screenshot": "https://lumio.felixnguyen.tech/anh/sk-kiem-en.webp", "@type": "SoftwareApplication", "url": "https://lumio.felixnguyen.tech/en/ai-assistant/", "inLanguage": ["vi", "en"], "author": {"@id": "https://lumio.felixnguyen.tech/#felix"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "VND"}}]}</script>
@@ -119,6 +119,7 @@
     <div><dt><code id="v-2">/lumio look at my whole home</code><button class="chep" type="button" data-chep="v-2" aria-label="Copy the command to look at my whole home" hidden>Copy</button></dt><dd>Finds errors, lost devices and low batteries. It only looks and changes nothing.</dd></div>
     <div><dt><code id="v-3">/lumio put my devices in rooms</code><button class="chep" type="button" data-chep="v-3" aria-label="Copy the command to put devices in rooms" hidden>Copy</button></dt><dd>Suggests a room and a clear name for each device. Change them on the sketch page, then press Agree.</dd></div>
     <div><dt><code id="v-4">/lumio arrange the Solar card</code><button class="chep" type="button" data-chep="v-4" aria-label="Copy the command to arrange the Solar card" hidden>Copy</button></dt><dd>Choose the numbers on the card and the house picture, and preview it before the panel changes. Needs Lumio 1.2.1.</dd></div>
+    <div><dt><code id="v-5">/lumio my panel is plugged into this computer, please check it</code><button class="chep" type="button" data-chep="v-5" aria-label="Copy the command to check a panel over the cable" hidden>Copy</button></dt><dd>Reads how the panel is over a USB-C cable, once you agree. <a href="#cap">How it works</a></dd></div>
    </dl>
    <table class="skgo3"><caption>What to type in each AI</caption><tbody>
     <tr><th scope="row">Claude Code, Gemini CLI, Copilot CLI, Cursor, VS Code, OpenCode, Antigravity</th><td><code>/lumio</code></td></tr>
@@ -182,6 +183,25 @@
  </ul>
 </section>
 
+<section class="skvi du" id="cap" aria-labelledby="t-cap">
+ <h2 id="t-cap">Panel in trouble? Plug it in</h2>
+ <p class="gt">If a panel is off Wi-Fi, slow or frozen, connect it to your computer and let the AI look. No Home Assistant needed.</p>
+ <ul>
+  <li class="chon"><div><h3><button type="button">1. Plug in, then call /lumio</button></h3><p>Use a USB-C cable that carries data. Type “/lumio my panel is plugged into this computer, please check it”. A request page opens. Each step says what it is for, what it changes and how to take it back. Press <b>Agree</b> or <b>Decline</b>.</p></div>
+   <picture><source media="(max-width: 45rem)" srcset="/anh/sk-cap-nho-en.webp" width="824" height="1160"><img class="cua" src="/anh/sk-cap-en.webp" width="1640" height="1240" loading="lazy" alt="The cable request page: step 1 installs Google’s ADB tools and says where they come from and what changes"></picture></li>
+  <li><div><h3><button type="button">2. Enter the PIN on the panel</button></h3><p>The panel asks whether to let this computer in. Enter the Settings PIN on the panel within a minute. Never give the PIN to the AI.</p></div>
+   <picture><img class="cua" src="/anh/sk-cap-pin-en.webp" width="1280" height="720" loading="lazy" alt="The panel asks Allow this computer to debug the panel, with a number pad and a Deny button"></picture></li>
+  <li><div><h3><button type="button">3. See how the panel is</button></h3><p>The AI opens a page with the model, versions, Wi-Fi, temperature, memory and what to look at.</p></div>
+   <picture><source media="(max-width: 45rem)" srcset="/anh/sk-tinh-trang-nho-en.webp" width="824" height="1160"><img class="cua" src="/anh/sk-tinh-trang-en.webp" width="1640" height="1240" loading="lazy" alt="The How the Lumio panel is page of a sample panel, which reports weak Wi-Fi"></picture></li>
+ </ul>
+ <dl class="sknut">
+  <div><dt>More it can do</dt><dd>Take a picture of the screen, copy family pictures to the panel, type a long Wi-Fi password from your keyboard, restart the Wi-Fi, the app or the whole panel. Each one is asked on its own.</dd></div>
+  <div><dt>No ADB on the computer</dt><dd>The AI downloads Google’s own version after you agree and keeps it in its own folder. It needs no administrator rights and can be removed.</dd></div>
+  <div><dt>What it never does</dt><dd>It never installs firmware, wipes data, or adds or removes apps on the panel. Firmware is the job of <a href="/en/lumioflasher/">LumioFlasher</a>.</dd></div>
+ </dl>
+ <p class="ban">Needs skill 1.2.0 or later. Tried on a Linux computer with Lumio 1.2.0 in a virtual machine. Not yet tried from start to end with a real panel, Windows or macOS.</p>
+</section>
+
 <section class="rieng skquyen" aria-labelledby="t-quyen">
  <h2 id="t-quyen">Your home, your call</h2>
  <div class="hai">
@@ -199,6 +219,8 @@
   <details><summary>I already have version 1.0.0</summary><p>No need to download again. Update when the AI asks, and it will then offer to turn on /lumio.</p></details>
   <details><summary>The AI cannot find Home Assistant</summary><p>Make sure the computer is on the same network, not the guest Wi-Fi, and that any VPN is off. Then send the AI the address you normally open, such as http://homeassistant.local:8123.</p></details>
   <details><summary>I signed in but it says I need more rights</summary><p>That account is not an administrator. Ask the owner of the home to sign in, or change the role in Home Assistant under Settings, People.</p></details>
+  <details><summary>The computer does not see the panel</summary><p>Try another USB-C cable, because many charging cables carry no data. Plug it straight into the computer and close LumioFlasher.</p></details>
+  <details><summary>The panel says it has no PIN</summary><p>Finish the first setup on the panel, or set a PIN in its Settings, then plug it in again.</p></details>
   <details><summary>The AI asks to install Python</summary><p>The skill’s tools need Python 3.9 or later. If your computer does not have it, the AI asks you and then installs it.</p></details>
   <details><summary>Where does the page with the Agree button open, and what if it does not?</summary><p>Depending on the AI, sketches open beside the chat, in the AI’s own browser, or in the browser you normally use. If the page gives you a line that starts with LUMIO, copy it and paste it into the chat.</p><p>If no page opens, the AI reads each item to you and asks in the chat instead. For anything risky, Home Assistant shows a 6-digit code in its notifications. The AI goes ahead only after you type that code into the chat.</p></details>
   <details><summary>I want the change undone</summary><p>Say “undo the last change”. It can take back rooms it assigned, the backup schedule, the nightly update, the Energy dashboard and a dashboard it just made. For anything else, use the Home Assistant backup the AI makes before changes that are hard to undo.</p></details>

@@ -26,7 +26,7 @@
 <link rel="icon" href="/anh/icon-192.png" sizes="192x192" type="image/png">
 <link rel="icon" href="/anh/icon-lumio.svg" sizes="any" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/anh/icon-180.png">
-<link rel="stylesheet" href="/site.css?v=d37c3daa">
+<link rel="stylesheet" href="/site.css?v=e2fc4112">
 <script src="/chung.js?v=90329170" defer></script>
 <script src="/tro-ly.js?v=06170ba3" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumio", "item": "https://lumio.felixnguyen.tech/"}, {"@type": "ListItem", "position": 2, "name": "Skill cho AI Agent", "item": "https://lumio.felixnguyen.tech/tro-ly-ai/"}]}, {"@id": "https://lumio.felixnguyen.tech/tro-ly-ai/#app", "name": "Lumio HA Support", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows, macOS, Linux", "downloadUrl": "https://github.com/Felix-Nguyen05/lumio-ha/raw/main/skills/lumio.zip", "description": "Skill cho AI Agent: kiểm và sửa Home Assistant, hỏi chủ nhà trước khi đổi", "screenshot": "https://lumio.felixnguyen.tech/anh/sk-kiem-vi.webp", "@type": "SoftwareApplication", "url": "https://lumio.felixnguyen.tech/tro-ly-ai/", "inLanguage": ["vi", "en"], "author": {"@id": "https://lumio.felixnguyen.tech/#felix"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "VND"}}]}</script>
@@ -119,6 +119,7 @@
     <div><dt><code id="v-2">/lumio quét toàn bộ nhà</code><button class="chep" type="button" data-chep="v-2" aria-label="Chép lệnh quét toàn bộ nhà" hidden>Chép</button></dt><dd>Tìm lỗi, thiết bị mất kết nối, pin yếu. Chỉ xem, không đổi gì.</dd></div>
     <div><dt><code id="v-3">/lumio xếp thiết bị vào phòng</code><button class="chep" type="button" data-chep="v-3" aria-label="Chép lệnh xếp thiết bị vào phòng" hidden>Chép</button></dt><dd>Gợi ý phòng và tên dễ gọi cho từng thiết bị. Bạn sửa trên trang phác thảo rồi bấm Đồng ý.</dd></div>
     <div><dt><code id="v-4">/lumio sắp thẻ Điện mặt trời</code><button class="chep" type="button" data-chep="v-4" aria-label="Chép lệnh sắp thẻ Điện mặt trời" hidden>Chép</button></dt><dd>Chọn số hiện trên thẻ và hình ngôi nhà, xem trước rồi mới đổi trên màn. Cần Lumio 1.2.1.</dd></div>
+    <div><dt><code id="v-5">/lumio tôi cắm màn vào máy tính rồi, kiểm giúp</code><button class="chep" type="button" data-chep="v-5" aria-label="Chép lệnh kiểm màn qua cáp" hidden>Chép</button></dt><dd>Xem tình trạng màn qua cáp USB-C, sau khi bạn đồng ý. <a href="#cap">Cách làm</a></dd></div>
    </dl>
    <table class="skgo3"><caption>AI nào gõ gì</caption><tbody>
     <tr><th scope="row">Claude Code, Gemini CLI, Copilot CLI, Cursor, VS Code, OpenCode, Antigravity</th><td><code>/lumio</code></td></tr>
@@ -182,6 +183,25 @@
  </ul>
 </section>
 
+<section class="skvi du" id="cap" aria-labelledby="t-cap">
+ <h2 id="t-cap">Màn trục trặc? Cắm vào máy tính</h2>
+ <p class="gt">Màn không vào Wi-Fi, chậm hay đứng hình thì nối vào máy tính, AI xem giúp. Không cần nối Home Assistant.</p>
+ <ul>
+  <li class="chon"><div><h3><button type="button">1. Cắm cáp rồi gọi /lumio</button></h3><p>Dùng cáp USB-C truyền được dữ liệu. Gõ “/lumio tôi cắm màn vào máy tính rồi, kiểm giúp”. Một bảng yêu cầu mở ra, mỗi mục ghi rõ để làm gì, đổi gì, lùi lại thế nào. Bạn bấm <b>Đồng ý</b> hoặc <b>Từ chối</b>.</p></div>
+   <picture><source media="(max-width: 45rem)" srcset="/anh/sk-cap-nho-vi.webp" width="824" height="1160"><img class="cua" src="/anh/sk-cap-vi.webp" width="1640" height="1240" loading="lazy" alt="Bảng yêu cầu cắm cáp: mục 1 là cài bộ công cụ ADB của Google, ghi lấy từ đâu và đổi gì"></picture></li>
+  <li><div><h3><button type="button">2. Nhập PIN ngay trên màn</button></h3><p>Màn hỏi có cho máy tính này kết nối không. Nhập PIN Cài đặt trên màn trong một phút. Đừng đưa PIN cho AI.</p></div>
+   <picture><img class="cua" src="/anh/sk-cap-pin-vi.webp" width="1280" height="720" loading="lazy" alt="Màn Lumio hỏi Cho phép máy tính này kết nối gỡ lỗi, có bàn phím số và nút Từ chối"></picture></li>
+  <li><div><h3><button type="button">3. Xem tình trạng màn</button></h3><p>AI mở trang ghi đời máy, số bản, Wi-Fi, nhiệt độ, bộ nhớ và điều nên sửa.</p></div>
+   <picture><source media="(max-width: 45rem)" srcset="/anh/sk-tinh-trang-nho-vi.webp" width="824" height="1160"><img class="cua" src="/anh/sk-tinh-trang-vi.webp" width="1640" height="1240" loading="lazy" alt="Trang Tình trạng màn Lumio của một màn mẫu, báo sóng Wi-Fi yếu"></picture></li>
+ </ul>
+ <dl class="sknut">
+  <div><dt>Nhờ làm thêm</dt><dd>Chụp màn hình, chép ảnh gia đình vào màn, gõ hộ mật khẩu Wi-Fi bằng bàn phím máy tính, mở lại Wi-Fi, ứng dụng hoặc cả màn. Mỗi việc hỏi riêng.</dd></div>
+  <div><dt>Máy tính chưa có ADB</dt><dd>AI tải bản chính thức của Google sau khi bạn đồng ý, để trong thư mục riêng. Không cần quyền quản trị, gỡ được.</dd></div>
+  <div><dt>Việc không làm</dt><dd>Không nạp ROM, không xóa dữ liệu, không cài hay gỡ ứng dụng trên màn. Nạp ROM là việc của <a href="/lumioflasher/">LumioFlasher</a>.</dd></div>
+ </dl>
+ <p class="ban">Cần skill từ 1.2.0. Đã thử trên máy tính Linux với Lumio 1.2.0 trong máy ảo. Chưa thử trọn đường với màn thật, Windows, macOS.</p>
+</section>
+
 <section class="rieng skquyen" aria-labelledby="t-quyen">
  <h2 id="t-quyen">Nhà của bạn, bạn quyết</h2>
  <div class="hai">
@@ -199,6 +219,8 @@
   <details><summary>Đang dùng bản 1.0.0 thì sao?</summary><p>Không cần tải lại. Cho cập nhật khi AI hỏi, rồi AI hỏi tiếp để bật /lumio.</p></details>
   <details><summary>AI không tìm thấy Home Assistant</summary><p>Xem máy tính có chung mạng không, đừng ở Wi-Fi khách, và tắt VPN. Rồi chép địa chỉ bạn hay mở, ví dụ http://homeassistant.local:8123, gửi cho AI.</p></details>
   <details><summary>Đăng nhập xong vẫn báo thiếu quyền</summary><p>Tài khoản đó không phải quản trị. Nhờ chủ nhà đăng nhập, hoặc nâng quyền trong Home Assistant, mục Cài đặt, Người.</p></details>
+  <details><summary>Cắm cáp mà máy tính không thấy màn</summary><p>Đổi cáp USB-C khác, vì nhiều cáp sạc không truyền dữ liệu. Cắm thẳng vào máy tính và đóng LumioFlasher.</p></details>
+  <details><summary>Màn báo chưa có PIN khi cắm cáp</summary><p>Làm xong cài đặt lần đầu trên màn, hoặc đặt PIN trong Cài đặt của màn, rồi cắm lại.</p></details>
   <details><summary>AI hỏi cài Python</summary><p>Công cụ của skill cần Python 3.9 trở lên. Máy chưa có thì AI hỏi bạn rồi cài giúp.</p></details>
   <details><summary>Trang có nút Đồng ý mở ở đâu, không mở được thì sao?</summary><p>Tùy AI, trang phác thảo hiện cạnh khung chat, trong trình duyệt của AI, hoặc trong trình duyệt bạn hay dùng. Nếu trang đưa một dòng bắt đầu bằng LUMIO, bạn chép rồi dán vào khung chat.</p><p>Không mở được trang thì AI đọc từng mục và hỏi bạn ngay trong khung chat. Với việc có rủi ro, Home Assistant hiện một mã 6 số trong phần thông báo. Bạn đọc mã ở đó rồi gõ vào chat thì AI mới làm.</p></details>
   <details><summary>Sửa xong lại muốn như cũ</summary><p>Nói “hoàn tác việc vừa rồi”. Lùi lại được: gán phòng, lịch sao lưu, giờ tự cập nhật, bảng Năng lượng và giao diện vừa tạo. Việc khác thì dùng bản sao lưu Home Assistant mà AI tạo trước khi sửa việc khó lùi.</p></details>
