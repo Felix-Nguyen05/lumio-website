@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="x-default" href="https://lumio.felixnguyen.tech/quyen-rieng-tu/">
 <meta name="color-scheme" content="dark light">
 <link rel="icon" href="/anh/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/site.css?v=3c99cddf">
+<link rel="stylesheet" href="/site.css?v=46482a9a">
 </head>
 <body>
 <a class="nhay" href="#chinh">Skip to content</a>
@@ -33,12 +33,18 @@
 <ul><li>Versions of the system, Lumio Panel and Lumio Core; update channel; language</li><li>Whether it is plugged in or on battery</li><li>Free storage in five levels, not the exact figure</li><li>A release group number from 0 to 99</li><li>Update state and update error code</li><li>Whether the panel is locked from afar, and until when</li><li>Results of the commands it received</li><li>The panel’s ID, a sequence number and a signature, so Lumio knows this panel sent it</li></ul>
 <h3>When Lumio collects a log to fix a problem</h3>
 <p>Up to 5,000 recent log lines from Lumio Core, the part that handles updates. Before sending, the panel looks for and hides tokens, web addresses, emails, Wi-Fi names, MAC and IP addresses, phone numbers, serial numbers and Home Assistant entity IDs. While registration is on, the panel sends the log when Lumio requests it, without asking you each time.</p>
+<h3>When you join the Beta program</h3>
+<p>Available from Lumio 1.2.1 and off by default. You join in Settings, Device and updates, Updates. The panel then gets new versions early, and they will have many bugs. Registration is turned on with it. The panel sends:</p>
+<ul><li>The whole system log from the moment you join: errors, freezes, restarts and the activity of every app on this panel</li><li>The versions it runs, memory, temperature, power, update results</li></ul>
+<p>It sends about every 6 hours, sooner after an error, at most 5 MB a day, directly to the Lumio server. Before storing and sending, the panel hides passwords, access tokens, PINs, Wi-Fi names, network and web addresses, emails, phone numbers, serial numbers, MAC addresses and Home Assistant entity IDs. This is automatic, so a few details may slip through, for example the name of a device or room that an app wrote to the log.</p>
+<p>Lumio and Claude, an AI assistant by Anthropic, read the logs to find and fix bugs. They are kept on the Lumio server and in a private GitHub repository, under a code used only for this program, without your serial number or account. GitHub and Claude are services in the United States.</p>
+<p>You can leave at any time, in the same place. The panel stops sending at once, and Lumio deletes its Beta logs within 24 hours of receiving the request; copies that GitHub keeps internally may remain for a while but cannot be opened from the repository. The installed version stays until a newer official one. Registration stays on; turn it off separately if you wish.</p>
 <h3>How reports travel</h3>
 <p>The panel sends directly to the Lumio server. If the direct connection fails three times in a row, it sends this report through your own Home Assistant, with fewer items than when it sends directly. When there is no direct connection, the requests to register and to delete also go this way, in an encrypted package that Home Assistant cannot read. The registration package contains the serial number and MAC address. Logs never go this way. Home Assistant only passes it on; it keeps nothing and adds nothing about your home. Lumio can tell which way a report came. If the panel connects to Home Assistant over http, this report is not encrypted inside your home network.</p>
 <p>The server sees the IP address when it receives a report but does not store it with the panel’s data. It keeps only a hashed form for one to two days, to stop abuse. Connections to Lumio pass through Cloudflare. Cloudflare sees the IP address and could technically read what passes through, including the serial number, MAC address, logs, and your email and sign-in code if you use an account.</p>
 
 <h2>What it never sends</h2>
-<p>Camera pictures, sound, location, Wi-Fi name, the devices and rooms in your home, or your Home Assistant address or password.</p>
+<p>Camera pictures, sound, location, Wi-Fi name, the devices and rooms in your home, or your Home Assistant address or password. If you join the Beta program, the panel still does not send pictures, sound or location; the rest is hidden automatically, as described above.</p>
 
 <h2>What Lumio can do from afar</h2>
 <ul><li>Restart the Lumio app and clear its cache</li><li>Tell the panel to look for an update; it installs only at night</li><li>Reset the update channel, or hold back an update for up to 14 days</li><li>Collect a log as described above</li><li>Lock the screen</li><li>Unlock the screen or view the unlock code, including for a lock you set</li><li>End the panel’s registration; the panel still works and updates as usual</li></ul>
@@ -53,6 +59,7 @@
 <tr><th scope="row">Serial number, MAC address</th><td>Stored encrypted, except the last 4 characters, used to find the panel. Authorized Lumio staff can still view the full numbers when giving support, and every view is recorded. Kept until the panel is deleted</td></tr>
 <tr><th scope="row">Your email, if you have an account</th><td>Encrypted; kept until you delete the account, or until 12 months without signing in and with no panels left</td></tr>
 <tr><th scope="row">Logs for fixing problems</th><td>30 days</td></tr>
+<tr><th scope="row">Beta program logs</th><td>30 days, not in backups. After that only the count of each bug remains, without any panel code, for 24 months</td></tr>
 <tr><th scope="row">Which days the panel reported, and how often</th><td>180 days</td></tr>
 <tr><th scope="row">Events, commands, and the record of what staff did and of your own locks and unlocks</th><td>24 months</td></tr>
 <tr><th scope="row">A panel that stays silent</th><td>Deleted after 24 months</td></tr>

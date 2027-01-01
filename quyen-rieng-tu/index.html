@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="x-default" href="https://lumio.felixnguyen.tech/quyen-rieng-tu/">
 <meta name="color-scheme" content="dark light">
 <link rel="icon" href="/anh/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/site.css?v=3c99cddf">
+<link rel="stylesheet" href="/site.css?v=46482a9a">
 </head>
 <body>
 <a class="nhay" href="#chinh">Tới nội dung chính</a>
@@ -33,12 +33,18 @@
 <ul><li>Phiên bản hệ thống, Lumio Panel và Lumio Core; kênh cập nhật; ngôn ngữ</li><li>Đang cắm điện hay chạy pin</li><li>Bộ nhớ trống theo năm mức, không phải số chính xác</li><li>Số nhóm phát hành từ 0 đến 99</li><li>Tình trạng và mã lỗi cập nhật</li><li>Máy có đang bị khóa từ xa và tới khi nào</li><li>Kết quả các lệnh đã nhận</li><li>Mã nhận dạng, số thứ tự và chữ ký, để Lumio biết đúng là máy này gửi</li></ul>
 <h3>Khi Lumio lấy nhật ký để sửa lỗi</h3>
 <p>Tối đa 5.000 dòng nhật ký gần nhất của Lumio Core, phần lo việc cập nhật. Trước khi gửi, máy tìm và che token, địa chỉ web, email, tên Wi-Fi, MAC, IP, số điện thoại, serial và mã thiết bị trong Home Assistant. Mục đăng ký đang bật thì máy tự gửi khi Lumio yêu cầu, không hỏi bạn từng lần.</p>
+<h3>Khi bạn tham gia chương trình Beta</h3>
+<p>Có từ bản Lumio 1.2.1, mặc định tắt, bật ở Cài đặt, Máy và cập nhật, Cập nhật. Tham gia thì máy nhận bản mới sớm hơn và bản đó sẽ có nhiều lỗi. Mục đăng ký máy bật cùng. Máy gửi:</p>
+<ul><li>Toàn bộ nhật ký hệ thống từ lúc bạn tham gia: lỗi, lúc treo, lúc khởi động lại và hoạt động của mọi ứng dụng trên máy này</li><li>Bản đang chạy, bộ nhớ, nhiệt độ, nguồn điện, kết quả cập nhật</li></ul>
+<p>Máy gửi khoảng 6 giờ một lần, sớm hơn khi có lỗi, tối đa 5 MB mỗi ngày, thẳng tới máy chủ Lumio. Trước khi lưu và gửi, máy che mật khẩu, mã truy cập, mã PIN, tên Wi-Fi, địa chỉ mạng và web, email, số điện thoại, số serial, MAC và mã thiết bị trong Home Assistant. Máy tự che nên vẫn có thể sót vài chỗ, ví dụ tên thiết bị hay tên phòng mà một ứng dụng ghi vào nhật ký.</p>
+<p>Lumio và trợ lý AI Claude của Anthropic đọc nhật ký để tìm và sửa lỗi. Nhật ký nằm ở máy chủ Lumio và một kho riêng tư trên GitHub, dưới một mã riêng của chương trình, không kèm số serial hay tài khoản. GitHub và Claude là dịch vụ ở Hoa Kỳ.</p>
+<p>Bạn rời lúc nào cũng được, ở cùng chỗ đã bật. Máy ngừng gửi ngay, và Lumio xóa nhật ký Beta của máy trong 24 giờ kể từ khi nhận được yêu cầu; phần GitHub tự lưu bên trong có thể còn thêm một thời gian nhưng không mở được từ kho. Bản đang cài ở lại tới khi có bản chính thức mới hơn. Mục đăng ký máy vẫn bật, tắt riêng nếu muốn.</p>
 <h3>Báo cáo đi đường nào</h3>
 <p>Máy gửi thẳng tới máy chủ Lumio. Khi nối thẳng hỏng ba lần liền, máy gửi nhờ báo cáo này qua Home Assistant của chính bạn, với ít mục hơn khi gửi thẳng. Khi không nối thẳng được, yêu cầu đăng ký và yêu cầu xóa cũng đi đường này, trong gói mã hóa mà Home Assistant không đọc được. Gói đăng ký có số serial và địa chỉ MAC. Nhật ký không bao giờ đi đường này. Home Assistant chỉ chuyển tiếp, không lưu và không thêm thông tin gì về nhà bạn. Lumio biết báo cáo tới bằng đường nào. Nếu máy nối Home Assistant bằng địa chỉ http, báo cáo này không được mã hóa trên đoạn đi trong mạng nhà.</p>
 <p>Máy chủ thấy địa chỉ IP lúc nhận nhưng không ghi vào dữ liệu của máy, chỉ giữ một dạng băm trong một tới hai ngày để chặn phá hoại. Kết nối tới Lumio đi qua Cloudflare. Cloudflare thấy địa chỉ IP và về kỹ thuật đọc được nội dung đi qua, gồm số serial, MAC, nhật ký, và email cùng mã đăng nhập nếu bạn dùng tài khoản.</p>
 
 <h2>Không bao giờ gửi</h2>
-<p>Hình camera, âm thanh, vị trí, tên Wi-Fi, thiết bị và phòng trong nhà, địa chỉ hay mật khẩu Home Assistant.</p>
+<p>Hình camera, âm thanh, vị trí, tên Wi-Fi, thiết bị và phòng trong nhà, địa chỉ hay mật khẩu Home Assistant. Nếu bạn tham gia chương trình Beta, máy vẫn không gửi hình, âm thanh và vị trí; các mục còn lại được che tự động như nói ở trên.</p>
 
 <h2>Lumio làm được gì từ xa</h2>
 <ul><li>Khởi động lại ứng dụng Lumio, xóa bộ nhớ đệm của ứng dụng</li><li>Bảo máy tìm bản cập nhật; máy chỉ cài trong khung giờ đêm</li><li>Đưa kênh cập nhật về mặc định, hoãn một bản cập nhật tối đa 14 ngày</li><li>Lấy nhật ký như ở trên</li><li>Khóa màn hình</li><li>Mở khóa màn hình, hoặc xem mã mở, kể cả khóa do bạn đặt</li><li>Ngừng đăng ký máy; máy vẫn chạy và cập nhật như thường</li></ul>
@@ -53,6 +59,7 @@
 <tr><th scope="row">Số serial, địa chỉ MAC</th><td>Mã hóa khi lưu, trừ 4 ký tự cuối để tìm máy. Người của Lumio có quyền vẫn mở xem được số đầy đủ khi hỗ trợ, mỗi lần xem đều được ghi lại. Giữ tới khi máy được xóa</td></tr>
 <tr><th scope="row">Email của bạn, nếu có tài khoản</th><td>Mã hóa; giữ tới khi bạn xóa tài khoản, hoặc sau 12 tháng không đăng nhập và không còn máy nào</td></tr>
 <tr><th scope="row">Nhật ký để sửa lỗi</th><td>30 ngày</td></tr>
+<tr><th scope="row">Nhật ký chương trình Beta</th><td>30 ngày, không vào bản sao lưu. Sau đó chỉ còn số đếm từng lỗi, không kèm mã máy, giữ 24 tháng</td></tr>
 <tr><th scope="row">Ngày nào máy có báo, mấy lần</th><td>180 ngày</td></tr>
 <tr><th scope="row">Sự kiện, lệnh, ghi chép việc nhân viên làm và việc bạn khóa, mở máy</th><td>24 tháng</td></tr>
 <tr><th scope="row">Máy không báo gì</th><td>Xóa sau 24 tháng</td></tr>
