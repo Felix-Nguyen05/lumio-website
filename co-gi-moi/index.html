@@ -14,19 +14,27 @@
 <meta property="og:title" content="Lumio có gì mới">
 <meta property="og:image" content="https://lumio.felixnguyen.tech/anh/chia-se-vi.jpg">
 <meta name="color-scheme" content="dark light">
+<meta property="og:url" content="https://lumio.felixnguyen.tech/co-gi-moi/">
+<meta property="og:site_name" content="Lumio">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/anh/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/site.css?v=e1b277ea">
+<link rel="stylesheet" href="/site.css?v=c1f0e0bc">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumio", "item": "https://lumio.felixnguyen.tech/"}, {"@type": "ListItem", "position": 2, "name": "Có gì mới", "item": "https://lumio.felixnguyen.tech/co-gi-moi/"}]}]}</script>
 </head>
 <body>
 <a class="nhay" href="#chinh">Tới nội dung chính</a>
 <header class="dau">
  <a class="logo" href="/"><img src="/anh/mark.svg" alt="" width="34" height="36"><img src="/anh/wordmark.svg" alt="Lumio" width="140" height="30"></a>
- <a class="tieng" href="/en/whats-new/" hreflang="en" lang="en">English</a>
+ <nav aria-label="Trang chính"><a href="/lumioflasher/">LumioFlasher</a><a href="/#ha">Home Assistant</a><a href="/tro-ly-ai/">Skill cho AI</a><a href="/#vo">Vỏ máy</a><a href="/co-gi-moi/" aria-current="page">Có gì mới</a></nav>
+ <a class="tieng rong" href="/may/">Máy của tôi</a>
+ <a class="tieng rong" href="/en/whats-new/" hreflang="en" lang="en">English</a>
+ <a class="nut nuttai" href="/#tai">Tải về</a>
+ <details class="menu"><summary>Menu</summary><div><a href="/lumioflasher/">LumioFlasher: cài Lumio lên máy</a><a href="/#ha">Tích hợp Home Assistant</a><a href="/tro-ly-ai/">Skill cho AI Agent</a><a href="/#theme">Theme và màn chờ</a><a href="/#vo">Vỏ gắn tường</a><a href="/co-gi-moi/">Có gì mới</a><a href="/#hoi">Hỏi đáp</a><a href="/may/">Máy của tôi</a><a href="/en/whats-new/" hreflang="en" lang="en">English</a></div></details>
 </header>
 <main id="chinh" class="van nhatky">
 <h1>Lumio đã đổi những gì</h1>
 <p class="gt">Mọi điểm mới từ bản chính thức đầu tiên tới nay, mới nhất ở trên. Phần nào mới thử trong máy ảo đều ghi rõ.</p>
-<ul class="mucluc"><li><a href="#v120">1.2.0</a></li><li><a href="#v111">1.1.1</a></li><li><a href="#v110">1.1.0</a></li><li><a href="#v100">1.0.0</a></li><li><a href="#ha">Home Assistant</a></li><li><a href="#kho">Kho giao diện</a></li><li><a href="#flasher">LumioFlasher</a></li></ul>
+<ul class="mucluc"><li><a href="#v120">1.2.0</a></li><li><a href="#v111">1.1.1</a></li><li><a href="#v110">1.1.0</a></li><li><a href="#v100">1.0.0</a></li><li><a href="#ha">Home Assistant</a></li><li><a href="#skill">Skill cho AI</a></li><li><a href="#kho">Kho giao diện</a></li><li><a href="#flasher">LumioFlasher</a></li></ul>
 
 <article id="v120"><h2>Lumio 1.2.0</h2><p class="ban">01/01/2027, cho V1s và P1 (4G)</p>
  <img src="/anh/m-keo-vi.webp" width="1280" height="646" alt="Bảng kéo xuống mới: độ sáng, âm lượng, đèn, điều hòa, rèm, quạt, khóa cửa">
@@ -121,6 +129,14 @@
  <p class="hang"><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-ha/releases">Ghi chú và tải về</a></p>
 </article>
 
+<article id="skill"><h2>Skill Lumio cho AI</h2><p class="ban">Ra mắt 01/01/2027</p>
+ <ul><li>AI trên máy tính của bạn kiểm Home Assistant, hỏi từng việc, bạn bấm Đồng ý mới sửa.</li>
+ <li>Cài tích hợp Lumio, nối thẻ năng lượng, phác thảo giao diện từng phòng và trả lời câu hỏi.</li>
+ <li>Tự báo khi có bản mới và hỏi bạn trước khi cập nhật.</li>
+ <li>Mới thử với Claude và một nhà mẫu. Chưa thử trên Windows, macOS và màn Lumio thật.</li></ul>
+ <p class="hang"><a class="nut vienn" href="/tro-ly-ai/">Tải và cách dùng</a></p>
+</article>
+
 <article id="kho"><h2>Kho giao diện</h2><p class="ban">134 gói, đợt mới nhất 01/01/2027</p>
  <img src="/anh/bo-trung-thu-toi-vi.webp" width="1280" height="720" loading="lazy" alt="Màn chính mặc bộ Trung thu">
  <ul><li>23 theme, 21 bộ thẻ, 5 bộ biểu tượng, 21 bộ tiếng, 28 màn chờ, 23 đoạn giới thiệu.</li>
@@ -136,9 +152,17 @@
  <li>Mỗi bước cho biết màn hình máy phải đang hiện gì.</li>
  <li>Máy còn vỏ Sunmi vẫn dùng được. P1 (4G) có phần nhắc riêng.</li>
  <li>Bản này đã qua kiểm thử tự động, chưa nạp thử trên máy thật.</li></ul>
- <p class="hang"><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-flasher/releases/latest">Tải LumioFlasher</a></p>
+ <p class="hang"><a class="nut vienn" href="/lumioflasher/">Tải và hướng dẫn cài</a></p>
 </article>
 </main>
-<footer><p>Lumio · <a href="https://felixnguyen.tech/">Felix Nguyễn</a></p><p><a href="/">Trang giới thiệu</a><a href="/quyen-rieng-tu/">Quyền riêng tư</a></p></footer>
+<footer class="chan">
+ <nav aria-label="Cuối trang">
+  <div><h2>Tải về</h2><a href="/lumioflasher/">LumioFlasher cho Windows</a><a href="https://github.com/Felix-Nguyen05/lumio-ha/releases/latest/download/lumio_panel.zip">Tích hợp Home Assistant (ZIP)</a><a href="/tro-ly-ai/">Skill cho AI Agent</a><a href="/lumioflasher/#rom">ROM Lumio 1.2.0</a></div>
+  <div><h2>Hướng dẫn</h2><a href="/lumioflasher/#nap">Cài Lumio lên máy</a><a href="https://github.com/Felix-Nguyen05/lumio-ha/blob/main/README.vi.md">Cài và ghép Home Assistant</a><a href="/#cap-nhat">Cập nhật lên bản mới</a><a href="/#hoi">Hỏi đáp</a></div>
+  <div><h2>Lumio</h2><a href="/co-gi-moi/">Mọi thay đổi qua từng bản</a><a href="/#thu">Chạm thử giao diện</a><a href="/#vo">Vỏ gắn tường</a><a href="/may/">Máy của tôi</a></div>
+  <div><h2>Liên hệ</h2><a href="https://felixnguyen.tech/gop-y-lumio/">Báo lỗi, góp ý</a><a href="https://felixnguyen.tech/">Felix Nguyễn</a><a href="https://github.com/Felix-Nguyen05">GitHub</a><a href="/quyen-rieng-tu/">Quyền riêng tư</a></div>
+ </nav>
+ <p>Lumio là dự án độc lập. Sunmi, Home Assistant và các tên hãng trên trang là của chủ sở hữu tương ứng.</p>
+</footer>
 </body>
 </html>
