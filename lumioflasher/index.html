@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self' blob:; font-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types lumio">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tải LumioFlasher: cài Lumio cho Sunmi V1s và P1 (4G)</title>
+<meta name="description" content="Tải LumioFlasher 0.24.0 miễn phí cho Windows. Sao lưu rồi cài ROM Lumio lên Sunmi V1s, P1 (4G), có hình động từng bước và cách xử lý khi gặp lỗi.">
+<link rel="canonical" href="https://lumio.felixnguyen.tech/lumioflasher/">
+<link rel="alternate" hreflang="vi" href="https://lumio.felixnguyen.tech/lumioflasher/">
+<link rel="alternate" hreflang="en" href="https://lumio.felixnguyen.tech/en/lumioflasher/">
+<link rel="alternate" hreflang="x-default" href="https://lumio.felixnguyen.tech/lumioflasher/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lumio">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Tải LumioFlasher và cài Lumio lên máy">
+<meta property="og:description" content="Công cụ Windows miễn phí: sao lưu máy, tải đúng ROM rồi cài Lumio cho Sunmi V1s và P1 (4G).">
+<meta property="og:url" content="https://lumio.felixnguyen.tech/lumioflasher/">
+<meta property="og:image" content="https://lumio.felixnguyen.tech/anh/chia-se-vi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0e1014" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f4f1">
+<link rel="icon" href="/anh/mark.svg" type="image/svg+xml">
+<link rel="preload" href="/phong/lumio-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/site.css?v=c1f0e0bc">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumio", "item": "https://lumio.felixnguyen.tech/"}, {"@type": "ListItem", "position": 2, "name": "LumioFlasher", "item": "https://lumio.felixnguyen.tech/lumioflasher/"}]}, {"@id": "https://lumio.felixnguyen.tech/lumioflasher/#app", "name": "LumioFlasher", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "softwareVersion": "0.24.0", "datePublished": "2027-01-01", "fileSize": "131.6 MB", "downloadUrl": "https://github.com/Felix-Nguyen05/lumio-flasher/releases/download/v0.24.0/LumioFlasher-0.24.0.exe", "description": "Công cụ Windows sao lưu và cài ROM Lumio cho Sunmi V1s, P1 (4G)", "screenshot": "https://lumio.felixnguyen.tech/anh/fl-da-nhan-vi.webp", "@type": "SoftwareApplication", "url": "https://lumio.felixnguyen.tech/lumioflasher/", "inLanguage": ["vi", "en"], "author": {"@id": "https://lumio.felixnguyen.tech/#felix"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "VND"}}]}</script>
+<script src="/chung.js?v=7907bb9e" defer></script>
+<script src="/flasher.js?v=5e591baf" defer></script>
+</head>
+<body class="sk fl">
+<a class="nhay" href="#chinh">Tới nội dung chính</a>
+<header class="dau">
+ <a class="logo" href="/"><img src="/anh/mark.svg" alt="" width="34" height="36"><img src="/anh/wordmark.svg" alt="Lumio" width="140" height="30"></a>
+ <nav aria-label="Trang chính"><a href="/lumioflasher/" aria-current="page">LumioFlasher</a><a href="/#ha">Home Assistant</a><a href="/tro-ly-ai/">Skill cho AI</a><a href="/#vo">Vỏ máy</a><a href="/co-gi-moi/">Có gì mới</a></nav>
+ <a class="tieng rong" href="/may/">Máy của tôi</a>
+ <a class="tieng rong" href="/en/lumioflasher/" hreflang="en" lang="en">English</a>
+ <a class="nut nuttai" href="/#tai">Tải về</a>
+ <details class="menu"><summary>Menu</summary><div><a href="/lumioflasher/">LumioFlasher: cài Lumio lên máy</a><a href="/#ha">Tích hợp Home Assistant</a><a href="/tro-ly-ai/">Skill cho AI Agent</a><a href="/#theme">Theme và màn chờ</a><a href="/#vo">Vỏ gắn tường</a><a href="/co-gi-moi/">Có gì mới</a><a href="/#hoi">Hỏi đáp</a><a href="/may/">Máy của tôi</a><a href="/en/lumioflasher/" hreflang="en" lang="en">English</a></div></details>
+</header>
+<main id="chinh">
+
+<section class="mo skmo">
+ <div class="loi">
+  <h1>Tải LumioFlasher và cài Lumio lên máy</h1>
+  <p>LumioFlasher là công cụ Windows miễn phí. Cắm máy Sunmi vào máy tính, công cụ sao lưu, tải đúng bản ROM cho máy của bạn rồi cài Lumio, mỗi bước đều có hình chỉ chỗ.</p>
+  <p class="hang"><a class="nut nutto" href="https://github.com/Felix-Nguyen05/lumio-flasher/releases/download/v0.24.0/LumioFlasher-0.24.0.exe">Tải LumioFlasher 0.24.0</a><a class="nut vienn" href="#nap">Xem cách cài</a></p>
+  <p class="ban">Tệp <b>LumioFlasher-0.24.0.exe</b>, 131,6 MB, cho Windows 10 và 11 bản 64-bit. Khi có bản mới, LumioFlasher tự báo và tự cập nhật.</p>
+  <p class="ban skdt">Bạn đang xem trên điện thoại? Mở trang này trên máy tính Windows rồi hãy tải, vì công cụ chạy ở đó.</p>
+ </div>
+ <figure><picture><source media="(max-width: 45rem)" srcset="/anh/fl-da-nhan-nho-vi.webp" width="600" height="420"><img class="cua" src="/anh/fl-da-nhan-vi.webp" width="1200" height="760" fetchpriority="high" alt="LumioFlasher ở bước Kết nối: đã nhận một máy V1s Ver 2, hiện thông số máy và nút Tiếp tục"></picture>
+  <figcaption>Màn hình thật của LumioFlasher 0.24.0, máy và số máy trong hình là mẫu.</figcaption></figure>
+</section>
+
+<section class="skcan" aria-labelledby="t-can">
+ <h2 id="t-can">Khi nào cần LumioFlasher</h2>
+ <dl>
+  <div><dt>Máy Sunmi chưa có Lumio</dt><dd>Cần. Đây là cách duy nhất để đưa Lumio lên một máy V1s hay P1 (4G) còn hệ điều hành gốc.</dd></div>
+  <div><dt>Máy đang chạy Lumio</dt><dd>Thường là không cần. Lên bản mới ngay trên máy, cài đặt giữ nguyên. <a href="/#cap-nhat">Cách cập nhật qua mạng</a></dd></div>
+  <div><dt>Máy không lên, hay muốn về bản gốc</dt><dd>Cần. Cài lại bằng cáp, hoặc khôi phục từ bản sao lưu bạn đã giữ. <a href="#khoi-phuc">Cách khôi phục</a></dd></div>
+ </dl>
+</section>
+
+<section class="skcai" id="kiem" aria-labelledby="t-kiem">
+ <h2 id="t-kiem">Mở tệp cho an toàn</h2>
+ <div class="skcach flkiem" data-sha="97805a9910cf3091d5d0e964272ac7e0c5ee9795228b004d975f17a896297388" data-co="131551545"><h3>Kiểm tệp vừa tải</h3>
+  <p>Chọn tệp trong thư mục Tải về. Trang tính mã SHA-256 ngay trên máy tính của bạn rồi so với bản gốc. Tệp không được gửi đi đâu.</p>
+  <p class="hang flchon" hidden><label class="nut vienn">Chọn tệp để kiểm<input class="an" type="file" accept=".exe"></label></p>
+  <p class="flkq" role="status" aria-live="polite" data-dang="Đang tính mã, chờ vài giây…" data-dung="Khớp. Đây đúng là LumioFlasher 0.24.0 của Lumio, bạn mở được." data-sai="Không khớp với bản 0.24.0. Đừng mở tệp này. Hãy xóa rồi tải lại bằng nút trên trang này." data-hong="Trình duyệt không đọc được tệp. Bạn dùng lệnh bên dưới nhé."></p>
+  <details><summary>Kiểm bằng PowerShell</summary><p>Mở PowerShell, dán lệnh này rồi nhấn Enter:</p>
+   <div class="skma"><code id="l-bam">Get-FileHash "$HOME\Downloads\LumioFlasher-0.24.0.exe" -Algorithm SHA256</code><button class="chep" type="button" data-chep="l-bam" hidden>Chép lệnh</button></div>
+   <p>Mã hiện ra phải giống hệt dòng này, chữ hoa hay thường đều được:</p>
+   <div class="skma"><code id="l-sha">97805a9910cf3091d5d0e964272ac7e0c5ee9795228b004d975f17a896297388</code><button class="chep" type="button" data-chep="l-sha" hidden>Chép mã</button></div></details></div>
+ <div class="skcach"><h3>Mở lần đầu</h3>
+  <ol class="skbuoc">
+   <li><h4>Windows báo “Windows protected your PC”</h4><p>Cảnh báo này hiện vì tệp chưa có chữ ký số của nhà phát hành. Mã đã khớp thì bấm <b>Thông tin thêm</b>, rồi <b>Vẫn chạy</b>. Mã không khớp thì dừng lại.</p></li>
+   <li><h4>Cho phép chạy với quyền quản trị</h4><p>LumioFlasher cần quyền này để cài driver USB và nói chuyện với máy Sunmi.</p></li>
+   <li><h4>Phần mềm diệt virus chặn</h4><p>Thêm ngoại lệ cho tệp này và thư mục <b>%LOCALAPPDATA%\LumioFlasher</b>. Đừng tắt hẳn phần mềm diệt virus.</p></li>
+  </ol></div>
+ <p class="an2" role="status" aria-live="polite" id="baochep" data-xong="Đã chép" data-hong="Không chép được, bạn bôi đen rồi chép tay"></p>
+</section>
+
+<section class="skbam" id="nap" aria-labelledby="t-nap">
+ <h2 id="t-nap">Cắm máy vào đúng cách</h2>
+ <p class="gt">Máy chỉ nhận ROM khi bạn giữ hai phím âm lượng rồi mới cắm cáp. Chọn loại vỏ của máy để xem từng động tác.</p>
+ <div class="flluu"><h3>Đọc trước khi cắm</h3><ul>
+  <li>Cài bằng cáp xóa hết dữ liệu và cài đặt trên máy. Máy đang chạy Lumio thì vào <b>Cài đặt, Hệ thống, Sao lưu lên HA</b> trước.</li>
+  <li>Dùng cáp USB-C truyền được dữ liệu, cắm thẳng vào máy tính, không qua hub.</li>
+  <li>Còn trống khoảng 2 GB trên ổ đĩa, hoặc 8 GB nếu sao lưu toàn bộ. Ổ lưu bản sao không dùng định dạng FAT32.</li></ul></div>
+ <p class="bokieu flvochon" role="group" aria-label="Vỏ máy của bạn" hidden><button type="button" data-v="v91" aria-pressed="true">Vỏ Lumio V91</button><button type="button" data-v="pin" aria-pressed="false">Vỏ Sunmi, có pin</button><button type="button" data-v="gopin" aria-pressed="false">Vỏ Sunmi, gỡ pin</button><button type="button" class="dung" data-chay="Chạy tiếp" data-dung="Dừng hình">Dừng hình</button></p>
+ <div class="flvo" data-v="v91"><h3>Vỏ Lumio V91</h3><ol><li><div class="flhinh"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/anh/fl-v91-thao-dung.webp"><img src="/anh/fl-v91-thao.webp" data-dung="/anh/fl-v91-thao-dung.webp" width="640" height="384" loading="lazy" alt=""></picture></div><p>Tháo máy khỏi đế, rút giắc 5 V sau lưng.</p></li><li><div class="flhinh"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/anh/fl-v91-phim-dung.webp"><img src="/anh/fl-v91-phim.webp" data-dung="/anh/fl-v91-phim-dung.webp" width="640" height="384" loading="lazy" alt=""></picture></div><p>Giữ cùng lúc phím + và phím −. Đừng nhấn phím Nguồn ở ngoài cùng.</p></li><li><div class="flhinh"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/anh/fl-v91-cap-dung.webp"><img src="/anh/fl-v91-cap.webp" data-dung="/anh/fl-v91-cap-dung.webp" width="640" height="384" loading="lazy" alt=""></picture></div><p>Vẫn giữ hai phím, cắm cáp USB-C vào máy tính. Chờ khoảng 5 giây tới khi Flasher báo đã thấy máy.</p></li></ol></div>
+ <div class="flvo" data-v="pin"><h3>Vỏ Sunmi, có pin</h3><ol><li><div class="flhinh"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/anh/fl-sm-tat-dung.webp"><img src="/anh/fl-sm-tat.webp" data-dung="/anh/fl-sm-tat-dung.webp" width="480" height="360" loading="lazy" alt=""></picture></div><p>Tắt hẳn máy, rút mọi dây đang cắm.</p></li><li><div class="flhinh"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/anh/fl-sm-phim-dung.webp"><img src="/anh/fl-sm-phim.webp" data-dung="/anh/fl-sm-phim-dung.webp" width="480" height="360" loading="lazy" alt=""></picture></div><p>Giữ cùng lúc phím tăng và giảm âm lượng.</p></li><li><div class="flhinh"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/anh/fl-sm-cap-dung.webp"><img src="/anh/fl-sm-cap.webp" data-dung="/anh/fl-sm-cap-dung.webp" width="480" height="360" loading="lazy" alt=""></picture></div><p>Vẫn giữ hai phím, cắm cáp USB vào máy tính. Chờ khoảng 5 giây tới khi Flasher báo đã thấy máy.</p></li></ol></div>
+ <div class="flvo" data-v="gopin"><h3>Vỏ Sunmi, gỡ pin</h3><ol><li><div class="flhinh"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/anh/fl-sm-nap-dung.webp"><img src="/anh/fl-sm-nap.webp" data-dung="/anh/fl-sm-nap-dung.webp" width="480" height="360" loading="lazy" alt=""></picture></div><p>Mở nắp pin sau lưng.</p></li><li><div class="flhinh"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/anh/fl-sm-pin-dung.webp"><img src="/anh/fl-sm-pin.webp" data-dung="/anh/fl-sm-pin-dung.webp" width="480" height="360" loading="lazy" alt=""></picture></div><p>Lấy pin ra, rút mọi dây đang cắm.</p></li><li><div class="flhinh"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/anh/fl-sm-phim0-dung.webp"><img src="/anh/fl-sm-phim0.webp" data-dung="/anh/fl-sm-phim0-dung.webp" width="480" height="360" loading="lazy" alt=""></picture></div><p>Giữ cùng lúc phím tăng và giảm âm lượng.</p></li><li><div class="flhinh"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/anh/fl-sm-cap0-dung.webp"><img src="/anh/fl-sm-cap0.webp" data-dung="/anh/fl-sm-cap0-dung.webp" width="480" height="360" loading="lazy" alt=""></picture></div><p>Vẫn giữ hai phím, cắm cáp USB vào máy tính. Từ lúc này máy chạy bằng điện từ cáp, rút ra là tắt.</p></li></ol></div>
+ <p class="ban">P1 (4G) phải gắn pin và tắt hẳn trước khi giữ hai phím. Màn hình máy vẫn tối trong lúc kết nối là đúng.</p>
+</section>
+
+<section class="skvi" aria-labelledby="t-app">
+ <h2 id="t-app">Bốn bước trong LumioFlasher</h2>
+ <ul>
+  <li class="chon"><div><h3><button type="button">1. Kết nối</button></h3><p>Flasher đọc đời máy rồi báo <b>Đã nhận</b>. Nếu nó hỏi bạn đời máy mà bạn không biết chắc, hãy dừng lại và hỏi Lumio: chọn sai có thể làm máy mất USB và không sạc được.</p></div>
+   <picture><source media="(max-width: 45rem)" srcset="/anh/fl-da-nhan-nho-vi.webp" width="600" height="420"><img class="cua" src="/anh/fl-da-nhan-vi.webp" width="1200" height="760" loading="lazy" alt="Bước Kết nối: đã nhận V1s Ver 2"></picture></li>
+  <li><div><h3><button type="button">2. Sao lưu</button></h3><p>Chọn <b>Cần thiết</b> là đủ để cứu máy. Với V1s, bản này khoảng 1,7 GB và 29 phút; bản <b>Toàn bộ</b> khoảng 7,3 GB và hơn 2 giờ. Đó là ước tính của ứng dụng. Giữ nguyên thư mục sao lưu, kể cả khi đã cài xong.</p></div>
+   <picture><source media="(max-width: 45rem)" srcset="/anh/fl-sao-luu-nho-vi.webp" width="600" height="420"><img class="cua" src="/anh/fl-sao-luu-vi.webp" width="1200" height="760" loading="lazy" alt="Bước Sao lưu với hai mức Cần thiết và Toàn bộ"></picture></li>
+  <li><div><h3><button type="button">3. Chọn ROM</button></h3><p>Để ở <b>Tự động (GitHub)</b>. Flasher tìm bản mới nhất hợp với máy, tải về và kiểm chữ ký của Lumio. Mất mạng giữa chừng thì phần đã tải vẫn còn.</p></div>
+   <picture><source media="(max-width: 45rem)" srcset="/anh/fl-chon-rom-nho-vi.webp" width="600" height="420"><img class="cua" src="/anh/fl-chon-rom-vi.webp" width="1200" height="760" loading="lazy" alt="Bước Chọn ROM: Lumio 1.2.0 cho V1s Ver 2, chữ ký hợp lệ"></picture></li>
+  <li><div><h3><button type="button">4. Nạp</button></h3><p>Đọc cảnh báo, tích ô xác nhận rồi bấm <b>Nạp ngay</b>. Đừng rút cáp và đừng tắt máy tính cho tới khi Flasher báo xong. Lần bật đầu mất khoảng 2 phút, chậm nhất khoảng 5 phút.</p></div>
+   <picture><source media="(max-width: 45rem)" srcset="/anh/fl-nap-nho-vi.webp" width="948" height="355"><img class="cua" src="/anh/fl-nap-vi.webp" width="1200" height="760" loading="lazy" alt="Bước Nạp: cảnh báo xóa dữ liệu, ô xác nhận và nút Nạp ngay"></picture></li>
+ </ul>
+ <div class="flsau"><h3>Cài xong, làm gì tiếp?</h3><p>Rút cáp, cắm lại nguồn. Máy hiện logo Lumio rồi hỏi ngôn ngữ và Wi-Fi. Sau đó ghép với Home Assistant bằng mã 6 số trên màn.</p><p class="hang"><a class="nut" href="https://my.home-assistant.io/redirect/marketplace_repository/?owner=Felix-Nguyen05&amp;repository=lumio-ha&amp;category=integration">Thêm Lumio vào Home Assistant</a><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-ha/blob/main/README.vi.md">Hướng dẫn ghép</a></p></div>
+</section>
+
+<section class="rieng" id="p1" aria-labelledby="t-p1">
+ <h2 id="t-p1">Máy P1 (4G): đọc kỹ trước khi nạp</h2>
+ <div class="hai">
+  <div><h3>Lần cài đầu có rủi ro</h3><p>LumioFlasher phải mở khóa khởi động của máy, và bước này chưa được kiểm đủ trên P1 (4G) thật. Hỏng đúng lúc đó thì máy có thể không lên lại được và công cụ không sửa được.</p></div>
+  <div><h3>Giữ nguyên thư mục sao lưu</h3><p>Đừng xóa, đổi tên hay sửa gì trong đó, kể cả khi đã cài xong. Nhờ thư mục này mà lần sau Flasher nhận ra khóa mở dở và dừng lại kịp.</p></div>
+  <div><h3>Từng đứt cáp lúc mở khóa?</h3><p>Nếu lần đó dùng bản cũ hơn 0.22.1 thì đừng nạp lại, cũng đừng khôi phục, kể cả bằng bản mới nhất. Hãy báo Lumio trước.</p></div>
+  <div><h3>P1 (4G) Ver 2</h3><p>Đọc hết ghi chú của bản này rồi mới nạp. Nạp xong mà máy không vào được Lumio thì chụp ảnh màn hình máy rồi báo Lumio, đừng tự khôi phục hay nạp lại. <a href="https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.2.0-p1-h1">Ghi chú cho P1 (4G) Ver 2</a></p></div>
+ </div>
+</section>
+
+<section class="flrom" id="rom" aria-labelledby="t-rom">
+ <h2 id="t-rom">Tải ROM Lumio 1.2.0 về trước</h2>
+ <p class="gt">LumioFlasher tự tải đúng ROM nên bạn thường không cần phần này. Máy tính lúc nạp không có mạng thì tải sẵn hai tệp cho đúng đời máy, rồi chọn <b>Trên máy tính</b> ở bước Chọn ROM.</p>
+ <ul><li><h3>Sunmi V1s Ver 1</h3><p class="hang"><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-releases/releases/download/v1.2.0/lumio-rom-1.2.0-j2.zip">Tải ROM, 885 MB</a><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-releases/releases/download/v1.2.0/lumio-userdata-1.2.0.zip">Gói khởi tạo, 11 KB</a></p><p class="ban"><a href="https://github.com/Felix-Nguyen05/lumio-releases/releases/download/v1.2.0/SHA256SUMS.txt">Mã SHA-256</a> <a href="https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.2.0">Ghi chú của bản này</a></p></li><li><h3>Sunmi V1s Ver 2</h3><p class="hang"><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-releases/releases/download/v1.2.0/lumio-rom-1.2.0-j3.zip">Tải ROM, 878 MB</a><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-releases/releases/download/v1.2.0/lumio-userdata-1.2.0.zip">Gói khởi tạo, 11 KB</a></p><p class="ban"><a href="https://github.com/Felix-Nguyen05/lumio-releases/releases/download/v1.2.0/SHA256SUMS.txt">Mã SHA-256</a> <a href="https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.2.0">Ghi chú của bản này</a></p></li><li><h3>Sunmi P1 (4G) Ver 1</h3><p class="hang"><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-releases/releases/download/v1.2.0-p1-e1/lumio-rom-1.2.0-e1.zip">Tải ROM, 789 MB</a><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-releases/releases/download/v1.2.0-p1-e1/lumio-userdata-1.2.0-e1.zip">Gói khởi tạo, 11 KB</a></p><p class="ban"><a href="https://github.com/Felix-Nguyen05/lumio-releases/releases/download/v1.2.0-p1-e1/SHA256SUMS.txt">Mã SHA-256</a> <a href="https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.2.0-p1-e1">Ghi chú của bản này</a></p></li><li><h3>Sunmi P1 (4G) Ver 2</h3><p class="hang"><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-releases/releases/download/v1.2.0-p1-h1/lumio-rom-1.2.0-h1.zip">Tải ROM, 762 MB</a><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-releases/releases/download/v1.2.0-p1-h1/lumio-userdata-1.2.0-h1.zip">Gói khởi tạo, 11 KB</a></p><p class="ban"><a href="https://github.com/Felix-Nguyen05/lumio-releases/releases/download/v1.2.0-p1-h1/SHA256SUMS.txt">Mã SHA-256</a> <a href="https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.2.0-p1-h1">Ghi chú của bản này</a></p></li></ul>
+ <p class="ban">Không biết máy là Ver 1 hay Ver 2? Cứ cắm máy vào LumioFlasher, công cụ đọc rồi hiện tên đời máy. Tệp của đời máy khác sẽ bị chặn.</p>
+</section>
+
+<section class="hoi" id="hoi" aria-labelledby="t-hoi">
+ <div><h2 id="t-hoi">Khi gặp trục trặc</h2><p class="gt">Chưa xử lý được? Trong LumioFlasher, mở Nhật ký rồi gửi tệp của ngày hôm đó cho Lumio.</p><p class="hang sklienhe"><a class="nut vienn" href="https://felixnguyen.tech/gop-y-lumio/">Báo lỗi cho Lumio</a></p></div>
+ <div><details><summary>Flasher không thấy máy</summary><p>Rút cáp, chờ máy tắt hẳn, giữ hai phím âm lượng rồi mới cắm lại. Đổi cáp khác có truyền dữ liệu và cắm thẳng vào cổng USB phía sau máy tính. Vẫn không được thì bấm Cài driver, hoặc mở Menu, Kiểm tra máy tính để xem phần nào còn thiếu.</p></details><details><summary>Flasher báo máy đang khởi động bình thường</summary><p>Bạn cắm cáp trước khi giữ phím. Rút cáp, tắt máy, giữ hai phím âm lượng trước, rồi mới cắm.</p></details><details><summary>Flasher hỏi chọn đời máy</summary><p>Chỉ chọn khi bạn biết chắc. Chọn sai có thể làm máy mất USB và không sạc được. Không chắc thì đóng hộp đó, lưu nhật ký và gửi cho Lumio.</p></details><details><summary>Báo lỗi bộ nhớ EMI hoặc DRAM</summary><p>Máy dùng loại chip nhớ mà Flasher chưa biết. Làm theo lời nhắc trên màn: rút cáp, để máy tắt hẳn, cắm lại mà không giữ phím nào cho Flasher tự học, rồi làm lại từ bước giữ hai phím.</p></details><details><summary>Không tải được ROM</summary><p>Kiểm tra mạng rồi bấm Thử lại. Phần đã tải được giữ lại. Mạng chậm hay bị chặn thì tải sẵn hai tệp ở mục Tải ROM trên trang này và chọn Trên máy tính.</p></details><details><summary>Lỡ rút cáp giữa lúc nạp</summary><p>Với V1s: cắm lại theo đúng các bước rồi nạp lại từ đầu. Với P1 (4G): dừng ở đó, giữ nguyên thư mục sao lưu và báo Lumio trước khi làm gì thêm.</p></details><details><summary>Cài xong máy đứng ở logo</summary><p>Lần bật đầu cần tới 5 phút nên hãy chờ đủ. Vẫn đứng ở logo thì kết nối lại rồi nạp lại, hoặc khôi phục bản sao lưu. Riêng P1 (4G) Ver 2 thì đừng nạp lại hay khôi phục: chụp ảnh màn hình máy rồi báo Lumio.</p></details><details id="khoi-phuc"><summary>Muốn đưa máy về bản gốc</summary><p>Kết nối máy như lúc nạp, mở Menu, Khôi phục từ sao lưu, chọn bản sao lưu của chính máy đó, gõ KHÔI PHỤC rồi bấm nút. Bản sao lưu Cần thiết không có dữ liệu cá nhân. Với P1 (4G), khôi phục chưa chắc đưa máy về như cũ, nên hãy hỏi Lumio trước.</p></details><details><summary>Đang dùng LumioFlasher cũ thì cập nhật thế nào?</summary><p>Từ 0.24.0, Flasher tự báo bản mới và bạn bấm Cập nhật ngay. Bản 0.23.0 trở về trước thì tải tay từ trang này một lần. Để tệp ở nơi ghi được như thư mục Tải về. Sau khi tự cập nhật, tên tệp đổi theo số bản nên lối tắt cũ sẽ không mở được nữa.</p></details><details><summary>LumioFlasher đã được thử tới đâu?</summary><p>Bản 0.24.0 đã qua kiểm thử tự động và đã tự cập nhật thật từ GitHub, nhưng chưa nạp thử trên máy thật. Hãy luôn sao lưu trước khi nạp. Lumio độc lập với Sunmi, và cài Lumio có thể ảnh hưởng bảo hành của máy.</p></details></div>
+</section>
+</main>
+<footer class="chan">
+ <nav aria-label="Cuối trang">
+  <div><h2>Tải về</h2><a href="/lumioflasher/">LumioFlasher cho Windows</a><a href="https://github.com/Felix-Nguyen05/lumio-ha/releases/latest/download/lumio_panel.zip">Tích hợp Home Assistant (ZIP)</a><a href="/tro-ly-ai/">Skill cho AI Agent</a><a href="/lumioflasher/#rom">ROM Lumio 1.2.0</a></div>
+  <div><h2>Hướng dẫn</h2><a href="/lumioflasher/#nap">Cài Lumio lên máy</a><a href="https://github.com/Felix-Nguyen05/lumio-ha/blob/main/README.vi.md">Cài và ghép Home Assistant</a><a href="/#cap-nhat">Cập nhật lên bản mới</a><a href="/#hoi">Hỏi đáp</a></div>
+  <div><h2>Lumio</h2><a href="/co-gi-moi/">Mọi thay đổi qua từng bản</a><a href="/#thu">Chạm thử giao diện</a><a href="/#vo">Vỏ gắn tường</a><a href="/may/">Máy của tôi</a></div>
+  <div><h2>Liên hệ</h2><a href="https://felixnguyen.tech/gop-y-lumio/">Báo lỗi, góp ý</a><a href="https://felixnguyen.tech/">Felix Nguyễn</a><a href="https://github.com/Felix-Nguyen05">GitHub</a><a href="/quyen-rieng-tu/">Quyền riêng tư</a></div>
+ </nav>
+ <p>Lumio là dự án độc lập. Sunmi, Home Assistant và các tên hãng trên trang là của chủ sở hữu tương ứng.</p>
+</footer>
+</body>
+</html>

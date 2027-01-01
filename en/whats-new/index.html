@@ -14,19 +14,27 @@
 <meta property="og:title" content="What’s new in Lumio">
 <meta property="og:image" content="https://lumio.felixnguyen.tech/anh/chia-se-en.jpg">
 <meta name="color-scheme" content="dark light">
+<meta property="og:url" content="https://lumio.felixnguyen.tech/en/whats-new/">
+<meta property="og:site_name" content="Lumio">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/anh/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/site.css?v=e1b277ea">
+<link rel="stylesheet" href="/site.css?v=c1f0e0bc">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumio", "item": "https://lumio.felixnguyen.tech/en/"}, {"@type": "ListItem", "position": 2, "name": "What’s new", "item": "https://lumio.felixnguyen.tech/en/whats-new/"}]}]}</script>
 </head>
 <body>
 <a class="nhay" href="#chinh">Skip to content</a>
 <header class="dau">
  <a class="logo" href="/en/"><img src="/anh/mark.svg" alt="" width="34" height="36"><img src="/anh/wordmark.svg" alt="Lumio" width="140" height="30"></a>
- <a class="tieng" href="/co-gi-moi/" hreflang="vi" lang="vi">Tiếng Việt</a>
+ <nav aria-label="Main"><a href="/en/lumioflasher/">LumioFlasher</a><a href="/en/#ha">Home Assistant</a><a href="/en/ai-assistant/">AI skill</a><a href="/en/#vo">Wall case</a><a href="/en/whats-new/" aria-current="page">What’s new</a></nav>
+ <a class="tieng rong" href="/may/">My panels</a>
+ <a class="tieng rong" href="/co-gi-moi/" hreflang="vi" lang="vi">Tiếng Việt</a>
+ <a class="nut nuttai" href="/en/#tai">Download</a>
+ <details class="menu"><summary>Menu</summary><div><a href="/en/lumioflasher/">LumioFlasher: install Lumio</a><a href="/en/#ha">Home Assistant integration</a><a href="/en/ai-assistant/">Skill for AI agents</a><a href="/en/#theme">Themes and screensavers</a><a href="/en/#vo">Wall case</a><a href="/en/whats-new/">What’s new</a><a href="/en/#hoi">Questions</a><a href="/may/">My panels</a><a href="/co-gi-moi/" hreflang="vi" lang="vi">Tiếng Việt</a></div></details>
 </header>
 <main id="chinh" class="van nhatky">
 <h1>What has changed in Lumio</h1>
 <p class="gt">Everything new since the first official release, latest at the top. Anything tested only in a virtual machine says so.</p>
-<ul class="mucluc"><li><a href="#v120">1.2.0</a></li><li><a href="#v111">1.1.1</a></li><li><a href="#v110">1.1.0</a></li><li><a href="#v100">1.0.0</a></li><li><a href="#ha">Home Assistant</a></li><li><a href="#kho">The store</a></li><li><a href="#flasher">LumioFlasher</a></li></ul>
+<ul class="mucluc"><li><a href="#v120">1.2.0</a></li><li><a href="#v111">1.1.1</a></li><li><a href="#v110">1.1.0</a></li><li><a href="#v100">1.0.0</a></li><li><a href="#ha">Home Assistant</a></li><li><a href="#skill">AI skill</a></li><li><a href="#kho">The store</a></li><li><a href="#flasher">LumioFlasher</a></li></ul>
 
 <article id="v120"><h2>Lumio 1.2.0</h2><p class="ban">1 January 2027, for V1s and P1 (4G)</p>
  <img src="/anh/m-keo-en.webp" width="1280" height="646" alt="The new pull-down panel: brightness, volume, lights, air conditioner, curtain, fan, door lock">
@@ -121,6 +129,14 @@
  <p class="hang"><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-ha/releases">Notes and downloads</a></p>
 </article>
 
+<article id="skill"><h2>Lumio skill for AI</h2><p class="ban">First released 1 January 2027</p>
+ <ul><li>The AI on your computer checks Home Assistant, asks about each fix, and changes only what you agree to.</li>
+ <li>It installs the Lumio integration, connects the energy cards, sketches a dashboard for each room and answers questions.</li>
+ <li>It tells you about a new version and asks before updating.</li>
+ <li>Tested with Claude and a sample home so far. Not tried yet on Windows, macOS or a real Lumio panel.</li></ul>
+ <p class="hang"><a class="nut vienn" href="/en/ai-assistant/">Get it and how to use it</a></p>
+</article>
+
 <article id="kho"><h2>The store</h2><p class="ban">134 packs, latest batch on 1 January 2027</p>
  <img src="/anh/bo-trung-thu-toi-en.webp" width="1280" height="720" loading="lazy" alt="Home screen wearing the Mid-Autumn set">
  <ul><li>23 themes, 21 card sets, 5 icon sets, 21 sound sets, 28 screensavers and 23 intros.</li>
@@ -136,9 +152,17 @@
  <li>Each step tells you what the panel’s own screen should show.</li>
  <li>It still supports panels in the Sunmi case, and the P1 (4G) gets its own reminders.</li>
  <li>This version passed automated tests and has not installed a real device yet.</li></ul>
- <p class="hang"><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-flasher/releases/latest">Get LumioFlasher</a></p>
+ <p class="hang"><a class="nut vienn" href="/en/lumioflasher/">Download and install guide</a></p>
 </article>
 </main>
-<footer><p>Lumio · <a href="https://felixnguyen.tech/">Felix Nguyễn</a></p><p><a href="/en/">Home page</a><a href="/en/privacy/">Privacy</a></p></footer>
+<footer class="chan">
+ <nav aria-label="Footer">
+  <div><h2>Downloads</h2><a href="/en/lumioflasher/">LumioFlasher for Windows</a><a href="https://github.com/Felix-Nguyen05/lumio-ha/releases/latest/download/lumio_panel.zip">Home Assistant integration (ZIP)</a><a href="/en/ai-assistant/">Skill for AI agents</a><a href="/en/lumioflasher/#rom">Lumio 1.2.0 ROM</a></div>
+  <div><h2>Guides</h2><a href="/en/lumioflasher/#nap">Install Lumio</a><a href="https://github.com/Felix-Nguyen05/lumio-ha/blob/main/README.md">Set up Home Assistant</a><a href="/en/#cap-nhat">Update to a new version</a><a href="/en/#hoi">Questions</a></div>
+  <div><h2>Lumio</h2><a href="/en/whats-new/">Release history</a><a href="/en/#thu">Try the interface</a><a href="/en/#vo">Wall case</a><a href="/may/">My panels</a></div>
+  <div><h2>Contact</h2><a href="https://felixnguyen.tech/en/lumio-feedback/">Report a problem</a><a href="https://felixnguyen.tech/">Felix Nguyễn</a><a href="https://github.com/Felix-Nguyen05">GitHub</a><a href="/en/privacy/">Privacy</a></div>
+ </nav>
+ <p>Lumio is an independent project. Sunmi, Home Assistant and the brand names on this site belong to their respective owners.</p>
+</footer>
 </body>
 </html>
