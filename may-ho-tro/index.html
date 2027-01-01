@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self' blob:; font-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types lumio">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sunmi V1s, P1 (4G) cài được Lumio: máy hỗ trợ</title>
+<meta name="description" content="Lumio chạy trên Sunmi V1s và Sunmi P1 (4G), cả Ver 1 và Ver 2. Xem cách nhận biết đời máy, thông số, chuyện pin và nguồn, bản nào đã thử trên máy thật.">
+<link rel="canonical" href="https://lumio.felixnguyen.tech/may-ho-tro/">
+<link rel="alternate" hreflang="vi" href="https://lumio.felixnguyen.tech/may-ho-tro/">
+<link rel="alternate" hreflang="en" href="https://lumio.felixnguyen.tech/en/supported-devices/">
+<link rel="alternate" hreflang="x-default" href="https://lumio.felixnguyen.tech/may-ho-tro/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lumio">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Lumio chạy trên máy Sunmi nào">
+<meta property="og:description" content="Sunmi V1s và P1 (4G), Ver 1 và Ver 2. Cách nhận biết đời máy, thông số và phần đã thử.">
+<meta property="og:url" content="https://lumio.felixnguyen.tech/may-ho-tro/">
+<meta property="og:image" content="https://lumio.felixnguyen.tech/anh/link-may-ho-tro-vi-1.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Hai màn chạy Lumio cạnh nhau">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0e1014" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f4f1">
+<link rel="icon" href="/anh/icon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="/anh/icon-96.png" sizes="96x96" type="image/png">
+<link rel="icon" href="/anh/icon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="/anh/icon-lumio.svg" sizes="any" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/anh/icon-180.png">
+<link rel="preload" href="/phong/lumio-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/site.css?v=d8132420">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumio", "item": "https://lumio.felixnguyen.tech/"}, {"@type": "ListItem", "position": 2, "name": "Máy hỗ trợ", "item": "https://lumio.felixnguyen.tech/may-ho-tro/"}]}]}</script>
+</head>
+<body class="sk fl">
+<a class="nhay" href="#chinh">Tới nội dung chính</a>
+<header class="dau">
+ <a class="logo" href="/"><img src="/anh/mark.svg" alt="" width="34" height="36"><img src="/anh/wordmark.svg" alt="Lumio" width="140" height="30"></a>
+ <nav aria-label="Trang chính"><a href="/lumioflasher/">LumioFlasher</a><a href="/home-assistant/">Home Assistant</a><a href="/tro-ly-ai/">Skill cho AI</a><a href="/#vo">Vỏ máy</a><a href="/co-gi-moi/">Có gì mới</a></nav>
+ <a class="tieng rong" href="/may/">Máy của tôi</a>
+ <a class="tieng rong" href="/en/supported-devices/" hreflang="en" lang="en">English</a>
+ <a class="nut nuttai" href="/#tai">Tải về</a>
+ <details class="menu"><summary>Menu</summary><div><a href="/lumioflasher/">LumioFlasher: cài Lumio lên máy</a><a href="/home-assistant/">Tích hợp Home Assistant</a><a href="/tro-ly-ai/">Skill cho AI Agent</a><a href="/#theme">Theme và màn chờ</a><a href="/may-ho-tro/">Máy Sunmi hỗ trợ</a><a href="/#vo">Vỏ gắn tường</a><a href="/co-gi-moi/">Có gì mới</a><a href="/#hoi">Hỏi đáp</a><a href="/may/">Máy của tôi</a><a href="/en/supported-devices/" hreflang="en" lang="en">English</a></div></details>
+</header>
+<main id="chinh">
+
+<section class="mo skmo mtmo">
+ <div class="loi">
+  <h1>Lumio chạy trên máy Sunmi nào</h1>
+  <p>Hai dòng: Sunmi V1s và Sunmi P1 (4G), mỗi dòng có Ver 1 và Ver 2. Mỗi đời một bản ROM riêng, không dùng chung được. Máy Sunmi khác không cài được Lumio.</p>
+  <p class="hang"><a class="nut nutto" href="/lumioflasher/">Cài Lumio bằng LumioFlasher</a><a class="nut vienn" href="#nhan-biet">Máy tôi là Ver mấy?</a></p>
+ </div>
+ <ul class="mtdoi">
+  <li><h2>V1s Ver 1</h2><p>Lumio 1.2.0 đã phát hành. Bản này mới thử trong máy ảo, chưa chạy trên máy Ver 1 thật.</p></li>
+  <li><h2>V1s Ver 2</h2><p>Lumio 1.2.0 đã phát hành và đã chạy trên một máy thật. Đây là đời máy được thử nhiều nhất.</p></li>
+  <li><h2>P1 (4G) Ver 1</h2><p>Lumio 1.2.0 đã phát hành, mới thử trong máy ảo. Bản dựng trước ngày phát hành 1.0.0 đã chạy trên máy thật.</p></li>
+  <li><h2>P1 (4G) Ver 2</h2><p>Lumio 1.2.0 đã phát hành. Một máy thật đã lên bản này qua mạng và hoạt động. Thời gian theo dõi còn ngắn.</p></li>
+ </ul>
+</section>
+
+<section class="skcai" id="nhan-biet" aria-labelledby="t-nb">
+ <h2 id="t-nb">Cách biết máy là Ver 1 hay Ver 2</h2>
+ <div class="skcach"><p>Nhìn vỏ ngoài không phân biệt chắc được. Khác nhau nằm ở bo mạch bên trong, nên phải để phần mềm đọc.</p>
+  <ol class="skbuoc">
+   <li><h3>Máy còn hệ điều hành Sunmi</h3><p>Cắm máy vào LumioFlasher và làm tới bước Kết nối. Dòng Đời máy ghi rõ Ver 1 hay Ver 2. Xem xong dừng ở đó cũng được: bước này chỉ đọc, chưa ghi gì lên máy.</p></li>
+   <li><h3>Máy đã chạy Lumio</h3><p>Trên màn, mở Cài đặt, Máy và cập nhật, Thông tin máy, rồi xem dòng Bo mạch.</p></li>
+   <li><h3>LumioFlasher hỏi bạn chọn đời máy</h3><p>Nghĩa là nó chưa đọc được bo. Không biết chắc thì dừng lại và gửi nhật ký cho Lumio. Chọn sai có thể làm máy mất USB và không sạc được.</p></li>
+  </ol></div>
+ <div class="skcach"><picture><source media="(max-width: 45rem)" srcset="/anh/fl-doi-may-vi.webp" width="660" height="432"><img class="cua" src="/anh/fl-da-nhan-vi.webp" width="1200" height="760" loading="lazy" alt="LumioFlasher đã nhận máy và ghi đời máy là V1s Ver 2"></picture></div>
+</section>
+
+<section class="flrom" id="thong-so" aria-labelledby="t-ts">
+ <h2 id="t-ts">Thông số khi chạy Lumio</h2>
+ <table class="mtbang">
+  <thead><tr><th scope="col"><span class="antai">Mục</span></th><th scope="col">Sunmi V1s</th><th scope="col">Sunmi P1 (4G)</th></tr></thead>
+  <tbody>
+   <tr><th scope="row">Màn hình</th><td>1280×720, chạy ngang</td><td>1280×720, chạy ngang</td></tr>
+   <tr><th scope="row">Vi xử lý</th><td>MediaTek MT6580, 4 nhân</td><td>MediaTek MT6737M</td></tr>
+   <tr><th scope="row">Bộ nhớ</th><td>RAM 1 GB, bộ nhớ trong 8 GB</td><td>Chưa ghi nhận</td></tr>
+   <tr><th scope="row">Mạng</th><td>Wi-Fi, Bluetooth</td><td>Chỉ Wi-Fi. Phần 4G và SIM tắt</td></tr>
+   <tr><th scope="row">Chạy không cần pin</th><td>Được, cắm nguồn 5 V, từ bản 1.0.0</td><td>Không. Tháo pin thì máy không bật lên</td></tr>
+   <tr><th scope="row">Mở khóa khởi động khi cài</th><td>Không cần</td><td>Cần, và có rủi ro</td></tr>
+   <tr><th scope="row">Vỏ gắn tường Lumio V91</th><td>Có</td><td>Chưa có</td></tr>
+  </tbody>
+ </table>
+ <p class="ban">Máy in, đầu quét mã, NFC và thanh toán của máy gốc không dùng được khi chạy Lumio.</p>
+</section>
+
+<section class="skcan" aria-labelledby="t-chon">
+ <h2 id="t-chon">Chưa có máy, nên chọn máy nào?</h2>
+ <dl>
+  <div><dt>Treo tường, cắm nguồn cố định</dt><dd>V1s. Chạy được không cần pin, lắp vừa vỏ V91 và cài không phải mở khóa khởi động. <a href="/#vo">Xem vỏ V91</a></dd></div>
+  <div><dt>Đã có sẵn P1 (4G)</dt><dd>Dùng được, nhưng đọc kỹ phần rủi ro trước khi nạp và luôn giữ thư mục sao lưu. <a href="/lumioflasher/#p1">Đọc phần P1 (4G)</a></dd></div>
+  <div><dt>Chỉ muốn xem thử</dt><dd>Chạm thử giao diện thật ngay trên trang, không cần máy. <a href="/#thu">Chạm thử</a></dd></div>
+ </dl>
+</section>
+</main>
+<footer class="chan">
+ <nav aria-label="Cuối trang">
+  <div><h2>Tải về</h2><a href="/lumioflasher/">LumioFlasher cho Windows</a><a href="https://github.com/Felix-Nguyen05/lumio-ha/releases/latest/download/lumio_panel.zip">Tích hợp Home Assistant (ZIP)</a><a href="/tro-ly-ai/">Skill cho AI Agent</a><a href="/lumioflasher/#rom">ROM Lumio 1.2.0</a></div>
+  <div><h2>Hướng dẫn</h2><a href="/lumioflasher/#nap">Cài Lumio lên máy</a><a href="/home-assistant/">Cài và ghép Home Assistant</a><a href="/#cap-nhat">Cập nhật lên bản mới</a><a href="/#hoi">Hỏi đáp</a></div>
+  <div><h2>Lumio</h2><a href="/co-gi-moi/">Mọi thay đổi qua từng bản</a><a href="/#thu">Chạm thử giao diện</a><a href="/may-ho-tro/">Máy Sunmi hỗ trợ</a><a href="/#vo">Vỏ gắn tường</a><a href="/may/">Máy của tôi</a></div>
+  <div><h2>Liên hệ</h2><a href="https://felixnguyen.tech/gop-y-lumio/">Báo lỗi, góp ý</a><a href="https://felixnguyen.tech/">Felix Nguyễn</a><a href="https://github.com/Felix-Nguyen05">GitHub</a><a href="/quyen-rieng-tu/">Quyền riêng tư</a></div>
+ </nav>
+ <p>Lumio là dự án độc lập. Sunmi, Home Assistant và các tên hãng trên trang là của chủ sở hữu tương ứng.</p>
+</footer>
+</body>
+</html>

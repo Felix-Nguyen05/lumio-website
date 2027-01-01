@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self' blob:; font-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types lumio">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sunmi V1s and P1 (4G): devices that run Lumio</title>
+<meta name="description" content="Lumio runs on the Sunmi V1s and Sunmi P1 (4G), both Ver 1 and Ver 2. See how to tell them apart, the specs, battery and power, and what has been tested on real devices.">
+<link rel="canonical" href="https://lumio.felixnguyen.tech/en/supported-devices/">
+<link rel="alternate" hreflang="vi" href="https://lumio.felixnguyen.tech/may-ho-tro/">
+<link rel="alternate" hreflang="en" href="https://lumio.felixnguyen.tech/en/supported-devices/">
+<link rel="alternate" hreflang="x-default" href="https://lumio.felixnguyen.tech/may-ho-tro/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lumio">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Which Sunmi devices run Lumio">
+<meta property="og:description" content="The Sunmi V1s and P1 (4G), Ver 1 and Ver 2. How to tell them apart, specs and what has been tested.">
+<meta property="og:url" content="https://lumio.felixnguyen.tech/en/supported-devices/">
+<meta property="og:image" content="https://lumio.felixnguyen.tech/anh/link-may-ho-tro-en-1.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Two panels running Lumio side by side">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0e1014" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f4f1">
+<link rel="icon" href="/anh/icon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="/anh/icon-96.png" sizes="96x96" type="image/png">
+<link rel="icon" href="/anh/icon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="/anh/icon-lumio.svg" sizes="any" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/anh/icon-180.png">
+<link rel="preload" href="/phong/lumio-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/site.css?v=d8132420">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumio", "item": "https://lumio.felixnguyen.tech/en/"}, {"@type": "ListItem", "position": 2, "name": "Supported devices", "item": "https://lumio.felixnguyen.tech/en/supported-devices/"}]}]}</script>
+</head>
+<body class="sk fl">
+<a class="nhay" href="#chinh">Skip to content</a>
+<header class="dau">
+ <a class="logo" href="/en/"><img src="/anh/mark.svg" alt="" width="34" height="36"><img src="/anh/wordmark.svg" alt="Lumio" width="140" height="30"></a>
+ <nav aria-label="Main"><a href="/en/lumioflasher/">LumioFlasher</a><a href="/en/home-assistant/">Home Assistant</a><a href="/en/ai-assistant/">AI skill</a><a href="/en/#vo">Wall case</a><a href="/en/whats-new/">What’s new</a></nav>
+ <a class="tieng rong" href="/may/">My panels</a>
+ <a class="tieng rong" href="/may-ho-tro/" hreflang="vi" lang="vi">Tiếng Việt</a>
+ <a class="nut nuttai" href="/en/#tai">Download</a>
+ <details class="menu"><summary>Menu</summary><div><a href="/en/lumioflasher/">LumioFlasher: install Lumio</a><a href="/en/home-assistant/">Home Assistant integration</a><a href="/en/ai-assistant/">Skill for AI agents</a><a href="/en/#theme">Themes and screensavers</a><a href="/en/supported-devices/">Supported devices</a><a href="/en/#vo">Wall case</a><a href="/en/whats-new/">What’s new</a><a href="/en/#hoi">Questions</a><a href="/may/">My panels</a><a href="/may-ho-tro/" hreflang="vi" lang="vi">Tiếng Việt</a></div></details>
+</header>
+<main id="chinh">
+
+<section class="mo skmo mtmo">
+ <div class="loi">
+  <h1>Which Sunmi devices run Lumio</h1>
+  <p>Two: the Sunmi V1s and the Sunmi P1 (4G), each in a Ver 1 and a Ver 2. Every version has its own ROM, and they cannot be swapped. Other Sunmi devices cannot run Lumio.</p>
+  <p class="hang"><a class="nut nutto" href="/en/lumioflasher/">Install with LumioFlasher</a><a class="nut vienn" href="#nhan-biet">Which version is mine?</a></p>
+ </div>
+ <ul class="mtdoi">
+  <li><h2>V1s Ver 1</h2><p>Lumio 1.2.0 is out. It has been tested in a virtual machine only, not on a real Ver 1.</p></li>
+  <li><h2>V1s Ver 2</h2><p>Lumio 1.2.0 is out and has run on a real device. This is the most tested version.</p></li>
+  <li><h2>P1 (4G) Ver 1</h2><p>Lumio 1.2.0 is out, tested in a virtual machine only. A build made before the 1.0.0 release has run on a real device.</p></li>
+  <li><h2>P1 (4G) Ver 2</h2><p>Lumio 1.2.0 is out. One real device has updated to it over the network and is working. It has only been observed for a short time.</p></li>
+ </ul>
+</section>
+
+<section class="skcai" id="nhan-biet" aria-labelledby="t-nb">
+ <h2 id="t-nb">How to tell Ver 1 from Ver 2</h2>
+ <div class="skcach"><p>You cannot tell for certain by looking at the case. The difference is the board inside, so let software read it.</p>
+  <ol class="skbuoc">
+   <li><h3>Still on the Sunmi system</h3><p>Connect it to LumioFlasher and go as far as the Connect step. The Board line says Ver 1 or Ver 2. You can stop there: this step only reads the device and writes nothing to it.</p></li>
+   <li><h3>Already running Lumio</h3><p>On the panel, open Settings, Panel and updates, Device info, and look at the Board line.</p></li>
+   <li><h3>LumioFlasher asks you to choose</h3><p>That means it could not read the board. If you are not certain, stop and send the log to Lumio. A wrong choice can cost the device its USB and charging.</p></li>
+  </ol></div>
+ <div class="skcach"><picture><source media="(max-width: 45rem)" srcset="/anh/fl-doi-may-en.webp" width="660" height="432"><img class="cua" src="/anh/fl-da-nhan-en.webp" width="1200" height="760" loading="lazy" alt="LumioFlasher has found a device and shows its board as V1s Ver 2"></picture></div>
+</section>
+
+<section class="flrom" id="thong-so" aria-labelledby="t-ts">
+ <h2 id="t-ts">Specifications under Lumio</h2>
+ <table class="mtbang">
+  <thead><tr><th scope="col"><span class="antai">Item</span></th><th scope="col">Sunmi V1s</th><th scope="col">Sunmi P1 (4G)</th></tr></thead>
+  <tbody>
+   <tr><th scope="row">Screen</th><td>1280×720, landscape</td><td>1280×720, landscape</td></tr>
+   <tr><th scope="row">Processor</th><td>MediaTek MT6580, 4 cores</td><td>MediaTek MT6737M</td></tr>
+   <tr><th scope="row">Memory</th><td>1 GB RAM, 8 GB storage</td><td>Not recorded yet</td></tr>
+   <tr><th scope="row">Network</th><td>Wi-Fi, Bluetooth</td><td>Wi-Fi only. 4G and SIM are off</td></tr>
+   <tr><th scope="row">Runs without a battery</th><td>Yes, on a 5 V supply, from version 1.0.0</td><td>No. It does not start with the battery out</td></tr>
+   <tr><th scope="row">Bootloader unlock to install</th><td>Not needed</td><td>Needed, and it carries a risk</td></tr>
+   <tr><th scope="row">Lumio V91 wall case</th><td>Yes</td><td>Not yet</td></tr>
+  </tbody>
+ </table>
+ <p class="ban">The original printer, scanner, NFC and payment functions do not work under Lumio.</p>
+</section>
+
+<section class="skcan" aria-labelledby="t-chon">
+ <h2 id="t-chon">No device yet? Which one to get</h2>
+ <dl>
+  <div><dt>On the wall, always powered</dt><dd>The V1s. It runs without a battery, fits the V91 case and installs without a bootloader unlock. <a href="/en/#vo">See the V91 case</a></dd></div>
+  <div><dt>You already own a P1 (4G)</dt><dd>It works, but read about the risks before installing and always keep the backup folder. <a href="/en/lumioflasher/#p1">Read the P1 (4G) notes</a></dd></div>
+  <div><dt>You only want a look</dt><dd>Try the real interface on this site, no device needed. <a href="/en/#thu">Try it</a></dd></div>
+ </dl>
+</section>
+</main>
+<footer class="chan">
+ <nav aria-label="Footer">
+  <div><h2>Downloads</h2><a href="/en/lumioflasher/">LumioFlasher for Windows</a><a href="https://github.com/Felix-Nguyen05/lumio-ha/releases/latest/download/lumio_panel.zip">Home Assistant integration (ZIP)</a><a href="/en/ai-assistant/">Skill for AI agents</a><a href="/en/lumioflasher/#rom">Lumio 1.2.0 ROM</a></div>
+  <div><h2>Guides</h2><a href="/en/lumioflasher/#nap">Install Lumio</a><a href="/en/home-assistant/">Set up Home Assistant</a><a href="/en/#cap-nhat">Update to a new version</a><a href="/en/#hoi">Questions</a></div>
+  <div><h2>Lumio</h2><a href="/en/whats-new/">Release history</a><a href="/en/#thu">Try the interface</a><a href="/en/supported-devices/">Supported devices</a><a href="/en/#vo">Wall case</a><a href="/may/">My panels</a></div>
+  <div><h2>Contact</h2><a href="https://felixnguyen.tech/en/lumio-feedback/">Report a problem</a><a href="https://felixnguyen.tech/">Felix Nguyễn</a><a href="https://github.com/Felix-Nguyen05">GitHub</a><a href="/en/privacy/">Privacy</a></div>
+ </nav>
+ <p>Lumio is an independent project. Sunmi, Home Assistant and the brand names on this site belong to their respective owners.</p>
+</footer>
+</body>
+</html>
