@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self' blob:; font-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types lumio">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Home Assistant skill for AI agents: check and fix | Lumio</title>
-<meta name="description" content="Get the Lumio skill for Claude Code, Codex, Gemini CLI, Copilot CLI or Cursor. Your AI checks Home Assistant, asks about each fix, and changes only what you agree to.">
+<title>Home Assistant skill for AI agents: type /lumio | Lumio</title>
+<meta name="description" content="Get the Lumio skill for Claude Code, Codex, Gemini CLI or Cursor. Type /lumio: your AI checks Home Assistant, asks about each fix, and changes only what you agree to.">
 <link rel="canonical" href="https://lumio.felixnguyen.tech/en/ai-assistant/">
 <link rel="alternate" hreflang="vi" href="https://lumio.felixnguyen.tech/tro-ly-ai/">
 <link rel="alternate" hreflang="en" href="https://lumio.felixnguyen.tech/en/ai-assistant/">
 <link rel="alternate" hreflang="x-default" href="https://lumio.felixnguyen.tech/tro-ly-ai/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Let your AI check and fix Home Assistant">
-<meta property="og:image" content="https://lumio.felixnguyen.tech/anh/link-skill-ai-en-1.jpg">
+<meta property="og:image" content="https://lumio.felixnguyen.tech/anh/link-skill-ai-en-2.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:alt" content="An AI reports a Home Assistant problem with Agree and Decline buttons">
 <meta property="og:image:width" content="1200">
@@ -26,10 +26,10 @@
 <link rel="icon" href="/anh/icon-192.png" sizes="192x192" type="image/png">
 <link rel="icon" href="/anh/icon-lumio.svg" sizes="any" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/anh/icon-180.png">
-<link rel="stylesheet" href="/site.css?v=d8132420">
+<link rel="stylesheet" href="/site.css?v=d37c3daa">
 <script src="/chung.js?v=90329170" defer></script>
-<script src="/tro-ly.js?v=0ac848c6" defer></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumio", "item": "https://lumio.felixnguyen.tech/en/"}, {"@type": "ListItem", "position": 2, "name": "Skill for AI agents", "item": "https://lumio.felixnguyen.tech/en/ai-assistant/"}]}, {"@id": "https://lumio.felixnguyen.tech/tro-ly-ai/#app", "name": "Lumio HA Support", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows, macOS, Linux", "downloadUrl": "https://github.com/Felix-Nguyen05/lumio-ha/raw/main/skills/lumio-ha-support.zip", "description": "Skill for AI agents that checks and fixes Home Assistant and asks before changing anything", "screenshot": "https://lumio.felixnguyen.tech/anh/sk-kiem-en.webp", "@type": "SoftwareApplication", "url": "https://lumio.felixnguyen.tech/en/ai-assistant/", "inLanguage": ["vi", "en"], "author": {"@id": "https://lumio.felixnguyen.tech/#felix"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "VND"}}]}</script>
+<script src="/tro-ly.js?v=06170ba3" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumio", "item": "https://lumio.felixnguyen.tech/en/"}, {"@type": "ListItem", "position": 2, "name": "Skill for AI agents", "item": "https://lumio.felixnguyen.tech/en/ai-assistant/"}]}, {"@id": "https://lumio.felixnguyen.tech/tro-ly-ai/#app", "name": "Lumio HA Support", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows, macOS, Linux", "downloadUrl": "https://github.com/Felix-Nguyen05/lumio-ha/raw/main/skills/lumio.zip", "description": "Skill for AI agents that checks and fixes Home Assistant and asks before changing anything", "screenshot": "https://lumio.felixnguyen.tech/anh/sk-kiem-en.webp", "@type": "SoftwareApplication", "url": "https://lumio.felixnguyen.tech/en/ai-assistant/", "inLanguage": ["vi", "en"], "author": {"@id": "https://lumio.felixnguyen.tech/#felix"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "VND"}}]}</script>
 </head>
 <body class="sk">
 <a class="nhay" href="#chinh">Skip to content</a>
@@ -45,13 +45,13 @@
 
 <section class="mo skmo">
  <div class="loi">
-  <h1>A skill for AI agents that checks and fixes Home Assistant</h1>
-  <p>The Lumio skill is a set of instructions and tools for the AI on your computer. It looks over your home, points out what is broken and asks about each fix. Only what you agree to gets changed.</p>
-  <p class="hang"><a class="nut nutto" href="https://github.com/Felix-Nguyen05/lumio-ha/raw/main/skills/lumio-ha-support.zip">Download the AI skill</a><a class="nut vienn" href="#cai">How to install</a></p>
-  <p class="ban">Free. This button always gets the newest version from Lumio’s GitHub, as <b>lumio-ha-support.zip</b>.</p>
+  <h1>The AI agent skill for Home Assistant: type <code>/lumio</code></h1>
+  <p>The Lumio skill is a set of instructions and tools for the AI on your computer. Type /lumio and it looks over your home, points out what is broken and asks about each fix. Only what you agree to gets changed.</p>
+  <p class="hang"><a class="nut nutto" href="https://github.com/Felix-Nguyen05/lumio-ha/raw/main/skills/lumio.zip">Download the AI skill</a><a class="nut vienn" href="#goi">See the /lumio commands</a></p>
+  <p class="ban">Free. This button always gets the newest version from Lumio’s GitHub, as <b>lumio.zip</b>.</p>
   <p class="ban skdt">On a phone? Open this page on your computer to download, because that is where the skill runs.</p>
  </div>
- <figure class="skcanh"><p class="skbong">Check my Home Assistant</p>
+ <figure class="skcanh"><p class="skbong lenh">/lumio look at my whole home</p>
   <picture><source media="(max-width: 45rem)" srcset="/anh/sk-kiem-nho-en.webp" width="824" height="1160"><img class="cua" src="/anh/sk-kiem-en.webp" width="1640" height="1240" alt="The check results page of a sample home: Automatic backup is off has Agree pressed, and the button at the bottom says Fix the 1 I agreed to"></picture>
   <figcaption>The results open in your own browser. Pictured with a sample home.</figcaption></figure>
 </section>
@@ -60,7 +60,7 @@
  <h2 id="t-can">You need three things</h2>
  <dl>
   <div><dt>A computer on the same network</dt><dd>Windows, macOS or Linux, on the same network as Home Assistant. Stay off the guest Wi-Fi and turn off any VPN while you work.</dd></div>
-  <div><dt>An AI that runs on that computer</dt><dd>Claude Code, Codex, Gemini CLI, Copilot CLI or Cursor. An AI you only open on the web or on a phone cannot reach your home network.</dd></div>
+  <div><dt>An AI that runs on that computer</dt><dd>Claude Code, Codex, Gemini CLI, Copilot CLI, Cursor, VS Code, OpenCode or Antigravity. An AI you only open on the web or on a phone cannot reach your home network.</dd></div>
   <div><dt>A Home Assistant administrator account</dt><dd>You sign in yourself, on your own Home Assistant page. The AI never asks for your password and never sees it.</dd></div>
  </dl>
 </section>
@@ -69,37 +69,69 @@
  <h2 id="t-cai">How to install</h2>
  <div class="skcach"><h3>The quick way: let the AI install it</h3>
   <p>Open the AI on your computer, paste this and send it. The AI asks before it runs the download.</p>
-  <div class="skma"><p id="cau-cai">Download https://github.com/Felix-Nguyen05/lumio-ha/raw/main/skills/lumio-ha-support.zip, unzip it into your skills folder on this computer, read the SKILL.md inside, then check my Home Assistant.</p><button class="chep" type="button" data-chep="cau-cai" hidden>Copy this</button></div></div>
+  <div class="skma"><p id="cau-cai">Download https://github.com/Felix-Nguyen05/lumio-ha/raw/main/skills/lumio.zip, unzip it as the folder lumio inside your skills folder on this computer, read the SKILL.md inside, then ask me what I would like to do.</p><button class="chep" type="button" data-chep="cau-cai" hidden>Copy this</button></div>
+  <p>Next time, just type <code class="lenh">/lumio</code>.</p></div>
  <div class="skcach"><h3>Install it yourself in three steps</h3>
   <ol class="skbuoc">
-   <li><h4>Download the file</h4><p><b>lumio-ha-support.zip</b> lands in your Downloads folder.</p><p class="hang"><a class="nut" href="https://github.com/Felix-Nguyen05/lumio-ha/raw/main/skills/lumio-ha-support.zip">Download the AI skill</a></p></li>
+   <li><h4>Download the file</h4><p><b>lumio.zip</b> lands in your Downloads folder.</p><p class="hang"><a class="nut" href="https://github.com/Felix-Nguyen05/lumio-ha/raw/main/skills/lumio.zip">Download the AI skill</a></p></li>
    <li><h4>Put it in your AI’s folder</h4>
     <div class="skchon" hidden>
-     <div class="bokieu" role="group" aria-label="Your AI" data-chon="ai"><button type="button" data-v="claude" aria-pressed="true">Claude Code</button><button type="button" data-v="chuan" data-ten="codex" aria-pressed="false">Codex</button><button type="button" data-v="chuan" data-ten="gemini" aria-pressed="false">Gemini CLI</button><button type="button" data-v="chuan" data-ten="copilot" aria-pressed="false">Copilot CLI</button><button type="button" data-v="chuan" data-ten="cursor" aria-pressed="false">Cursor</button><button type="button" data-v="khac" aria-pressed="false">Another AI</button></div>
+     <div class="bokieu" role="group" aria-label="Your AI" data-chon="ai"><button type="button" data-v="claude" data-ten="claude" aria-pressed="true">Claude Code</button><button type="button" data-v="codex" data-ten="codex" aria-pressed="false">Codex</button><button type="button" data-v="chuan" data-ten="gemini" aria-pressed="false">Gemini CLI</button><button type="button" data-v="chuan" data-ten="copilot" aria-pressed="false">Copilot CLI</button><button type="button" data-v="chuan" data-ten="cursor" aria-pressed="false">Cursor</button><button type="button" data-v="chuan" data-ten="vscode" aria-pressed="false">VS Code</button><button type="button" data-v="chuan" data-ten="opencode" aria-pressed="false">OpenCode</button><button type="button" data-v="anti" data-ten="anti" aria-pressed="false">Antigravity</button><button type="button" data-v="khac" data-ten="khac" aria-pressed="false">Another AI</button></div>
      <div class="bokieu" role="group" aria-label="Your computer" data-chon="may"><button type="button" data-v="win" aria-pressed="true">Windows</button><button type="button" data-v="mac" data-ten="mac" aria-pressed="false">macOS</button><button type="button" data-v="mac" data-ten="linux" aria-pressed="false">Linux</button></div>
     </div>
     <div class="skkhoi" data-ai="claude" data-may="win"><p><b>Claude Code on Windows.</b> Open PowerShell, paste this line and press Enter.</p>
-     <div class="skma"><code id="l-cw">Expand-Archive "$HOME\Downloads\lumio-ha-support.zip" "$HOME\.claude\skills" -Force</code><button class="chep" type="button" data-chep="l-cw" hidden>Copy command</button></div>
-     <p class="ban">Prefer the mouse? Extract the file and copy the <b>lumio-ha-support</b> folder into <b>%USERPROFILE%\.claude\skills</b>. Paste that into the File Explorer address bar to get there. Create that folder if it is not there.</p></div>
+     <div class="skma"><code id="l-cw">Expand-Archive "$HOME\Downloads\lumio.zip" "$HOME\.claude\skills" -Force</code><button class="chep" type="button" data-chep="l-cw" hidden>Copy command</button></div>
+     <p class="ban">Prefer the mouse? Extract the file and copy the <b>lumio</b> folder into <b>%USERPROFILE%\.claude\skills</b>. Paste that into the File Explorer address bar to get there. Create that folder if it is not there.</p></div>
     <div class="skkhoi" data-ai="claude" data-may="mac"><p><b>Claude Code on macOS or Linux.</b> Open Terminal, paste this line and press Enter.</p>
-     <div class="skma"><code id="l-cm">mkdir -p ~/.claude/skills; cd ~/Downloads; if [ -f lumio-ha-support.zip ]; then unzip -oq lumio-ha-support.zip -d ~/.claude/skills; else cp -R lumio-ha-support ~/.claude/skills/; fi</code><button class="chep" type="button" data-chep="l-cm" hidden>Copy command</button></div>
+     <div class="skma"><code id="l-cm">mkdir -p ~/.claude/skills; cd ~/Downloads; if [ -f lumio.zip ]; then unzip -oq lumio.zip -d ~/.claude/skills; else cp -R lumio ~/.claude/skills/; fi</code><button class="chep" type="button" data-chep="l-cm" hidden>Copy command</button></div>
      <p class="ban">Safari may unpack the file by itself. This command handles both cases.</p></div>
-    <div class="skkhoi" data-ai="chuan" data-may="win"><p><b>Codex, Gemini CLI, Copilot CLI or Cursor on Windows.</b> Open PowerShell, paste this line and press Enter.</p>
-     <div class="skma"><code id="l-aw">Expand-Archive "$HOME\Downloads\lumio-ha-support.zip" "$HOME\.agents\skills" -Force</code><button class="chep" type="button" data-chep="l-aw" hidden>Copy command</button></div>
-     <p class="ban">Prefer the mouse? Extract the file and copy the <b>lumio-ha-support</b> folder into <b>%USERPROFILE%\.agents\skills</b>. Paste that into the File Explorer address bar to get there. Create that folder if it is not there.</p></div>
-    <div class="skkhoi" data-ai="chuan" data-may="mac"><p><b>Codex, Gemini CLI, Copilot CLI or Cursor on macOS or Linux.</b> Open Terminal, paste this line and press Enter.</p>
-     <div class="skma"><code id="l-am">mkdir -p ~/.agents/skills; cd ~/Downloads; if [ -f lumio-ha-support.zip ]; then unzip -oq lumio-ha-support.zip -d ~/.agents/skills; else cp -R lumio-ha-support ~/.agents/skills/; fi</code><button class="chep" type="button" data-chep="l-am" hidden>Copy command</button></div>
+    <div class="skkhoi" data-ai="codex chuan" data-may="win"><p><b>Codex, Gemini CLI, Copilot CLI, Cursor, VS Code or OpenCode on Windows.</b> Open PowerShell, paste this line and press Enter.</p>
+     <div class="skma"><code id="l-aw">Expand-Archive "$HOME\Downloads\lumio.zip" "$HOME\.agents\skills" -Force</code><button class="chep" type="button" data-chep="l-aw" hidden>Copy command</button></div>
+     <p class="ban">Prefer the mouse? Extract the file and copy the <b>lumio</b> folder into <b>%USERPROFILE%\.agents\skills</b>. Paste that into the File Explorer address bar to get there. Create that folder if it is not there.</p></div>
+    <div class="skkhoi" data-ai="codex chuan" data-may="mac"><p><b>Codex, Gemini CLI, Copilot CLI, Cursor, VS Code or OpenCode on macOS or Linux.</b> Open Terminal, paste this line and press Enter.</p>
+     <div class="skma"><code id="l-am">mkdir -p ~/.agents/skills; cd ~/Downloads; if [ -f lumio.zip ]; then unzip -oq lumio.zip -d ~/.agents/skills; else cp -R lumio ~/.agents/skills/; fi</code><button class="chep" type="button" data-chep="l-am" hidden>Copy command</button></div>
+     <p class="ban">Safari may unpack the file by itself. This command handles both cases.</p></div>
+    <div class="skkhoi" data-ai="anti" data-may="win"><p><b>Antigravity on Windows.</b> Open PowerShell, paste this line and press Enter.</p>
+     <div class="skma"><code id="l-gw">Expand-Archive "$HOME\Downloads\lumio.zip" "$HOME\.gemini\config\skills" -Force</code><button class="chep" type="button" data-chep="l-gw" hidden>Copy command</button></div>
+     <p class="ban">Prefer the mouse? Extract the file and copy the <b>lumio</b> folder into <b>%USERPROFILE%\.gemini\config\skills</b>. Paste that into the File Explorer address bar to get there. Create that folder if it is not there.</p></div>
+    <div class="skkhoi" data-ai="anti" data-may="mac"><p><b>Antigravity on macOS or Linux.</b> Open Terminal, paste this line and press Enter.</p>
+     <div class="skma"><code id="l-gm">mkdir -p ~/.gemini/config/skills; cd ~/Downloads; if [ -f lumio.zip ]; then unzip -oq lumio.zip -d ~/.gemini/config/skills; else cp -R lumio ~/.gemini/config/skills/; fi</code><button class="chep" type="button" data-chep="l-gm" hidden>Copy command</button></div>
      <p class="ban">Safari may unpack the file by itself. This command handles both cases.</p></div>
     <div class="skkhoi" data-ai="khac"><p><b>Another AI.</b> An AI without skills works too, as long as it can run commands on your computer. Extract the file, then paste this and replace the part in brackets with where you extracted it.</p>
-     <div class="skma"><p id="l-kh">Read SKILL.md in the folder (path to lumio-ha-support) and follow it to help with my home.</p><button class="chep" type="button" data-chep="l-kh" hidden>Copy this</button></div></div>
+     <div class="skma"><p id="l-kh">Read SKILL.md in the folder (path to lumio) and follow it to help with my home.</p><button class="chep" type="button" data-chep="l-kh" hidden>Copy this</button></div></div>
    </li>
-   <li><h4>Restart the AI and call the skill</h4>
-    <div class="skkhoi" data-ai="claude"><p><b>Claude Code has a slash command.</b> Type the command, a space, then what you need.</p>
-     <div class="skma"><code id="l-gc">/lumio-ha-support Check my Home Assistant</code><button class="chep" type="button" data-chep="l-gc" hidden>Copy command</button></div>
-     <p>No need to remember the command. Say this and the AI finds the skill itself.</p></div>
-    <div class="skma"><p id="cau-kiem">Check my Home Assistant</p><button class="chep" type="button" data-chep="cau-kiem" hidden>Copy this</button></div></li>
+   <li><h4>Restart the AI and type</h4>
+    <div class="skkhoi" data-ai="claude chuan anti"><div class="skma to"><code id="g-lumio">/lumio</code><button class="chep" type="button" data-chep="g-lumio" hidden>Copy command</button></div><p class="ban">The AI greets you and offers to look at the whole home first. It only looks and changes nothing.</p></div>
+    <div class="skkhoi" data-ai="codex"><div class="skma to"><code id="g-codex">$lumio</code><button class="chep" type="button" data-chep="g-codex" hidden>Copy command</button></div><p class="ban"><b>Codex</b> calls skills with a <b>$</b>, not a slash.</p></div>
+    <div class="skkhoi" data-ai="khac"><div class="skma to"><code id="g-khac">lumio</code><button class="chep" type="button" data-chep="g-khac" hidden>Copy command</button></div><p class="ban"><b>An AI without slash commands</b>: type <b>lumio</b>, then your request.</p></div>
+   </li>
   </ol></div>
  <p class="an2" role="status" aria-live="polite" id="baochep" data-xong="Copied" data-hong="Could not copy. Select the text and copy it yourself"></p>
+</section>
+
+<section class="skgoi" id="goi" aria-labelledby="t-goi">
+ <h2 id="t-goi">Call it with <code class="lenh">/lumio</code></h2>
+ <p class="gt">Type /lumio, then what you need. Not sure yet? Type /lumio on its own.</p>
+ <div class="skgoi2">
+  <div>
+   <dl class="sklenh">
+    <div><dt><code id="v-1">/lumio</code><button class="chep" type="button" data-chep="v-1" aria-label="Copy /lumio" hidden>Copy</button></dt><dd>The AI asks what you would like to do. A look at the whole home comes first. After that it suggests what to do next.</dd></div>
+    <div><dt><code id="v-2">/lumio look at my whole home</code><button class="chep" type="button" data-chep="v-2" aria-label="Copy the command to look at my whole home" hidden>Copy</button></dt><dd>Finds errors, lost devices and low batteries. It only looks and changes nothing.</dd></div>
+    <div><dt><code id="v-3">/lumio put my devices in rooms</code><button class="chep" type="button" data-chep="v-3" aria-label="Copy the command to put devices in rooms" hidden>Copy</button></dt><dd>Suggests a room and a clear name for each device. Change them on the sketch page, then press Agree.</dd></div>
+    <div><dt><code id="v-4">/lumio arrange the Solar card</code><button class="chep" type="button" data-chep="v-4" aria-label="Copy the command to arrange the Solar card" hidden>Copy</button></dt><dd>Choose the numbers on the card and the house picture, and preview it before the panel changes. Needs Lumio 1.2.1.</dd></div>
+   </dl>
+   <table class="skgo3"><caption>What to type in each AI</caption><tbody>
+    <tr><th scope="row">Claude Code, Gemini CLI, Copilot CLI, Cursor, VS Code, OpenCode, Antigravity</th><td><code>/lumio</code></td></tr>
+    <tr><th scope="row">Codex</th><td><code>$lumio</code></td></tr>
+    <tr><th scope="row">Another AI</th><td><code>lumio</code></td></tr></tbody></table>
+  </div>
+  <div class="skhop">
+   <div class="bokieu" role="group" aria-label="Choose which reply to see" hidden><button type="button" data-xem="dau" aria-pressed="true">The first time</button><button type="button" data-xem="sau" aria-pressed="false">After a look</button></div>
+   <div class="skchat" data-chat="dau"><p class="khach"><code>/lumio</code></p><div class="ai"><p>Hello, I am the Lumio home assistant. What would you like to do? I have not looked at your home yet, so I suggest that first.</p><ol><li><b>Look at the whole home (do this first)</b>: finds errors, lost devices, low batteries and things to improve. It only looks and changes nothing.</li><li>Install the Lumio integration, pair a panel.</li><li>Connect the energy and solar cards.</li><li>Ask about Lumio or Home Assistant.</li></ol></div></div>
+   <div class="skchat" data-chat="sau"><p class="khach"><code>/lumio</code></p><div class="ai"><p>Last look: today 08:12, 2 things to fix, 3 suggestions. What would you like to do?</p><ol><li>Look at the whole home again: shows what broke since. It only looks and changes nothing.</li><li><b>Look at and fix what was found (do this first)</b>: Automatic backup is off; 2 batteries are low.</li><li>Put devices in rooms, give them clear names: 3 devices have no room.</li><li>Arrange the Solar tile on the panel.</li><li>Sketch a dashboard for every room.</li><li>Ask about Lumio or Home Assistant.</li></ol></div></div>
+   <p class="ban">Words from the skill, numbers from a sample home. Your AI may phrase it a little differently.</p>
+  </div>
+ </div>
 </section>
 
 <section class="sklan" aria-labelledby="t-lan">
@@ -133,17 +165,19 @@
  </dl>
 </section>
 
-<section class="skvi" id="noi" aria-labelledby="t-noi">
- <h2 id="t-noi">What to say to the AI</h2>
- <p class="gt">Talk to it as you would to a person. These four cover what people need most.</p>
+<section class="skvi nam" id="noi" aria-labelledby="t-noi">
+ <h2 id="t-noi">The five jobs people need most</h2>
+ <p class="gt">After /lumio, talk as you would to a person. The exact words do not matter.</p>
  <ul>
-  <li class="chon"><div><h3><button type="button">“My energy card is empty”</button></h3><p>The AI works out which sensors are your grid meter, solar and battery, and fills in each box. Check them, then press <b>Save</b>.</p></div>
+  <li class="chon"><div><h3><button type="button"><code>/lumio</code> the energy card is empty</button></h3><p>The AI works out which sensors are your grid meter, solar and battery, and fills in each box. Check them, then press <b>Save</b>.</p></div>
    <picture><source media="(max-width: 45rem)" srcset="/anh/sk-dien-nho-en.webp" width="824" height="1160"><img class="cua" src="/anh/sk-dien-en.webp" width="1640" height="1240" loading="lazy" alt="The Connect the energy cards page: each box already has a sensor chosen, with Save at the bottom"></picture></li>
-  <li><div><h3><button type="button">“Arrange my living room dashboard”</button></h3><p>The AI sketches a few layouts with that room’s real devices. Press <b>Look closer</b>, choose one, then <b>Make this dashboard</b>. Your old dashboard is not touched.</p></div>
+  <li><div><h3><button type="button"><code>/lumio</code> arrange my living room dashboard</button></h3><p>The AI sketches a few layouts with that room’s real devices. Press <b>Look closer</b>, choose one, then <b>Make this dashboard</b>. Your old dashboard is not touched.</p></div>
    <picture><source media="(max-width: 45rem)" srcset="/anh/sk-phong-nho-en.webp" width="824" height="1160"><img class="cua" src="/anh/sk-phong-en.webp" width="1640" height="1240" loading="lazy" alt="The Choose a look page: two layouts for the Living room, By moment and Few and big"></picture></li>
-  <li><div><h3><button type="button">“Install Lumio for me”</button></h3><p>The AI installs the Lumio Panel integration in Home Assistant, then shows you where to type the 6-digit code from the panel. It can also set a nightly update time.</p></div>
+  <li><div><h3><button type="button"><code>/lumio</code> the kitchen panel is too bright at night</button></h3><p>The AI opens a sketch for that panel with the night brightness already lowered. The pictures follow your changes; the real panel changes only after you press <b>Agree</b>. You can undo it.</p></div>
+   <picture><source media="(max-width: 45rem)" srcset="/anh/sk-man-nho-en.webp" width="824" height="1160"><img class="cua" src="/anh/sk-man-en.webp" width="1640" height="1240" loading="lazy" alt="The Set up the panel page for the Kitchen: the home screen, the screensaver by day, a darker one at night, and Decline and Agree buttons"></picture></li>
+  <li><div><h3><button type="button"><code>/lumio</code> install Lumio for me</button></h3><p>The AI installs the Lumio Panel integration in Home Assistant, then shows you where to type the 6-digit code from the panel. It can also set a nightly update time.</p></div>
    <picture><source media="(max-width: 45rem)" srcset="/anh/sk-cai-nho-en.webp" width="824" height="1160"><img class="cua" src="/anh/sk-cai-en.webp" width="1640" height="1240" loading="lazy" alt="The results page with two items: The Lumio integration is not installed, and Update the Lumio integration by itself at night"></picture></li>
-  <li><div><h3><button type="button">“Check my Home Assistant”</button></h3><p>The AI looks for devices that are offline, low batteries, missing backups and integrations that fail to start. You can ask it anything about Home Assistant or your Lumio panel too.</p></div>
+  <li><div><h3><button type="button"><code>/lumio</code> look at my whole home</button></h3><p>The AI looks for devices that are offline, low batteries, missing backups and integrations that fail to start. You can ask it anything about Home Assistant or your Lumio panel too.</p></div>
    <picture><source media="(max-width: 45rem)" srcset="/anh/sk-kiem-nho-en.webp" width="824" height="1160"><img class="cua" src="/anh/sk-kiem-en.webp" width="1640" height="1240" loading="lazy" alt="The check results page of a sample home"></picture></li>
  </ul>
 </section>
@@ -161,15 +195,16 @@
 <section class="hoi" id="hoi" aria-labelledby="t-hoi">
  <div><h2 id="t-hoi">Problems and questions</h2><p class="gt">Do not see yours? Send it to Lumio, with a screenshot if you have one.</p><p class="hang sklienhe"><a class="nut vienn" href="https://felixnguyen.tech/en/lumio-feedback/">Send feedback</a></p></div>
  <div>
-  <details><summary>The AI does not know the skill, or the slash command is missing</summary><p>Close the AI completely and open it again. If that does not help, check that the skills folder contains lumio-ha-support/SKILL.md. Extracting by mouse often adds a second folder with the same name.</p></details>
+  <details><summary>Nothing happens when I type /lumio</summary><p>Start a new chat, or quit the AI and open it again. Then look at the folder: it must be skills/lumio/SKILL.md, not skills/lumio/lumio/SKILL.md. Meanwhile, typing lumio and your request works too.</p></details>
+  <details><summary>I already have version 1.0.0</summary><p>No need to download again. Update when the AI asks, and it will then offer to turn on /lumio.</p></details>
   <details><summary>The AI cannot find Home Assistant</summary><p>Make sure the computer is on the same network, not the guest Wi-Fi, and that any VPN is off. Then send the AI the address you normally open, such as http://homeassistant.local:8123.</p></details>
   <details><summary>I signed in but it says I need more rights</summary><p>That account is not an administrator. Ask the owner of the home to sign in, or change the role in Home Assistant under Settings, People.</p></details>
   <details><summary>The AI asks to install Python</summary><p>The skill’s tools need Python 3.9 or later. If your computer does not have it, the AI asks you and then installs it.</p></details>
-  <details><summary>The page with the Agree button will not open</summary><p>The AI reads each item to you and asks in the chat instead. For anything risky, Home Assistant shows a 6-digit code in its notifications. The AI goes ahead only after you type that code into the chat.</p></details>
+  <details><summary>Where does the page with the Agree button open, and what if it does not?</summary><p>Depending on the AI, sketches open beside the chat, in the AI’s own browser, or in the browser you normally use. If the page gives you a line that starts with LUMIO, copy it and paste it into the chat.</p><p>If no page opens, the AI reads each item to you and asks in the chat instead. For anything risky, Home Assistant shows a 6-digit code in its notifications. The AI goes ahead only after you type that code into the chat.</p></details>
   <details><summary>I want the change undone</summary><p>Say “undo the last change”. It can take back rooms it assigned, the backup schedule, the nightly update, the Energy dashboard and a dashboard it just made. For anything else, use the Home Assistant backup the AI makes before changes that are hard to undo.</p></details>
   <details><summary>Does it cost anything?</summary><p>The skill is free. The AI you use may charge under its own plan.</p></details>
-  <details><summary>How do I remove it?</summary><p>Say “revoke access to Home Assistant”, then delete the lumio-ha-support folder from the skills folder.</p></details>
-  <details><summary>How far has it been tested?</summary><p>Tested with Claude on a Home Assistant 2026.12.4 running a sample home with planted faults. Codex, Gemini CLI, Copilot CLI and Cursor follow their makers’ documentation and have not been tried. Not tried yet: Windows, macOS, Home Assistant OS, a real home, a real Lumio panel, and installing through the real Marketplace.</p></details>
+  <details><summary>How do I remove it?</summary><p>Say “revoke access to Home Assistant”, then delete the lumio folder from the skills folder. If you started with 1.0.0, delete lumio-ha-support as well.</p></details>
+  <details><summary>How far has it been tested?</summary><p>Conversations have been tested with Claude only, on a Home Assistant 2026.12.4 running a sample home with planted faults and a simulated Lumio panel. Claude Code 2.1.358 and OpenCode 1.19.6 show the /lumio command. Gemini CLI 0.74.1 and Copilot CLI 1.0.129 accept the skill, but no conversation has been tried. Codex, Antigravity, Cursor and VS Code follow their makers’ documentation and have not been tried. Not tried yet either: Windows, macOS, Home Assistant OS, a real home, a real Lumio panel, and the real Marketplace.</p></details>
  </div>
 </section>
 </main>

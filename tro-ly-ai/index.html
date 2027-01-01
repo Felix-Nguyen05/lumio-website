@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self' blob:; font-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types lumio">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Skill cho AI Agent: kiểm và sửa Home Assistant | Lumio</title>
-<meta name="description" content="Tải skill Lumio cho Claude Code, Codex, Gemini CLI, Copilot CLI hoặc Cursor. AI kiểm Home Assistant, hỏi từng việc, bạn bấm Đồng ý mới sửa. Có hướng dẫn cài và tập bấm thử.">
+<title>Skill cho AI Agent: gõ /lumio để sửa Home Assistant</title>
+<meta name="description" content="Tải skill Lumio cho Claude Code, Codex, Gemini CLI, Cursor. Gõ /lumio, AI quét Home Assistant, hỏi từng việc, bạn bấm Đồng ý mới sửa. Có lệnh mẫu và cách cài.">
 <link rel="canonical" href="https://lumio.felixnguyen.tech/tro-ly-ai/">
 <link rel="alternate" hreflang="vi" href="https://lumio.felixnguyen.tech/tro-ly-ai/">
 <link rel="alternate" hreflang="en" href="https://lumio.felixnguyen.tech/en/ai-assistant/">
 <link rel="alternate" hreflang="x-default" href="https://lumio.felixnguyen.tech/tro-ly-ai/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Nhờ AI kiểm và sửa Home Assistant">
-<meta property="og:image" content="https://lumio.felixnguyen.tech/anh/link-skill-ai-vi-1.jpg">
+<meta property="og:image" content="https://lumio.felixnguyen.tech/anh/link-skill-ai-vi-2.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:alt" content="AI báo một lỗi Home Assistant kèm nút Đồng ý và Từ chối">
 <meta property="og:image:width" content="1200">
@@ -26,10 +26,10 @@
 <link rel="icon" href="/anh/icon-192.png" sizes="192x192" type="image/png">
 <link rel="icon" href="/anh/icon-lumio.svg" sizes="any" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/anh/icon-180.png">
-<link rel="stylesheet" href="/site.css?v=d8132420">
+<link rel="stylesheet" href="/site.css?v=d37c3daa">
 <script src="/chung.js?v=90329170" defer></script>
-<script src="/tro-ly.js?v=0ac848c6" defer></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumio", "item": "https://lumio.felixnguyen.tech/"}, {"@type": "ListItem", "position": 2, "name": "Skill cho AI Agent", "item": "https://lumio.felixnguyen.tech/tro-ly-ai/"}]}, {"@id": "https://lumio.felixnguyen.tech/tro-ly-ai/#app", "name": "Lumio HA Support", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows, macOS, Linux", "downloadUrl": "https://github.com/Felix-Nguyen05/lumio-ha/raw/main/skills/lumio-ha-support.zip", "description": "Skill cho AI Agent: kiểm và sửa Home Assistant, hỏi chủ nhà trước khi đổi", "screenshot": "https://lumio.felixnguyen.tech/anh/sk-kiem-vi.webp", "@type": "SoftwareApplication", "url": "https://lumio.felixnguyen.tech/tro-ly-ai/", "inLanguage": ["vi", "en"], "author": {"@id": "https://lumio.felixnguyen.tech/#felix"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "VND"}}]}</script>
+<script src="/tro-ly.js?v=06170ba3" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumio", "item": "https://lumio.felixnguyen.tech/"}, {"@type": "ListItem", "position": 2, "name": "Skill cho AI Agent", "item": "https://lumio.felixnguyen.tech/tro-ly-ai/"}]}, {"@id": "https://lumio.felixnguyen.tech/tro-ly-ai/#app", "name": "Lumio HA Support", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows, macOS, Linux", "downloadUrl": "https://github.com/Felix-Nguyen05/lumio-ha/raw/main/skills/lumio.zip", "description": "Skill cho AI Agent: kiểm và sửa Home Assistant, hỏi chủ nhà trước khi đổi", "screenshot": "https://lumio.felixnguyen.tech/anh/sk-kiem-vi.webp", "@type": "SoftwareApplication", "url": "https://lumio.felixnguyen.tech/tro-ly-ai/", "inLanguage": ["vi", "en"], "author": {"@id": "https://lumio.felixnguyen.tech/#felix"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "VND"}}]}</script>
 </head>
 <body class="sk">
 <a class="nhay" href="#chinh">Tới nội dung chính</a>
@@ -45,13 +45,13 @@
 
 <section class="mo skmo">
  <div class="loi">
-  <h1>Skill cho AI Agent: kiểm và sửa Home Assistant</h1>
-  <p>Skill Lumio là bộ hướng dẫn và công cụ cho AI đang chạy trên máy tính của bạn. AI xem cả nhà, chỉ ra chỗ hỏng rồi hỏi từng việc. Bạn bấm Đồng ý việc nào, AI mới sửa việc đó.</p>
-  <p class="hang"><a class="nut nutto" href="https://github.com/Felix-Nguyen05/lumio-ha/raw/main/skills/lumio-ha-support.zip">Tải skill cho AI</a><a class="nut vienn" href="#cai">Xem cách cài</a></p>
-  <p class="ban">Miễn phí. Nút này luôn tải bản mới nhất từ kho GitHub của Lumio, tệp <b>lumio-ha-support.zip</b>.</p>
+  <h1>Skill cho AI Agent: gõ <code>/lumio</code> để kiểm và sửa Home Assistant</h1>
+  <p>Skill Lumio là bộ hướng dẫn và công cụ cho AI đang chạy trên máy tính của bạn. Gõ /lumio, AI quét cả nhà, chỉ ra chỗ hỏng rồi hỏi từng việc. Bạn bấm Đồng ý việc nào, AI mới sửa việc đó.</p>
+  <p class="hang"><a class="nut nutto" href="https://github.com/Felix-Nguyen05/lumio-ha/raw/main/skills/lumio.zip">Tải skill cho AI</a><a class="nut vienn" href="#goi">Xem các lệnh /lumio</a></p>
+  <p class="ban">Miễn phí. Nút này luôn tải bản mới nhất từ kho GitHub của Lumio, tệp <b>lumio.zip</b>.</p>
   <p class="ban skdt">Bạn đang xem trên điện thoại? Mở trang này trên máy tính rồi hãy tải, vì skill chạy ở đó.</p>
  </div>
- <figure class="skcanh"><p class="skbong">Kiểm tra Home Assistant nhà tôi</p>
+ <figure class="skcanh"><p class="skbong lenh">/lumio quét toàn bộ nhà</p>
   <picture><source media="(max-width: 45rem)" srcset="/anh/sk-kiem-nho-vi.webp" width="824" height="1160"><img class="cua" src="/anh/sk-kiem-vi.webp" width="1640" height="1240" alt="Trang Kết quả kiểm tra của nhà mẫu: mục Chưa bật sao lưu tự động đã bấm Đồng ý, nút cuối trang ghi Sửa 1 mục đã đồng ý"></picture>
   <figcaption>Trang kết quả mở ngay trên trình duyệt của bạn. Ảnh chụp với một nhà mẫu.</figcaption></figure>
 </section>
@@ -60,7 +60,7 @@
  <h2 id="t-can">Cần có ba thứ</h2>
  <dl>
   <div><dt>Máy tính chung mạng với Home Assistant</dt><dd>Windows, macOS hoặc Linux. Đừng dùng Wi-Fi khách, và tắt VPN trong lúc làm.</dd></div>
-  <div><dt>Một AI chạy trên máy tính đó</dt><dd>Claude Code, Codex, Gemini CLI, Copilot CLI hoặc Cursor. AI chỉ mở trên web hay điện thoại thì không vào được mạng nhà bạn.</dd></div>
+  <div><dt>Một AI chạy trên máy tính đó</dt><dd>Claude Code, Codex, Gemini CLI, Copilot CLI, Cursor, VS Code, OpenCode hoặc Antigravity. AI chỉ mở trên web hay điện thoại thì không vào được mạng nhà bạn.</dd></div>
   <div><dt>Tài khoản quản trị Home Assistant</dt><dd>Bạn tự đăng nhập trên trang Home Assistant của mình. AI không hỏi và không thấy mật khẩu.</dd></div>
  </dl>
 </section>
@@ -69,37 +69,69 @@
  <h2 id="t-cai">Cách cài</h2>
  <div class="skcach"><h3>Cách nhanh: để AI tự cài</h3>
   <p>Mở AI trên máy tính, dán câu này rồi gửi. AI sẽ xin phép trước khi chạy lệnh tải.</p>
-  <div class="skma"><p id="cau-cai">Tải https://github.com/Felix-Nguyen05/lumio-ha/raw/main/skills/lumio-ha-support.zip, giải nén vào thư mục skill của bạn trên máy này, đọc SKILL.md trong đó rồi kiểm tra Home Assistant nhà tôi.</p><button class="chep" type="button" data-chep="cau-cai" hidden>Chép câu này</button></div></div>
+  <div class="skma"><p id="cau-cai">Tải https://github.com/Felix-Nguyen05/lumio-ha/raw/main/skills/lumio.zip, giải nén thành thư mục lumio trong thư mục skill của bạn trên máy này, đọc SKILL.md trong đó rồi hỏi tôi muốn làm gì.</p><button class="chep" type="button" data-chep="cau-cai" hidden>Chép câu này</button></div>
+  <p>Lần sau chỉ cần gõ <code class="lenh">/lumio</code>.</p></div>
  <div class="skcach"><h3>Tự cài, ba bước</h3>
   <ol class="skbuoc">
-   <li><h4>Tải tệp</h4><p>Tệp <b>lumio-ha-support.zip</b> sẽ nằm trong thư mục Tải về.</p><p class="hang"><a class="nut" href="https://github.com/Felix-Nguyen05/lumio-ha/raw/main/skills/lumio-ha-support.zip">Tải skill cho AI</a></p></li>
+   <li><h4>Tải tệp</h4><p>Tệp <b>lumio.zip</b> sẽ nằm trong thư mục Tải về.</p><p class="hang"><a class="nut" href="https://github.com/Felix-Nguyen05/lumio-ha/raw/main/skills/lumio.zip">Tải skill cho AI</a></p></li>
    <li><h4>Đưa vào đúng thư mục của AI</h4>
     <div class="skchon" hidden>
-     <div class="bokieu" role="group" aria-label="AI bạn dùng" data-chon="ai"><button type="button" data-v="claude" aria-pressed="true">Claude Code</button><button type="button" data-v="chuan" data-ten="codex" aria-pressed="false">Codex</button><button type="button" data-v="chuan" data-ten="gemini" aria-pressed="false">Gemini CLI</button><button type="button" data-v="chuan" data-ten="copilot" aria-pressed="false">Copilot CLI</button><button type="button" data-v="chuan" data-ten="cursor" aria-pressed="false">Cursor</button><button type="button" data-v="khac" aria-pressed="false">AI khác</button></div>
+     <div class="bokieu" role="group" aria-label="AI bạn dùng" data-chon="ai"><button type="button" data-v="claude" data-ten="claude" aria-pressed="true">Claude Code</button><button type="button" data-v="codex" data-ten="codex" aria-pressed="false">Codex</button><button type="button" data-v="chuan" data-ten="gemini" aria-pressed="false">Gemini CLI</button><button type="button" data-v="chuan" data-ten="copilot" aria-pressed="false">Copilot CLI</button><button type="button" data-v="chuan" data-ten="cursor" aria-pressed="false">Cursor</button><button type="button" data-v="chuan" data-ten="vscode" aria-pressed="false">VS Code</button><button type="button" data-v="chuan" data-ten="opencode" aria-pressed="false">OpenCode</button><button type="button" data-v="anti" data-ten="anti" aria-pressed="false">Antigravity</button><button type="button" data-v="khac" data-ten="khac" aria-pressed="false">AI khác</button></div>
      <div class="bokieu" role="group" aria-label="Máy tính của bạn" data-chon="may"><button type="button" data-v="win" aria-pressed="true">Windows</button><button type="button" data-v="mac" data-ten="mac" aria-pressed="false">macOS</button><button type="button" data-v="mac" data-ten="linux" aria-pressed="false">Linux</button></div>
     </div>
     <div class="skkhoi" data-ai="claude" data-may="win"><p><b>Claude Code trên Windows.</b> Mở PowerShell, dán dòng này rồi nhấn Enter.</p>
-     <div class="skma"><code id="l-cw">Expand-Archive "$HOME\Downloads\lumio-ha-support.zip" "$HOME\.claude\skills" -Force</code><button class="chep" type="button" data-chep="l-cw" hidden>Chép lệnh</button></div>
-     <p class="ban">Thích dùng chuột: giải nén tệp, rồi chép thư mục <b>lumio-ha-support</b> vào <b>%USERPROFILE%\.claude\skills</b>. Dán địa chỉ này vào thanh địa chỉ của File Explorer là tới. Chưa có thư mục đó thì tạo mới.</p></div>
+     <div class="skma"><code id="l-cw">Expand-Archive "$HOME\Downloads\lumio.zip" "$HOME\.claude\skills" -Force</code><button class="chep" type="button" data-chep="l-cw" hidden>Chép lệnh</button></div>
+     <p class="ban">Thích dùng chuột: giải nén tệp, rồi chép thư mục <b>lumio</b> vào <b>%USERPROFILE%\.claude\skills</b>. Dán địa chỉ này vào thanh địa chỉ của File Explorer là tới. Chưa có thư mục đó thì tạo mới.</p></div>
     <div class="skkhoi" data-ai="claude" data-may="mac"><p><b>Claude Code trên macOS, Linux.</b> Mở Terminal, dán dòng này rồi nhấn Enter.</p>
-     <div class="skma"><code id="l-cm">mkdir -p ~/.claude/skills; cd ~/Downloads; if [ -f lumio-ha-support.zip ]; then unzip -oq lumio-ha-support.zip -d ~/.claude/skills; else cp -R lumio-ha-support ~/.claude/skills/; fi</code><button class="chep" type="button" data-chep="l-cm" hidden>Chép lệnh</button></div>
+     <div class="skma"><code id="l-cm">mkdir -p ~/.claude/skills; cd ~/Downloads; if [ -f lumio.zip ]; then unzip -oq lumio.zip -d ~/.claude/skills; else cp -R lumio ~/.claude/skills/; fi</code><button class="chep" type="button" data-chep="l-cm" hidden>Chép lệnh</button></div>
      <p class="ban">Safari có thể tự giải nén tệp khi tải. Lệnh này chạy được cả hai trường hợp.</p></div>
-    <div class="skkhoi" data-ai="chuan" data-may="win"><p><b>Codex, Gemini CLI, Copilot CLI, Cursor trên Windows.</b> Mở PowerShell, dán dòng này rồi nhấn Enter.</p>
-     <div class="skma"><code id="l-aw">Expand-Archive "$HOME\Downloads\lumio-ha-support.zip" "$HOME\.agents\skills" -Force</code><button class="chep" type="button" data-chep="l-aw" hidden>Chép lệnh</button></div>
-     <p class="ban">Thích dùng chuột: giải nén tệp, rồi chép thư mục <b>lumio-ha-support</b> vào <b>%USERPROFILE%\.agents\skills</b>. Dán địa chỉ này vào thanh địa chỉ của File Explorer là tới. Chưa có thư mục đó thì tạo mới.</p></div>
-    <div class="skkhoi" data-ai="chuan" data-may="mac"><p><b>Codex, Gemini CLI, Copilot CLI, Cursor trên macOS, Linux.</b> Mở Terminal, dán dòng này rồi nhấn Enter.</p>
-     <div class="skma"><code id="l-am">mkdir -p ~/.agents/skills; cd ~/Downloads; if [ -f lumio-ha-support.zip ]; then unzip -oq lumio-ha-support.zip -d ~/.agents/skills; else cp -R lumio-ha-support ~/.agents/skills/; fi</code><button class="chep" type="button" data-chep="l-am" hidden>Chép lệnh</button></div>
+    <div class="skkhoi" data-ai="codex chuan" data-may="win"><p><b>Codex, Gemini CLI, Copilot CLI, Cursor, VS Code, OpenCode trên Windows.</b> Mở PowerShell, dán dòng này rồi nhấn Enter.</p>
+     <div class="skma"><code id="l-aw">Expand-Archive "$HOME\Downloads\lumio.zip" "$HOME\.agents\skills" -Force</code><button class="chep" type="button" data-chep="l-aw" hidden>Chép lệnh</button></div>
+     <p class="ban">Thích dùng chuột: giải nén tệp, rồi chép thư mục <b>lumio</b> vào <b>%USERPROFILE%\.agents\skills</b>. Dán địa chỉ này vào thanh địa chỉ của File Explorer là tới. Chưa có thư mục đó thì tạo mới.</p></div>
+    <div class="skkhoi" data-ai="codex chuan" data-may="mac"><p><b>Codex, Gemini CLI, Copilot CLI, Cursor, VS Code, OpenCode trên macOS, Linux.</b> Mở Terminal, dán dòng này rồi nhấn Enter.</p>
+     <div class="skma"><code id="l-am">mkdir -p ~/.agents/skills; cd ~/Downloads; if [ -f lumio.zip ]; then unzip -oq lumio.zip -d ~/.agents/skills; else cp -R lumio ~/.agents/skills/; fi</code><button class="chep" type="button" data-chep="l-am" hidden>Chép lệnh</button></div>
+     <p class="ban">Safari có thể tự giải nén tệp khi tải. Lệnh này chạy được cả hai trường hợp.</p></div>
+    <div class="skkhoi" data-ai="anti" data-may="win"><p><b>Antigravity trên Windows.</b> Mở PowerShell, dán dòng này rồi nhấn Enter.</p>
+     <div class="skma"><code id="l-gw">Expand-Archive "$HOME\Downloads\lumio.zip" "$HOME\.gemini\config\skills" -Force</code><button class="chep" type="button" data-chep="l-gw" hidden>Chép lệnh</button></div>
+     <p class="ban">Thích dùng chuột: giải nén tệp, rồi chép thư mục <b>lumio</b> vào <b>%USERPROFILE%\.gemini\config\skills</b>. Dán địa chỉ này vào thanh địa chỉ của File Explorer là tới. Chưa có thư mục đó thì tạo mới.</p></div>
+    <div class="skkhoi" data-ai="anti" data-may="mac"><p><b>Antigravity trên macOS, Linux.</b> Mở Terminal, dán dòng này rồi nhấn Enter.</p>
+     <div class="skma"><code id="l-gm">mkdir -p ~/.gemini/config/skills; cd ~/Downloads; if [ -f lumio.zip ]; then unzip -oq lumio.zip -d ~/.gemini/config/skills; else cp -R lumio ~/.gemini/config/skills/; fi</code><button class="chep" type="button" data-chep="l-gm" hidden>Chép lệnh</button></div>
      <p class="ban">Safari có thể tự giải nén tệp khi tải. Lệnh này chạy được cả hai trường hợp.</p></div>
     <div class="skkhoi" data-ai="khac"><p><b>AI khác.</b> AI không có mục skill vẫn dùng được, miễn là nó chạy lệnh được trên máy bạn. Giải nén tệp rồi dán câu này, thay phần trong ngoặc bằng chỗ bạn vừa giải nén.</p>
-     <div class="skma"><p id="l-kh">Đọc tệp SKILL.md trong thư mục (đường dẫn tới lumio-ha-support) và làm theo để hỗ trợ nhà tôi.</p><button class="chep" type="button" data-chep="l-kh" hidden>Chép câu này</button></div></div>
+     <div class="skma"><p id="l-kh">Đọc tệp SKILL.md trong thư mục (đường dẫn tới lumio) và làm theo để hỗ trợ nhà tôi.</p><button class="chep" type="button" data-chep="l-kh" hidden>Chép câu này</button></div></div>
    </li>
-   <li><h4>Mở lại AI rồi gọi skill</h4>
-    <div class="skkhoi" data-ai="claude"><p><b>Claude Code gọi bằng lệnh gạch chéo.</b> Gõ lệnh, dấu cách, rồi gõ việc cần làm.</p>
-     <div class="skma"><code id="l-gc">/lumio-ha-support Kiểm tra Home Assistant nhà tôi</code><button class="chep" type="button" data-chep="l-gc" hidden>Chép lệnh</button></div>
-     <p>Không nhớ lệnh thì nói thẳng câu này, AI tự nhận ra skill.</p></div>
-    <div class="skma"><p id="cau-kiem">Kiểm tra Home Assistant nhà tôi</p><button class="chep" type="button" data-chep="cau-kiem" hidden>Chép câu này</button></div></li>
+   <li><h4>Mở lại AI rồi gõ</h4>
+    <div class="skkhoi" data-ai="claude chuan anti"><div class="skma to"><code id="g-lumio">/lumio</code><button class="chep" type="button" data-chep="g-lumio" hidden>Chép lệnh</button></div><p class="ban">AI chào bạn và mời quét cả nhà trước. Quét chỉ xem, không đổi gì.</p></div>
+    <div class="skkhoi" data-ai="codex"><div class="skma to"><code id="g-codex">$lumio</code><button class="chep" type="button" data-chep="g-codex" hidden>Chép lệnh</button></div><p class="ban"><b>Codex</b> gọi skill bằng dấu <b>$</b>, không có gạch chéo.</p></div>
+    <div class="skkhoi" data-ai="khac"><div class="skma to"><code id="g-khac">lumio</code><button class="chep" type="button" data-chep="g-khac" hidden>Chép lệnh</button></div><p class="ban"><b>AI khác</b> không có lệnh gạch chéo thì gõ <b>lumio</b> rồi yêu cầu.</p></div>
+   </li>
   </ol></div>
  <p class="an2" role="status" aria-live="polite" id="baochep" data-xong="Đã chép" data-hong="Không chép được, bạn bôi đen rồi chép tay"></p>
+</section>
+
+<section class="skgoi" id="goi" aria-labelledby="t-goi">
+ <h2 id="t-goi">Gọi bằng <code class="lenh">/lumio</code></h2>
+ <p class="gt">Gõ /lumio rồi gõ luôn việc cần làm. Chưa biết làm gì thì chỉ gõ /lumio.</p>
+ <div class="skgoi2">
+  <div>
+   <dl class="sklenh">
+    <div><dt><code id="v-1">/lumio</code><button class="chep" type="button" data-chep="v-1" aria-label="Chép /lumio" hidden>Chép</button></dt><dd>AI hỏi bạn muốn làm gì. Chưa quét nhà thì mời quét toàn bộ trước. Quét rồi thì gợi ý việc nên làm tiếp.</dd></div>
+    <div><dt><code id="v-2">/lumio quét toàn bộ nhà</code><button class="chep" type="button" data-chep="v-2" aria-label="Chép lệnh quét toàn bộ nhà" hidden>Chép</button></dt><dd>Tìm lỗi, thiết bị mất kết nối, pin yếu. Chỉ xem, không đổi gì.</dd></div>
+    <div><dt><code id="v-3">/lumio xếp thiết bị vào phòng</code><button class="chep" type="button" data-chep="v-3" aria-label="Chép lệnh xếp thiết bị vào phòng" hidden>Chép</button></dt><dd>Gợi ý phòng và tên dễ gọi cho từng thiết bị. Bạn sửa trên trang phác thảo rồi bấm Đồng ý.</dd></div>
+    <div><dt><code id="v-4">/lumio sắp thẻ Điện mặt trời</code><button class="chep" type="button" data-chep="v-4" aria-label="Chép lệnh sắp thẻ Điện mặt trời" hidden>Chép</button></dt><dd>Chọn số hiện trên thẻ và hình ngôi nhà, xem trước rồi mới đổi trên màn. Cần Lumio 1.2.1.</dd></div>
+   </dl>
+   <table class="skgo3"><caption>AI nào gõ gì</caption><tbody>
+    <tr><th scope="row">Claude Code, Gemini CLI, Copilot CLI, Cursor, VS Code, OpenCode, Antigravity</th><td><code>/lumio</code></td></tr>
+    <tr><th scope="row">Codex</th><td><code>$lumio</code></td></tr>
+    <tr><th scope="row">AI khác</th><td><code>lumio</code></td></tr></tbody></table>
+  </div>
+  <div class="skhop">
+   <div class="bokieu" role="group" aria-label="Chọn lúc để xem câu trả lời" hidden><button type="button" data-xem="dau" aria-pressed="true">Lần đầu</button><button type="button" data-xem="sau" aria-pressed="false">Đã quét nhà</button></div>
+   <div class="skchat" data-chat="dau"><p class="khach"><code>/lumio</code></p><div class="ai"><p>Chào bạn, tôi là trợ lý nhà của Lumio. Bạn muốn làm gì? Tôi chưa quét nhà mình lần nào, nên quét toàn bộ trước.</p><ol><li><b>Quét toàn bộ nhà (nên làm trước)</b>: tìm lỗi, thiết bị mất kết nối, pin yếu, chỗ chưa hợp lý. Chỉ xem, không đổi gì.</li><li>Cài tiện ích Lumio, ghép màn Lumio.</li><li>Nối thẻ năng lượng, điện mặt trời.</li><li>Hỏi về Lumio hoặc Home Assistant.</li></ol></div></div>
+   <div class="skchat" data-chat="sau"><p class="khach"><code>/lumio</code></p><div class="ai"><p>Lần quét gần nhất: hôm nay 08:12, còn 2 điều nên sửa, 3 gợi ý. Bạn muốn làm gì?</p><ol><li>Quét lại toàn bộ nhà: xem có gì mới hỏng. Chỉ xem, không đổi gì.</li><li><b>Xem và sửa các lỗi đã tìm thấy (nên làm trước)</b>: Chưa bật sao lưu tự động; 2 thiết bị sắp hết pin.</li><li>Xếp thiết bị vào phòng, đặt tên dễ gọi: 3 thiết bị chưa có phòng.</li><li>Sắp thẻ Điện mặt trời trên màn.</li><li>Vẽ giao diện cho từng phòng.</li><li>Hỏi về Lumio hoặc Home Assistant.</li></ol></div></div>
+   <p class="ban">Chữ lấy từ skill, số liệu của một nhà mẫu. AI có thể nói khác đi vài chữ.</p>
+  </div>
+ </div>
 </section>
 
 <section class="sklan" aria-labelledby="t-lan">
@@ -133,17 +165,19 @@
  </dl>
 </section>
 
-<section class="skvi" id="noi" aria-labelledby="t-noi">
- <h2 id="t-noi">Nói gì với AI</h2>
- <p class="gt">Nói như nói với người nhà. Bốn câu dưới đây là bốn việc hay cần nhất.</p>
+<section class="skvi nam" id="noi" aria-labelledby="t-noi">
+ <h2 id="t-noi">Năm việc hay cần nhất</h2>
+ <p class="gt">Sau /lumio, cứ nói như nói với người nhà, không cần đúng từng chữ.</p>
  <ul>
-  <li class="chon"><div><h3><button type="button">“Thẻ năng lượng trống”</button></h3><p>AI đoán đồng hồ điện, điện mặt trời và pin lưu trữ của bạn, điền sẵn vào từng ô. Bạn xem lại rồi bấm <b>Lưu</b>.</p></div>
+  <li class="chon"><div><h3><button type="button"><code>/lumio</code> thẻ năng lượng trống</button></h3><p>AI đoán đồng hồ điện, điện mặt trời và pin lưu trữ của bạn, điền sẵn vào từng ô. Bạn xem lại rồi bấm <b>Lưu</b>.</p></div>
    <picture><source media="(max-width: 45rem)" srcset="/anh/sk-dien-nho-vi.webp" width="824" height="1160"><img class="cua" src="/anh/sk-dien-vi.webp" width="1640" height="1240" loading="lazy" alt="Trang Nối thẻ năng lượng: mỗi ô đã chọn sẵn một cảm biến, nút Lưu ở cuối"></picture></li>
-  <li><div><h3><button type="button">“Sắp lại giao diện phòng khách”</button></h3><p>AI vẽ vài kiểu bằng đúng thiết bị của phòng. Bấm <b>Xem to</b> để ngắm, chọn một kiểu rồi bấm <b>Làm giao diện này</b>. Giao diện cũ không bị sửa.</p></div>
+  <li><div><h3><button type="button"><code>/lumio</code> sắp lại giao diện phòng khách</button></h3><p>AI vẽ vài kiểu bằng đúng thiết bị của phòng. Bấm <b>Xem to</b> để ngắm, chọn một kiểu rồi bấm <b>Làm giao diện này</b>. Giao diện cũ không bị sửa.</p></div>
    <picture><source media="(max-width: 45rem)" srcset="/anh/sk-phong-nho-vi.webp" width="824" height="1160"><img class="cua" src="/anh/sk-phong-vi.webp" width="1640" height="1240" loading="lazy" alt="Trang Chọn giao diện: hai kiểu cho Phòng khách là Theo lúc dùng và Ít nút, nút to"></picture></li>
-  <li><div><h3><button type="button">“Cài Lumio giúp tôi”</button></h3><p>AI cài tích hợp Lumio Panel vào Home Assistant, rồi chỉ bạn nhập mã 6 số trên màn để ghép. Muốn thì đặt luôn giờ tự cập nhật ban đêm.</p></div>
+  <li><div><h3><button type="button"><code>/lumio</code> màn bếp ban đêm sáng quá</button></h3><p>AI mở phác thảo cho đúng màn đó, đã hạ sẵn độ sáng ban đêm. Hình đổi theo tay bạn, màn thật chỉ đổi khi bạn bấm <b>Đồng ý</b>. Lùi lại được.</p></div>
+   <picture><source media="(max-width: 45rem)" srcset="/anh/sk-man-nho-vi.webp" width="824" height="1160"><img class="cua" src="/anh/sk-man-vi.webp" width="1640" height="1240" loading="lazy" alt="Trang Chỉnh màn Bếp: hình màn chính, màn chờ ban ngày, màn chờ ban đêm tối hơn, hai nút Từ chối và Đồng ý"></picture></li>
+  <li><div><h3><button type="button"><code>/lumio</code> cài Lumio giúp tôi</button></h3><p>AI cài tích hợp Lumio Panel vào Home Assistant, rồi chỉ bạn nhập mã 6 số trên màn để ghép. Muốn thì đặt luôn giờ tự cập nhật ban đêm.</p></div>
    <picture><source media="(max-width: 45rem)" srcset="/anh/sk-cai-nho-vi.webp" width="824" height="1160"><img class="cua" src="/anh/sk-cai-vi.webp" width="1640" height="1240" loading="lazy" alt="Trang kết quả với mục Chưa cài tiện ích Lumio và mục Tự cập nhật tiện ích Lumio ban đêm"></picture></li>
-  <li><div><h3><button type="button">“Kiểm tra Home Assistant nhà tôi”</button></h3><p>AI tìm thiết bị mất kết nối, pin yếu, sao lưu chưa bật, tích hợp không chạy. Câu nào về Home Assistant hay màn Lumio cũng hỏi được.</p></div>
+  <li><div><h3><button type="button"><code>/lumio</code> quét toàn bộ nhà</button></h3><p>AI tìm thiết bị mất kết nối, pin yếu, sao lưu chưa bật, tích hợp không chạy. Câu nào về Home Assistant hay màn Lumio cũng hỏi được.</p></div>
    <picture><source media="(max-width: 45rem)" srcset="/anh/sk-kiem-nho-vi.webp" width="824" height="1160"><img class="cua" src="/anh/sk-kiem-vi.webp" width="1640" height="1240" loading="lazy" alt="Trang Kết quả kiểm tra của nhà mẫu"></picture></li>
  </ul>
 </section>
@@ -161,15 +195,16 @@
 <section class="hoi" id="hoi" aria-labelledby="t-hoi">
  <div><h2 id="t-hoi">Trục trặc và câu hỏi</h2><p class="gt">Chưa thấy câu của bạn? Gửi cho Lumio, kèm ảnh màn hình nếu có.</p><p class="hang sklienhe"><a class="nut vienn" href="https://felixnguyen.tech/gop-y-lumio/">Gửi góp ý</a></p></div>
  <div>
-  <details><summary>AI nói không biết skill, hoặc không thấy lệnh gạch chéo</summary><p>Đóng hẳn AI rồi mở lại. Vẫn chưa được thì xem trong thư mục skill có đúng tệp lumio-ha-support/SKILL.md không. Giải nén bằng chuột hay sinh thừa một lớp thư mục trùng tên.</p></details>
+  <details><summary>Gõ /lumio không thấy gì</summary><p>Mở cuộc trò chuyện mới, hoặc đóng hẳn AI rồi mở lại. Vẫn không thấy thì xem thư mục: phải là skills/lumio/SKILL.md, không phải skills/lumio/lumio/SKILL.md. Trong lúc đó, gõ lumio rồi yêu cầu cũng được.</p></details>
+  <details><summary>Đang dùng bản 1.0.0 thì sao?</summary><p>Không cần tải lại. Cho cập nhật khi AI hỏi, rồi AI hỏi tiếp để bật /lumio.</p></details>
   <details><summary>AI không tìm thấy Home Assistant</summary><p>Xem máy tính có chung mạng không, đừng ở Wi-Fi khách, và tắt VPN. Rồi chép địa chỉ bạn hay mở, ví dụ http://homeassistant.local:8123, gửi cho AI.</p></details>
   <details><summary>Đăng nhập xong vẫn báo thiếu quyền</summary><p>Tài khoản đó không phải quản trị. Nhờ chủ nhà đăng nhập, hoặc nâng quyền trong Home Assistant, mục Cài đặt, Người.</p></details>
   <details><summary>AI hỏi cài Python</summary><p>Công cụ của skill cần Python 3.9 trở lên. Máy chưa có thì AI hỏi bạn rồi cài giúp.</p></details>
-  <details><summary>Trang có nút Đồng ý không mở được</summary><p>AI sẽ đọc từng mục và hỏi bạn ngay trong khung chat. Với việc có rủi ro, Home Assistant hiện một mã 6 số trong phần thông báo. Bạn đọc mã ở đó rồi gõ vào chat thì AI mới làm.</p></details>
+  <details><summary>Trang có nút Đồng ý mở ở đâu, không mở được thì sao?</summary><p>Tùy AI, trang phác thảo hiện cạnh khung chat, trong trình duyệt của AI, hoặc trong trình duyệt bạn hay dùng. Nếu trang đưa một dòng bắt đầu bằng LUMIO, bạn chép rồi dán vào khung chat.</p><p>Không mở được trang thì AI đọc từng mục và hỏi bạn ngay trong khung chat. Với việc có rủi ro, Home Assistant hiện một mã 6 số trong phần thông báo. Bạn đọc mã ở đó rồi gõ vào chat thì AI mới làm.</p></details>
   <details><summary>Sửa xong lại muốn như cũ</summary><p>Nói “hoàn tác việc vừa rồi”. Lùi lại được: gán phòng, lịch sao lưu, giờ tự cập nhật, bảng Năng lượng và giao diện vừa tạo. Việc khác thì dùng bản sao lưu Home Assistant mà AI tạo trước khi sửa việc khó lùi.</p></details>
   <details><summary>Có tốn tiền không?</summary><p>Skill miễn phí. AI bạn dùng có thể tính phí theo gói của hãng đó.</p></details>
-  <details><summary>Gỡ skill thế nào?</summary><p>Nói “thu hồi quyền truy cập Home Assistant”, rồi xóa thư mục lumio-ha-support trong thư mục skill.</p></details>
-  <details><summary>Skill đã được thử tới đâu?</summary><p>Đã thử với Claude trên một Home Assistant 2026.12.4 có nhà mẫu chứa lỗi cố ý. Codex, Gemini CLI, Copilot CLI và Cursor mới làm theo tài liệu của hãng. Chưa thử trên Windows, macOS, Home Assistant OS, nhà thật và màn Lumio thật, cũng chưa cài qua Marketplace thật.</p></details>
+  <details><summary>Gỡ skill thế nào?</summary><p>Nói “thu hồi quyền truy cập Home Assistant”, rồi xóa thư mục lumio trong thư mục skill. Cài từ bản 1.0.0 thì xóa cả thư mục lumio-ha-support.</p></details>
+  <details><summary>Skill đã được thử tới đâu?</summary><p>Cách trả lời mới thử với Claude, trên một Home Assistant 2026.12.4 có nhà mẫu chứa lỗi cố ý và màn Lumio giả. Claude Code 2.1.358 và OpenCode 1.19.6 đã thấy lệnh /lumio. Gemini CLI 0.74.1 và Copilot CLI 1.0.129 nhận skill, chưa trò chuyện thử. Codex, Antigravity, Cursor và VS Code làm theo tài liệu của hãng, chưa thử. Cũng chưa thử trên Windows, macOS, Home Assistant OS, nhà thật, màn Lumio thật và Marketplace thật.</p></details>
  </div>
 </section>
 </main>
