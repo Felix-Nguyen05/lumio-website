@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self' blob:; font-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types lumio">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Lumio release history: everything from 1.0.0 to 1.2.0</title>
-<meta name="description" content="Every change in Lumio from 1.0.0 to 1.2.0: the wall panel, assistant, device cards, holiday themes, Home Assistant integration and LumioFlasher, with release dates.">
+<title>Lumio release history: everything from 1.0.0 to 1.2.1</title>
+<meta name="description" content="Every change in Lumio from 1.0.0 to 1.2.1: smoke alerts, calls between panels, voice timers, the solar card, the Home Assistant integration and LumioFlasher, with release dates.">
 <link rel="canonical" href="https://lumio.felixnguyen.tech/en/whats-new/">
 <link rel="alternate" hreflang="vi" href="https://lumio.felixnguyen.tech/co-gi-moi/">
 <link rel="alternate" hreflang="en" href="https://lumio.felixnguyen.tech/en/whats-new/">
 <link rel="alternate" hreflang="x-default" href="https://lumio.felixnguyen.tech/co-gi-moi/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="What’s new in Lumio">
-<meta property="og:image" content="https://lumio.felixnguyen.tech/anh/link-co-gi-moi-en-1.jpg">
+<meta property="og:image" content="https://lumio.felixnguyen.tech/anh/link-co-gi-moi-en-2.jpg">
 <meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:alt" content="Three Lumio panels with illustrated scenes, a clock face and the pull-down panel">
+<meta property="og:image:alt" content="Three Lumio panels: a smoke alert, choosing a house for the solar card, a call with the kitchen">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="color-scheme" content="dark light">
@@ -26,26 +26,70 @@
 <link rel="icon" href="/anh/icon-192.png" sizes="192x192" type="image/png">
 <link rel="icon" href="/anh/icon-lumio.svg" sizes="any" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/anh/icon-180.png">
-<link rel="stylesheet" href="/site.css?v=e2fc4112">
+<link rel="stylesheet" href="/site.css?v=cb52a0c5">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumio", "item": "https://lumio.felixnguyen.tech/en/"}, {"@type": "ListItem", "position": 2, "name": "What’s new", "item": "https://lumio.felixnguyen.tech/en/whats-new/"}]}]}</script>
 </head>
 <body>
 <a class="nhay" href="#chinh">Skip to content</a>
 <header class="dau">
  <a class="logo" href="/en/"><img src="/anh/mark.svg" alt="" width="34" height="36"><img src="/anh/wordmark.svg" alt="Lumio" width="140" height="30"></a>
- <nav aria-label="Main"><a href="/en/lumioflasher/">LumioFlasher</a><a href="/en/home-assistant/">Home Assistant</a><a href="/en/ai-assistant/">AI skill</a><a href="/en/#vo">Wall case</a><a href="/en/whats-new/" aria-current="page">What’s new</a></nav>
+ <nav aria-label="Main"><a href="/en/lumioflasher/">LumioFlasher</a><a href="/en/home-assistant/">Home Assistant</a><a href="/en/guides/">Guides</a><a href="/en/ai-assistant/">AI skill</a><a href="/en/whats-new/" aria-current="page">What’s new</a></nav>
  <a class="tieng rong" href="/may/">My panels</a>
  <a class="tieng rong" href="/co-gi-moi/" hreflang="vi" lang="vi">Tiếng Việt</a>
  <a class="nut nuttai" href="/en/#tai">Download</a>
- <details class="menu"><summary>Menu</summary><div><a href="/en/lumioflasher/">LumioFlasher: install Lumio</a><a href="/en/home-assistant/">Home Assistant integration</a><a href="/en/ai-assistant/">Skill for AI agents</a><a href="/en/#theme">Themes and screensavers</a><a href="/en/supported-devices/">Supported devices</a><a href="/en/#vo">Wall case</a><a href="/en/whats-new/">What’s new</a><a href="/en/#hoi">Questions</a><a href="/may/">My panels</a><a href="/co-gi-moi/" hreflang="vi" lang="vi">Tiếng Việt</a></div></details>
+ <details class="menu"><summary>Menu</summary><div><a href="/en/lumioflasher/">LumioFlasher: install Lumio</a><a href="/en/home-assistant/">Home Assistant integration</a><a href="/en/guides/">Guides for every feature</a><a href="/en/ai-assistant/">Skill for AI agents</a><a href="/en/#theme">Themes and screensavers</a><a href="/en/supported-devices/">Supported devices</a><a href="/en/#vo">Wall case</a><a href="/en/whats-new/">What’s new</a><a href="/en/#hoi">Questions</a><a href="/may/">My panels</a><a href="/co-gi-moi/" hreflang="vi" lang="vi">Tiếng Việt</a></div></details>
 </header>
 <main id="chinh" class="van nhatky">
 <h1>What has changed in Lumio</h1>
 <p class="gt">Everything new since the first official release, latest at the top. Anything tested only in a virtual machine says so.</p>
-<ul class="mucluc"><li><a href="#v120">1.2.0</a></li><li><a href="#v111">1.1.1</a></li><li><a href="#v110">1.1.0</a></li><li><a href="#v100">1.0.0</a></li><li><a href="#ha">Home Assistant</a></li><li><a href="#skill">AI skill</a></li><li><a href="#kho">The store</a></li><li><a href="#flasher">LumioFlasher</a></li></ul>
+<ul class="mucluc"><li><a href="#v121">1.2.1</a></li><li><a href="#v120">1.2.0</a></li><li><a href="#v111">1.1.1</a></li><li><a href="#v110">1.1.0</a></li><li><a href="#v100">1.0.0</a></li><li><a href="#ha">Home Assistant</a></li><li><a href="#skill">AI skill</a></li><li><a href="#kho">The store</a></li><li><a href="#flasher">LumioFlasher</a></li></ul>
+
+<article id="v121"><h2>Lumio 1.2.1</h2><p class="ban">2 January 2027, for V1s and P1 (4G)</p>
+ <img src="/anh/d-khoi-en.webp" width="1280" height="720" alt="A red screen that says Smoke in the kitchen, with an I know button">
+ <div class="cot">
+ <div><h3>Safety</h3><ul>
+  <li>Smoke, gas, CO and water leak alerts: every panel lights up and keeps sounding until somebody taps I know. On from the start, heard in quiet hours too, and turned off in Settings, Sound. It is an extra reminder and does not replace a fire alarm.</li>
+  <li>Open a gate or door from the camera view with a one-second hold.</li>
+  <li>Lock touch for 30 seconds to wipe the glass.</li></ul></div>
+ <div><h3>Calls, timers, night and morning</h3><ul>
+  <li>Calls between the Lumio panels at home. Off at first, and the microphone opens only when you call or tap Answer.</li>
+  <li>Timers by voice, with the countdown on the home screen.</li>
+  <li>A night light in three tones and an alarm that brightens like dawn.</li>
+  <li>A QR code that lets guests join the Wi-Fi.</li></ul></div>
+ <div><h3>Home screen and cards</h3><ul>
+  <li>Tap a card for its full view: the last 24 hours, power, battery and modes. You choose which cards open.</li>
+  <li>Text in five typefaces, four sizes up to 145% and four weights.</li>
+  <li>Cards for timers, select lists, CO₂ sensors, batteries and storage.</li>
+  <li>A holiday calendar for themes, with birthdays by lunar or solar date.</li></ul></div>
+ <div><h3>Energy and devices</h3><ul>
+  <li>A solar card you arrange: eight house types, wall and roof colours, the numbers you want, and power lines that run the right way.</li>
+  <li>Reads a Luxpower inverter directly over Wi-Fi, without Home Assistant. Experimental, not tried with a real inverter yet.</li>
+  <li>A Tuya devices page that works inside the home network. Experimental, not tried with real devices yet.</li>
+  <li>Bluetooth speakers for music, off at first. Tried with a real speaker on a V1s Ver 2, not on the other models.</li></ul></div>
+ <div><h3>Settings and upkeep</h3><ul>
+  <li>Settings regrouped into seven sections that open right where you tap.</li>
+  <li>A step-by-step guide points at what is new on the real screen. You can skip it.</li>
+  <li>A self test of touch, speaker, microphone, camera, Wi-Fi, power and heat in under a minute.</li>
+  <li>Keeps one fixed IP address at home, on from the start on all four models. To let the router assign it as before, change it on the panel.</li>
+  <li>A panel that lost its factory MAC address now keeps one fixed Wi-Fi MAC address, on all four models. The router sees it as a new device once: if you reserve addresses or filter by MAC, set that up again. The new startup part has run on a real V1s Ver 2 and P1 (4G) Ver 1; on the other two it has been tested in a virtual machine only.</li>
+  <li>A panel that still has its battery can show the level. Off at first; turning it on shows a warning and asks for the PIN.</li>
+  <li>A backup of cards and settings for your next panel, without the PIN or Wi-Fi.</li>
+  <li>Update the Lumio integration in Home Assistant from the panel, behind the PIN.</li>
+  <li>A Beta program for early test versions. While you are in it the panel sends its system log to Lumio with passwords and private details hidden. Leave whenever you like.</li></ul></div>
+ <div><h3>Fixed</h3><ul>
+  <li>Switches, lights and air conditioners make one sound instead of two.</li>
+  <li>The language chosen in Settings stays after a restart.</li>
+  <li>Animated screensavers draw less and stand still when the panel is hot.</li>
+  <li>Restart in Settings works again and no longer says the ROM does not allow it.</li>
+  <li>Shutting down, restarting and updating now show a Lumio screen in place of the old white box. The update to 1.2.1 itself still shows the old box one last time.</li>
+  <li>Plug in the power and it goes straight to Lumio. A V1s Ver 2 is up in about 30 seconds instead of 50, measured once on a real device. The other models have not been measured.</li></ul></div>
+ </div>
+ <p class="ban">It has run on one real V1s Ver 2 and one real P1 (4G) Ver 1 for a short time. The V1s Ver 1 and the P1 (4G) Ver 2 have been tested in a virtual machine only, not on a real device. Anything that uses Home Assistant needs version 0.9.0 or later of the integration.</p>
+ <p class="hang"><a class="nut" href="/en/#cap-nhat">How to get 1.2.1</a><a class="nut vienn" href="/en/guides/">How to use each feature</a><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-releases/releases">Full notes on GitHub</a></p>
+</article>
 
 <article id="v120"><h2>Lumio 1.2.0</h2><p class="ban">1 January 2027, for V1s and P1 (4G)</p>
- <img src="/anh/m-keo-en.webp" width="1280" height="646" alt="The new pull-down panel: brightness, volume, lights, air conditioner, curtain, fan, door lock">
+ <img src="/anh/m-keo-120-en.webp" width="1280" height="646" loading="lazy" alt="The new pull-down panel: brightness, volume, lights, air conditioner, curtain, fan, door lock">
  <div class="cot">
  <div><h3>Home screen</h3><ul>
   <li>A pull-down panel you arrange yourself: pick lights, curtains and scenes, move and resize tiles.</li>
@@ -71,7 +115,7 @@
   <li>Registered panels report their state about every 5 minutes; before, it was about every hour.</li></ul></div>
  </div>
  <p class="ban">It has run on a real V1s Ver 2, and one real P1 (4G) Ver 2 has updated to it over the network. Both for a short time. The V1s Ver 1 and P1 (4G) Ver 1 builds have only been checked on a computer and in a virtual machine.</p>
- <p class="hang"><a class="nut" href="/en/#cap-nhat">How to get 1.2.0</a><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-releases/releases">Full notes on GitHub</a></p>
+ <p class="hang"><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.2.0">Full notes on GitHub</a></p>
 </article>
 
 <article id="v111"><h2>Lumio 1.1.1</h2><p class="ban">31 December 2026</p>
@@ -112,15 +156,17 @@
  <li>Register a panel with Lumio for remote help. Off by default.</li></ul>
 </article>
 
-<article id="ha"><h2>Home Assistant integration</h2><p class="ban">0.9.0, 0.8.1 and 0.7.0 on 1 January 2027, 0.6.0 on 31 December 2026</p>
+<article id="ha"><h2>Home Assistant integration</h2><p class="ban">0.9.0 on 1 January 2027, 0.8.1 and 0.7.0 on 1 January 2027, 0.6.0 on 31 December 2026</p>
  <h3>0.9.0</h3>
  <ul>
- <li>Speak at one panel to tell the whole home: “announce that dinner is ready”. The others show it in large text and read it aloud. Needs app 1.2.0 or later on the panels.</li>
- <li>Tuya devices run inside the home network, not through Tuya’s servers. Experimental, not yet tried with enough real devices.</li>
+ <li>Smoke, gas, CO and water leak alerts on every panel and phone until somebody taps I know. Needs app 1.2.1 or later on the panel.</li>
+ <li>Timers by voice, which need Home Assistant 2026.12 or later. Speak at one panel to tell the whole home: the others show it in large text and read it aloud.</li>
  <li>Each panel has an Assistant entity, so automations know when somebody is talking to it.</li>
- <li>Reminds you when Home Assistant is older than 2026.12.2, which fixes a serious security hole.</li>
- <li>Ceiling fans have a picture of their own, and only the blades turn.</li></ul>
- <p class="ban">The notes on GitHub list more that needs app 1.2.1 on the panel. This page will cover it when that version is out.</p>
+ <li>Arrange the solar card by dragging on a computer or phone, and see right away how it will look on the panel.</li>
+ <li>Numbers from one or more Luxpower inverters read by the panel, and Tuya devices that run inside the home network. Both are experimental.</li>
+ <li>Run the panel’s self test and take a picture of its screen to send with a bug report. PIN and password fields are covered.</li>
+ <li>Sends usage counts to Lumio only if you agree.</li>
+ <li>Reminds you when Home Assistant is older than 2026.12.2, which fixes a serious security hole.</li></ul>
  <h3>0.8.1</h3>
  <img class="rong" src="/anh/ha-sao-luu-en.webp" width="1600" height="613" loading="lazy" alt="The Backup section in Home Assistant: three panels, each with Back up now and Restore, and below them Download file and Open a file">
  <ul><li>Home Assistant keeps a backup of each panel’s settings and cards, every day and after every change. Works with Lumio 1.1.0 or later.</li>
@@ -185,8 +231,8 @@
 </main>
 <footer class="chan">
  <nav aria-label="Footer">
-  <div><h2>Downloads</h2><a href="/en/lumioflasher/">LumioFlasher for Windows</a><a href="https://github.com/Felix-Nguyen05/lumio-ha/releases/latest/download/lumio_panel.zip">Home Assistant integration (ZIP)</a><a href="/en/ai-assistant/">Skill for AI agents</a><a href="/en/lumioflasher/#rom">Lumio 1.2.0 ROM</a></div>
-  <div><h2>Guides</h2><a href="/en/lumioflasher/#nap">Install Lumio</a><a href="/en/home-assistant/">Set up Home Assistant</a><a href="/en/#cap-nhat">Update to a new version</a><a href="/en/#hoi">Questions</a></div>
+  <div><h2>Downloads</h2><a href="/en/lumioflasher/">LumioFlasher for Windows</a><a href="https://github.com/Felix-Nguyen05/lumio-ha/releases/latest/download/lumio_panel.zip">Home Assistant integration (ZIP)</a><a href="/en/ai-assistant/">Skill for AI agents</a><a href="/en/lumioflasher/#rom">Lumio 1.2.1 ROM</a></div>
+  <div><h2>Guides</h2><a href="/en/lumioflasher/#nap">Install Lumio</a><a href="/en/home-assistant/">Set up Home Assistant</a><a href="/en/guides/">Use every feature</a><a href="/en/home-network/">Separate Wi-Fi</a><a href="/en/#cap-nhat">Update to a new version</a><a href="/en/#hoi">Questions</a></div>
   <div><h2>Lumio</h2><a href="/en/whats-new/">Release history</a><a href="/en/#thu">Try the interface</a><a href="/en/supported-devices/">Supported devices</a><a href="/en/#vo">Wall case</a><a href="/may/">My panels</a></div>
   <div><h2>Contact</h2><a href="https://felixnguyen.tech/en/lumio-feedback/">Report a problem</a><a href="https://felixnguyen.tech/">Felix Nguyễn</a><a href="https://github.com/Felix-Nguyen05">GitHub</a><a href="/en/privacy/">Privacy</a></div>
  </nav>

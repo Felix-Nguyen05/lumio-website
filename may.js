@@ -11,7 +11,10 @@
     const mic = [T('Hỏi trợ lý', 'Ask the assistant'), 14, 506, 108, 108, 'nghe'], banh = [T('Mở Cài đặt', 'Open Settings'), 24, 618, 88, 88, 'caidat'];
     const trangChu = [T('Về Trang chủ', 'Go to Home'), 14, 90, 108, 84, 'nha'], phong = [T('Sang trang Phòng khách', 'Go to the Living room page'), 14, 200, 108, 84, 'phong'];
     const den = y => [T('Mở đèn trần', 'Open the ceiling light'), 290, y, 280, 205, 'den'], lanh = (y, h) => [T('Mở điều hòa', 'Open the air conditioner'), 714, y, 529, h, 'dieu-hoa'];
-    const nhom = bo => [[T('Giao diện', 'Look'), 30, 138, 364, 84, 'caidat'], [T('Màn hình', 'Display'), 30, 231, 364, 84, 'cd-man-hinh'], [T('Âm thanh', 'Sound'), 30, 324, 364, 84, 'cd-am-thanh'], [T('Hệ thống', 'System'), 30, 511, 364, 84, 'cd-he-thong']].filter(z => z[5] !== bo).concat([ve('nha')]);
+    const cot = (...ds) => [ve('nha')].concat(ds.map(([ten, y, toi]) => [ten, 31, y, 363, 75, toi]));
+    const G = { gd: T('Giao diện', 'Look'), mh: T('Màn hình', 'Display'), at: T('Âm thanh', 'Sound'), kn: T('Kết nối', 'Connections'), tb: T('Thiết bị trong nhà', 'Home devices'), ht: T('Hệ thống', 'System'), mc: T('Máy và cập nhật', 'Panel and updates') }, dong = T('Đóng nhóm, xem cả bảy nhóm', 'Close the group and see all seven');
+    const nhomGd = bo => cot(...[[dong, 138, 'cd'], [T('Màn chính', 'Main screen'), 213, 'caidat'], [T('Chữ', 'Text'), 363, 'cd-chu'], [T('Thẻ thiết bị', 'Device cards'), 438, 'cd-the'], [G.mh, 526, 'cd-man-hinh'], [G.at, 606, 'cd-am-thanh']].filter(z => z[2] !== bo));
+    const nhomMh = bo => cot(...[[G.gd, 136, 'caidat'], [dong, 218, 'cd'], [T('Màn hình chờ', 'Screensaver'), 368, 'cd-man-hinh'], [T('Ban đêm và tắt màn', 'Night and screen off'), 443, 'cd-dem'], [T('Đèn ngủ và báo thức', 'Night light and alarm'), 518, 'cd-den-ngu']].filter(z => z[2] !== bo));
     const MAN = {
       nha: ['m-nha', T('màn chính, đèn trần đang sáng', 'home screen, ceiling light on'), 'nha', [[T('Tắt đèn trần', 'Turn off the ceiling light'), 166, 479, 108, 211, 'nha-tat', 1], den(482), lanh(19, 441), phong, mic, banh]],
       'nha-tat': ['m-nha-tat', T('màn chính, đèn trần đã tắt', 'home screen, ceiling light off'), 'nha', [[T('Bật đèn trần', 'Turn on the ceiling light'), 166, 479, 108, 211, 'nha', 1], lanh(19, 441), phong, mic, banh]],
@@ -26,11 +29,20 @@
       'nang-luong': ['m-nang-luong', T('điện năng', 'energy'), 'keo', [ve('keo')]],
       nghe: ['m-nghe', T('trợ lý đang nghe', 'assistant listening'), 'nghe', [], 'nghi'],
       nghi: ['m-nghi', T('trợ lý đang xử lý', 'assistant thinking'), 'nghe', [], 'tra-loi'],
-      'tra-loi': ['m-tra-loi', T('trợ lý trả lời: đã tắt đèn trần', 'assistant answers: the ceiling light is off'), 'nghe', [[T('Đóng trợ lý', 'Close the assistant'), 952, 290, 104, 104, 'nha-tat', 1]]],
-      caidat: ['m-cd-giao-dien', T('Cài đặt, Giao diện', 'Settings, Look'), 'caidat', nhom('caidat')],
-      'cd-man-hinh': ['m-cd-man-hinh', T('Cài đặt, Màn hình', 'Settings, Display'), 'caidat', nhom('cd-man-hinh')],
-      'cd-am-thanh': ['m-cd-am-thanh', T('Cài đặt, Âm thanh', 'Settings, Sound'), 'caidat', nhom('cd-am-thanh')],
-      'cd-he-thong': ['m-cd-he-thong', T('Cài đặt, Hệ thống', 'Settings, System'), 'caidat', nhom('cd-he-thong')]
+      'tra-loi': ['m-tra-loi', T('trợ lý trả lời: đã tắt đèn trần', 'assistant answers: the ceiling light is off'), 'nghe', [[T('Đóng trợ lý', 'Close the assistant'), 952, 308, 104, 104, 'nha-tat', 1]]],
+      cd: ['m-cd', T('Cài đặt, bảy nhóm', 'Settings, seven groups'), 'caidat', cot([G.gd, 138, 'caidat'], [G.mh, 218, 'cd-man-hinh'], [G.at, 298, 'cd-am-thanh'], [G.kn, 378, 'cd-ket-noi'], [G.tb, 458, 'cd-dien'], [G.ht, 538, 'cd-he-thong'], [G.mc, 618, 'cd-cap-nhat'])],
+      caidat: ['m-cd-giao-dien', T('Cài đặt, Màn chính', 'Settings, Main screen'), 'caidat', nhomGd('caidat')],
+      'cd-chu': ['m-cd-chu', T('Cài đặt, Chữ', 'Settings, Text'), 'caidat', nhomGd('cd-chu')],
+      'cd-the': ['m-cd-the', T('Cài đặt, Thẻ thiết bị', 'Settings, Device cards'), 'caidat', nhomGd('cd-the')],
+      'cd-man-hinh': ['m-cd-man-hinh', T('Cài đặt, Màn hình chờ', 'Settings, Screensaver'), 'caidat', nhomMh('cd-man-hinh')],
+      'cd-dem': ['m-cd-dem', T('Cài đặt, Ban đêm và tắt màn', 'Settings, Night and screen off'), 'caidat', nhomMh('cd-dem')],
+      'cd-den-ngu': ['m-cd-den-ngu', T('Cài đặt, Đèn ngủ và báo thức', 'Settings, Night light and alarm'), 'caidat', nhomMh('cd-den-ngu')],
+      'cd-am-thanh': ['m-cd-am-thanh', T('Cài đặt, Âm lượng và tiếng', 'Settings, Volume and sounds'), 'caidat', cot([G.gd, 136, 'caidat'], [G.mh, 216, 'cd-man-hinh'], [dong, 296, 'cd'])],
+      'cd-ket-noi': ['m-cd-ket-noi', T('Cài đặt, Wi-Fi và Home Assistant', 'Settings, Wi-Fi and Home Assistant'), 'caidat', cot([G.gd, 136, 'caidat'], [G.mh, 218, 'cd-man-hinh'], [G.at, 298, 'cd-am-thanh'], [dong, 379, 'cd'], [G.tb, 617, 'cd-dien'])],
+      'cd-dien': ['m-cd-dien', T('Cài đặt, Điện mặt trời', 'Settings, Solar power'), 'caidat', cot([G.mh, 172, 'cd-man-hinh'], [G.at, 252, 'cd-am-thanh'], [G.kn, 332, 'cd-ket-noi'], [dong, 412, 'cd'])],
+      'cd-he-thong': ['m-cd-he-thong', T('Cài đặt, Ngôn ngữ', 'Settings, Language'), 'caidat', cot([G.kn, 177, 'cd-ket-noi'], [G.tb, 257, 'cd-dien'], [dong, 337, 'cd'], [T('Khởi động và sao lưu', 'Restart and backup'), 637, 'cd-khoi-dong'])],
+      'cd-khoi-dong': ['m-cd-khoi-dong', T('Cài đặt, Khởi động và sao lưu', 'Settings, Restart and backup'), 'caidat', cot([G.kn, 177, 'cd-ket-noi'], [G.tb, 257, 'cd-dien'], [dong, 337, 'cd'], [T('Ngôn ngữ', 'Language'), 412, 'cd-he-thong'])],
+      'cd-cap-nhat': ['m-cd-cap-nhat', T('Cài đặt, Cập nhật', 'Settings, Updates'), 'caidat', cot([G.kn, 172, 'cd-ket-noi'], [G.tb, 252, 'cd-dien'], [G.ht, 332, 'cd-he-thong'], [dong, 412, 'cd'])]
     }, KEO = new Set(['keo', 'keo-sua']);
     let dang = 'nha', hen = 0, luot = 0;
     $$('input, .cham, .den', may).forEach(e => e.remove());

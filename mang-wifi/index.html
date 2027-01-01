@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self' blob:; font-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types lumio">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tách mạng Wi-Fi cho nhà thông minh và Home Assistant</title>
+<meta name="description" content="Nên để Home Assistant, màn Lumio và thiết bị thông minh ở mạng nào. Ba cách tách mạng Wi-Fi, từng bước trên router, và các cổng Lumio dùng.">
+<link rel="canonical" href="https://lumio.felixnguyen.tech/mang-wifi/">
+<link rel="alternate" hreflang="vi" href="https://lumio.felixnguyen.tech/mang-wifi/">
+<link rel="alternate" hreflang="en" href="https://lumio.felixnguyen.tech/en/home-network/">
+<link rel="alternate" hreflang="x-default" href="https://lumio.felixnguyen.tech/mang-wifi/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lumio">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Tách mạng Wi-Fi cho nhà thông minh">
+<meta property="og:description" content="Ba cách, từng bước trên router, và các cổng Lumio dùng.">
+<meta property="og:url" content="https://lumio.felixnguyen.tech/mang-wifi/">
+<meta property="og:image" content="https://lumio.felixnguyen.tech/anh/link-mang-wifi-vi-2.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Màn Lumio hiện mã QR để khách vào Wi-Fi">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0e1014" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f4f1">
+<link rel="icon" href="/anh/icon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="/anh/icon-96.png" sizes="96x96" type="image/png">
+<link rel="icon" href="/anh/icon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="/anh/icon-lumio.svg" sizes="any" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/anh/icon-180.png">
+<link rel="preload" href="/phong/lumio-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/site.css?v=cb52a0c5">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumio", "item": "https://lumio.felixnguyen.tech/"}, {"@type": "ListItem", "position": 2, "name": "Tách mạng Wi-Fi", "item": "https://lumio.felixnguyen.tech/mang-wifi/"}]}]}</script>
+</head>
+<body class="sk fl">
+<a class="nhay" href="#chinh">Tới nội dung chính</a>
+<header class="dau">
+ <a class="logo" href="/"><img src="/anh/mark.svg" alt="" width="34" height="36"><img src="/anh/wordmark.svg" alt="Lumio" width="140" height="30"></a>
+ <nav aria-label="Trang chính"><a href="/lumioflasher/">LumioFlasher</a><a href="/home-assistant/">Home Assistant</a><a href="/huong-dan/">Hướng dẫn</a><a href="/tro-ly-ai/">Skill cho AI</a><a href="/co-gi-moi/">Có gì mới</a></nav>
+ <a class="tieng rong" href="/may/">Máy của tôi</a>
+ <a class="tieng rong" href="/en/home-network/" hreflang="en" lang="en">English</a>
+ <a class="nut nuttai" href="/#tai">Tải về</a>
+ <details class="menu"><summary>Menu</summary><div><a href="/lumioflasher/">LumioFlasher: cài Lumio lên máy</a><a href="/home-assistant/">Tích hợp Home Assistant</a><a href="/huong-dan/">Hướng dẫn từng tính năng</a><a href="/tro-ly-ai/">Skill cho AI Agent</a><a href="/#theme">Theme và màn chờ</a><a href="/may-ho-tro/">Máy Sunmi hỗ trợ</a><a href="/#vo">Vỏ gắn tường</a><a href="/co-gi-moi/">Có gì mới</a><a href="/#hoi">Hỏi đáp</a><a href="/may/">Máy của tôi</a><a href="/en/home-network/" hreflang="en" lang="en">English</a></div></details>
+</header>
+<main id="chinh">
+
+<section class="mo skmo mtmo">
+ <div class="loi">
+  <h1>Tách mạng Wi-Fi cho nhà thông minh</h1>
+  <p>Nhớ một điều: Home Assistant, màn Lumio và những thiết bị Home Assistant điều khiển trong nhà phải ở chung một mạng. Tách chúng ra là màn mất kết nối.</p>
+  <p class="hang"><a class="nut nutto" href="#mang-khach">Cách dễ nhất</a><a class="nut vienn" href="#cong">Các cổng cần mở</a></p>
+ </div>
+ <ul class="mtdoi">
+  <li><h2>Mạng khách</h2><p>Hầu hết mọi nhà nên làm cách này. Khách và tivi sang mạng khách, còn lại giữ nguyên.</p></li>
+  <li><h2>Mạng riêng cho thiết bị</h2><p>Cho nhà nhiều thiết bị. Dời cả Home Assistant, màn và thiết bị sang một mạng.</p></li>
+  <li><h2>Màn và Home Assistant khác mạng</h2><p>Cho văn phòng, khách sạn có thợ mạng. Mở đúng hai cổng là chạy.</p></li>
+ </ul>
+</section>
+
+<section class="skcai" id="mang-khach" aria-labelledby="t-mk">
+ <h2 id="t-mk">Cách 1: bật mạng khách</h2>
+ <div class="skcach"><p>Gần như router nào cũng có. Tên mục của từng hãng có thể khác.</p>
+  <ol class="skbuoc">
+   <li><h3>Bật Mạng khách</h3><p>Trong trang cài đặt của router, đặt tên và mật khẩu riêng.</p></li>
+   <li><h3>Không cho vào mạng nội bộ</h3><p>Để tắt mục cho khách truy cập mạng nội bộ, thường ghi là Access my local network.</p></li>
+   <li><h3>Chọn ai sang đó</h3><p>Điện thoại của khách, tivi, robot hút bụi và thiết bị chỉ dùng app của hãng. Home Assistant, màn Lumio, đèn, camera mà Home Assistant điều khiển thì ở lại.</p></li>
+  </ol></div>
+ <div class="skcach mwso"><div><h3>Mạng chính</h3><ul><li class="nha">Home Assistant</li><li class="nha">Màn Lumio</li><li class="nha">Đèn, công tắc, camera</li><li>Điện thoại, máy tính của nhà</li></ul></div><p><b class="mwx">✕ Không qua lại</b></p><div><h3>Mạng khách</h3><ul><li>Điện thoại của khách</li><li>Tivi, robot hút bụi</li></ul></div></div>
+</section>
+
+<section class="skcai" id="mang-thiet-bi" aria-labelledby="t-mt">
+ <h2 id="t-mt">Cách 2: dời cả nhà thông minh sang mạng riêng</h2>
+ <div class="skcach"><p>Xem trước router có cho mạng chính vào mạng thiết bị không. Có router cấm cả hai chiều, khi đó điện thoại ở nhà không mở được Home Assistant. Gặp vậy thì dùng cách 1.</p>
+  <ol class="skbuoc">
+   <li><h3>Tạo mạng cho thiết bị</h3><p>Chọn WPA2 hoặc WPA2/WPA3, bật băng 2,4 GHz, tắt cách ly thiết bị. Mạng chỉ WPA3 thì màn Lumio không vào được.</p></li>
+   <li><h3>Dời Home Assistant trước</h3><p>Đặt địa chỉ cố định cho nó trong router.</p></li>
+   <li><h3>Dời từng màn</h3><p>Trên màn: Cài đặt, Kết nối, Cài đặt Wi-Fi, chọn mạng mới. Vài phút sau Home Assistant tự tìm lại màn, không cần ghép lại.</p></li>
+   <li><h3>Dời thiết bị, rồi đặt luật</h3><p>Cho mạng chính vào mạng thiết bị, chặn chiều ngược lại. Sửa địa chỉ Home Assistant trong app điện thoại nếu nó đã đổi.</p></li>
+  </ol></div>
+ <div class="skcach mwso"><div><h3>Mạng chính</h3><ul><li>Điện thoại</li><li>Máy tính, ổ lưu trữ</li></ul></div><p><b class="mwv">Được vào</b><br><b class="mwx mwn">Chặn</b></p><div><h3>Mạng thiết bị</h3><ul><li class="nha">Home Assistant</li><li class="nha">Màn Lumio</li><li class="nha">Đèn, công tắc, camera</li></ul></div></div>
+</section>
+
+<section class="flrom" id="cong" aria-labelledby="t-cong">
+ <h2 id="t-cong">Cách 3: màn và Home Assistant khác mạng</h2>
+ <table class="mtbang">
+  <thead><tr><th scope="col">Từ → tới</th><th scope="col">Cổng</th><th scope="col">Để làm gì</th></tr></thead>
+  <tbody>
+   <tr><th scope="row">Màn Lumio → Home Assistant</th><td>TCP 8123</td><td>Trạng thái, điều khiển, hình camera. Bạn đổi cổng thì mở cổng đó.</td></tr>
+   <tr><th scope="row">Home Assistant → Màn Lumio</th><td>TCP 8766</td><td>Ghép màn, cài đặt, thông báo, gọi giữa các màn</td></tr>
+   <tr><th scope="row">Màn Lumio ↔ Home Assistant</th><td>UDP 5353</td><td>Tự tìm thấy nhau (mDNS). Không có thì nhập địa chỉ bằng tay.</td></tr>
+   <tr><th scope="row">Màn Lumio → Internet</th><td>TCP 443, UDP 123</td><td>Tải bản mới, chỉnh giờ, đăng ký máy nếu bạn bật</td></tr>
+   <tr><th scope="row">Màn Lumio → Biến tần Luxpower</th><td>TCP 8000</td><td>Chỉ khi màn đọc thẳng biến tần, từ bản 1.2.1</td></tr>
+   <tr><th scope="row">Màn Lumio → Máy chủ MQTT</th><td>TCP 1883, 8883</td><td>Chỉ khi bạn bật MQTT</td></tr>
+   <tr><th scope="row">Home Assistant → Thiết bị Tuya trong nhà</th><td>TCP 6668, UDP 6666, 6667, 7000</td><td>Phải cùng mạng với Home Assistant, mở cổng thôi không đủ</td></tr>
+  </tbody>
+ </table>
+ <p class="ban">Hai dòng đầu là bắt buộc. Các màn không nối thẳng với nhau: nhắn chữ và gọi thoại đều qua Home Assistant. Cổng lấy từ mã của Lumio; từng kiểu router thì chưa được thử.</p>
+</section>
+
+<section class="skcan" aria-labelledby="t-loi">
+ <h2 id="t-loi">Gặp trục trặc</h2>
+ <dl>
+  <div><dt>Màn không nối được Home Assistant</dt><dd>Xem hai bên có cùng mạng không, và mạng đó có bật cách ly thiết bị không.</dd></div>
+  <div><dt>Home Assistant báo màn ngoại tuyến</dt><dd>Trên màn vẫn điều khiển được thì cổng 8766 tới màn đang bị chặn. Không thì nhập lại địa chỉ của màn ở mục Cấu hình lại. <a href="/home-assistant/">Hướng dẫn Home Assistant</a></dd></div>
+  <div><dt>Màn không vào được mạng mới</dt><dd>Đổi bảo mật của mạng sang WPA2, bật băng 2,4 GHz.</dd></div>
+ </dl>
+</section>
+</main>
+<footer class="chan">
+ <nav aria-label="Cuối trang">
+  <div><h2>Tải về</h2><a href="/lumioflasher/">LumioFlasher cho Windows</a><a href="https://github.com/Felix-Nguyen05/lumio-ha/releases/latest/download/lumio_panel.zip">Tích hợp Home Assistant (ZIP)</a><a href="/tro-ly-ai/">Skill cho AI Agent</a><a href="/lumioflasher/#rom">ROM Lumio 1.2.1</a></div>
+  <div><h2>Hướng dẫn</h2><a href="/lumioflasher/#nap">Cài Lumio lên máy</a><a href="/home-assistant/">Cài và ghép Home Assistant</a><a href="/huong-dan/">Dùng từng tính năng</a><a href="/mang-wifi/">Tách mạng Wi-Fi</a><a href="/#cap-nhat">Cập nhật lên bản mới</a><a href="/#hoi">Hỏi đáp</a></div>
+  <div><h2>Lumio</h2><a href="/co-gi-moi/">Mọi thay đổi qua từng bản</a><a href="/#thu">Chạm thử giao diện</a><a href="/may-ho-tro/">Máy Sunmi hỗ trợ</a><a href="/#vo">Vỏ gắn tường</a><a href="/may/">Máy của tôi</a></div>
+  <div><h2>Liên hệ</h2><a href="https://felixnguyen.tech/gop-y-lumio/">Báo lỗi, góp ý</a><a href="https://felixnguyen.tech/">Felix Nguyễn</a><a href="https://github.com/Felix-Nguyen05">GitHub</a><a href="/quyen-rieng-tu/">Quyền riêng tư</a></div>
+ </nav>
+ <p>Lumio là dự án độc lập. Sunmi, Home Assistant và các tên hãng trên trang là của chủ sở hữu tương ứng.</p>
+</footer>
+</body>
+</html>

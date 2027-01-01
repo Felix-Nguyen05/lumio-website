@@ -114,7 +114,7 @@ ${LYDO[S.tt] ? `<p class="lydo">${I('ic_sys_info', 26)}${t(LYDO[S.tt])}</p>` : `
 }
 const vCaiDat = () => `<div class="man nenco">${dauTrang(t('packs_settings_title'), '', 'man:home')}<nav class="cdm cuonm">${MUC.map(([k, i, x]) => `<button class="cm ${k === S.muc ? 'on' : ''}" data-a="muc:${k}" ${k === 'giaodien' && soMoi() && !S.daXem ? `aria-label="${V(x)}, ${t('packs_new_n', soMoi())}"` : ''}>${I(i, 31)}<b>${V(x)}</b>${k === 'giaodien' && soMoi() && !S.daXem ? '<i class="cmoi"></i>' : ''}</button>`).join('')}</nav><section class="cdth">${S.muc === 'giaodien' ? giaoDien() : hangMuc(S.muc) || `<p class="lydo">${V(['Mục này không có trong bản mô phỏng', 'Not included in this simulation'])}</p>`}</section></div>`;
 const dauTrang = (ten, phai, a) => `<header class="dau"><button class="tron" data-a="${a}" aria-label="${t('packs_back')}">${I('ic_ui_chevron_left', 36)}</button><h1>${ten}</h1><span class="gian"></span>${phai}</header>`;
-const chuSk = g => ({ loading: ['', t('packs_st_loading', S.tai?.pct)], failed: ['ic_ui_warning', t('packs_st_failed'), 'canh'], hong: ['ic_ui_warning', t(cai(g) ? 'packs_st_upd_bad' : 'packs_st_bad'), 'canh'], revoked: ['ic_ui_warning', t('packs_st_revoked'), 'canh'], dropped: ['ic_sys_info', t('packs_st_dropped')], gone: ['', t('packs_st_gone')], need: ['ic_sys_info', t('packs_st_need', '1.2.0')], notnow: ['', t('packs_not_now')] })[sk(g)] || (cai(g) && S.cap[g.id] === 1 ? ['ic_sys_update', t('packs_st_update'), 'nhan'] : null);
+const chuSk = g => ({ loading: ['', t('packs_st_loading', S.tai?.pct)], failed: ['ic_ui_warning', t('packs_st_failed'), 'canh'], hong: ['ic_ui_warning', t(cai(g) ? 'packs_st_upd_bad' : 'packs_st_bad'), 'canh'], revoked: ['ic_ui_warning', t('packs_st_revoked'), 'canh'], dropped: ['ic_sys_info', t('packs_st_dropped')], gone: ['', t('packs_st_gone')], need: ['ic_sys_info', t('packs_st_need', '1.2.1')], notnow: ['', t('packs_not_now')] })[sk(g)] || (cai(g) && S.cap[g.id] === 1 ? ['ic_sys_update', t('packs_st_update'), 'nhan'] : null);
 const nhanO = g => { const e = chuSk(g), d = ([i, c, l = '']) => `<em class="tt ${l}">${i ? I(i, 20) : ''}${c}</em>`; return `<span class="haidong">${dung(g) ? d(['ic_ui_check', t('packs_st_using'), 'dung']) : ''}${e ? d(e) : dung(g) ? '' : d(['', cai(g) ? t('packs_st_ready') : t('packs_size', mb(g))])}</span>`; };
 const oGoi = g => { const e = sk(g); return `<button class="og ${!cai(g) && (e === 'need' || e === 'notnow') || e === 'revoked' ? 'mo' : ''} ${dung(g) ? 'dang' : ''}" data-a="goi:${g.id}">${hinhGoi(g, 389)}${e === 'loading' ? `<span class="tien"><i data-css="width:${S.tai.pct}%"></i></span>` : ''}<span class="chan"><span><b>${V(g.name)}${S.moi[g.id] && !cai(g) ? `<i class="moi">${t('packs_st_new')}</i>` : ''}</b><small>${t(g.type === 'icons' ? 'packs_type_icons' : 'packs_type_theme')}</small></span>${nhanO(g)}</span></button>`; };
 const kieuThe = () => ['a', 'b', 'c'].map(k => `<div class="og ks"><div class="khungthu k${k}" data-css="width:389px;height:219px">${k === 'a' ? `<span class="mvat">${veBo('khoi', 'ic_dev_fan', 130)}</span><b>2<small>/3</small></b>` : k === 'b' ? '<b class="lon">26°</b><i class="vach"></i>' : '<i class="doi1"></i><i class="doi2"></i><b>38</b>'}</div><span class="chan"><span><b>${t('packs_style_' + k)}</b><small>${t('packs_tiles_builtin')}</small></span></span></div>`).join('');
@@ -138,7 +138,7 @@ function duoi(g) {
   const tai = (a, chu, c, ...x) => ban ? N('', 'packs_busy', 'khoa') : N(a, chu, c + k, ...x);
   const kq = S.cho ? cau('packs_err_wait') : '', doi = !S.cho && !dung(g);
   if (!co) {
-    if (e === 'need') return { nut: kq + cau('packs_st_need', ['1.2.0']) + moCn('chinh') };
+    if (e === 'need') return { nut: kq + cau('packs_st_need', ['1.2.1']) + moCn('chinh') };
     if (e === 'notnow') return { nut: kq + cau('packs_not_now', [], 'packs_not_now_d') + N('thulai', 'packs_retry') };
     if (e === 'day') return { nut: kq + cau('packs_err_space', [so1(.3)], 'packs_err_space_d', 0) + N('loc:mine', 'packs_go_mine', 'chinh') };
     if (e === 'hong') return { nut: kq + cau('packs_err_bad', [], 'packs_err_bad_d', 0) };
@@ -146,9 +146,9 @@ function duoi(g) {
   }
   const cn = c => cap !== 1 || e === 'hong' ? '' : e === 'day' ? N('loc:mine', 'packs_go_mine', c) : e === 'failed' ? tai('capnhat', 'packs_retry', c) : tai('capnhat', 'packs_update', c, mb(g));
   if (e === 'revoked') return { nut: kq + cau('packs_st_revoked', [], 'packs_revoked_d', 0) + cn('chinh') + go };
-  if (e === 'need') return { nut: kq + cau('packs_st_need', ['1.2.0']) + moCn('chinh') + go };
+  if (e === 'need') return { nut: kq + cau('packs_st_need', ['1.2.1']) + moCn('chinh') + go };
   if (e === 'dropped') return { nut: kq + cau('packs_st_dropped', [], 'packs_dropped_d') + (cap === 1 ? cn('chinh') + N('dung', 'packs_use', k) : N('dung', 'packs_use', 'chinh' + k)) + go, doi: doi && cap !== 1 };
-  const bao = e === 'failed' ? cau('packs_st_failed', [], '', 0) : e === 'day' ? cau('packs_err_space', [so1(.3)], 'packs_err_space_d', 0) : e === 'hong' ? cau('packs_err_upd_bad', [], 'packs_err_upd_bad_d', 0) : cap === 'can' ? cau('packs_upd_need', ['1.2.0']) : e === 'gone' ? `<p class="yen gon">${t('packs_st_gone')}</p>` : '';
+  const bao = e === 'failed' ? cau('packs_st_failed', [], '', 0) : e === 'day' ? cau('packs_err_space', [so1(.3)], 'packs_err_space_d', 0) : e === 'hong' ? cau('packs_err_upd_bad', [], 'packs_err_upd_bad_d', 0) : cap === 'can' ? cau('packs_upd_need', ['1.2.1']) : e === 'gone' ? `<p class="yen gon">${t('packs_st_gone')}</p>` : '';
   const them = cap === 'can' ? moCn('') : cn(dung(g) ? 'chinh' : '');
   return { nut: kq + bao + (dung(g) ? them + roi + go : N('dung', 'packs_use', 'chinh' + k) + (them || (bao && e !== 'gone' ? '' : N('thu', 'packs_try_again', k))) + go), doi };
 }

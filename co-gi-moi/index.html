@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self' blob:; font-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types lumio">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Lumio có gì mới: mọi thay đổi từ 1.0.0 tới 1.2.0</title>
-<meta name="description" content="Mọi điểm mới của Lumio từ bản 1.0.0 tới 1.2.0: giao diện trên tường, trợ lý, bộ thẻ, theme theo dịp, tích hợp Home Assistant và LumioFlasher, kèm ngày phát hành.">
+<title>Lumio có gì mới: mọi thay đổi từ 1.0.0 tới 1.2.1</title>
+<meta name="description" content="Mọi điểm mới của Lumio từ bản 1.0.0 tới 1.2.1: báo khói gas, gọi thoại giữa các màn, hẹn giờ bằng giọng nói, thẻ điện mặt trời, tích hợp Home Assistant và LumioFlasher, kèm ngày phát hành.">
 <link rel="canonical" href="https://lumio.felixnguyen.tech/co-gi-moi/">
 <link rel="alternate" hreflang="vi" href="https://lumio.felixnguyen.tech/co-gi-moi/">
 <link rel="alternate" hreflang="en" href="https://lumio.felixnguyen.tech/en/whats-new/">
 <link rel="alternate" hreflang="x-default" href="https://lumio.felixnguyen.tech/co-gi-moi/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Lumio có gì mới">
-<meta property="og:image" content="https://lumio.felixnguyen.tech/anh/link-co-gi-moi-vi-1.jpg">
+<meta property="og:image" content="https://lumio.felixnguyen.tech/anh/link-co-gi-moi-vi-2.jpg">
 <meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:alt" content="Ba màn Lumio với thẻ ngữ cảnh có tranh, mặt đồng hồ và bảng kéo xuống">
+<meta property="og:image:alt" content="Ba màn Lumio: báo khói, chọn kiểu nhà cho thẻ điện mặt trời, gọi thoại với phòng bếp">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="color-scheme" content="dark light">
@@ -26,26 +26,70 @@
 <link rel="icon" href="/anh/icon-192.png" sizes="192x192" type="image/png">
 <link rel="icon" href="/anh/icon-lumio.svg" sizes="any" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/anh/icon-180.png">
-<link rel="stylesheet" href="/site.css?v=e2fc4112">
+<link rel="stylesheet" href="/site.css?v=cb52a0c5">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumio", "item": "https://lumio.felixnguyen.tech/"}, {"@type": "ListItem", "position": 2, "name": "Có gì mới", "item": "https://lumio.felixnguyen.tech/co-gi-moi/"}]}]}</script>
 </head>
 <body>
 <a class="nhay" href="#chinh">Tới nội dung chính</a>
 <header class="dau">
  <a class="logo" href="/"><img src="/anh/mark.svg" alt="" width="34" height="36"><img src="/anh/wordmark.svg" alt="Lumio" width="140" height="30"></a>
- <nav aria-label="Trang chính"><a href="/lumioflasher/">LumioFlasher</a><a href="/home-assistant/">Home Assistant</a><a href="/tro-ly-ai/">Skill cho AI</a><a href="/#vo">Vỏ máy</a><a href="/co-gi-moi/" aria-current="page">Có gì mới</a></nav>
+ <nav aria-label="Trang chính"><a href="/lumioflasher/">LumioFlasher</a><a href="/home-assistant/">Home Assistant</a><a href="/huong-dan/">Hướng dẫn</a><a href="/tro-ly-ai/">Skill cho AI</a><a href="/co-gi-moi/" aria-current="page">Có gì mới</a></nav>
  <a class="tieng rong" href="/may/">Máy của tôi</a>
  <a class="tieng rong" href="/en/whats-new/" hreflang="en" lang="en">English</a>
  <a class="nut nuttai" href="/#tai">Tải về</a>
- <details class="menu"><summary>Menu</summary><div><a href="/lumioflasher/">LumioFlasher: cài Lumio lên máy</a><a href="/home-assistant/">Tích hợp Home Assistant</a><a href="/tro-ly-ai/">Skill cho AI Agent</a><a href="/#theme">Theme và màn chờ</a><a href="/may-ho-tro/">Máy Sunmi hỗ trợ</a><a href="/#vo">Vỏ gắn tường</a><a href="/co-gi-moi/">Có gì mới</a><a href="/#hoi">Hỏi đáp</a><a href="/may/">Máy của tôi</a><a href="/en/whats-new/" hreflang="en" lang="en">English</a></div></details>
+ <details class="menu"><summary>Menu</summary><div><a href="/lumioflasher/">LumioFlasher: cài Lumio lên máy</a><a href="/home-assistant/">Tích hợp Home Assistant</a><a href="/huong-dan/">Hướng dẫn từng tính năng</a><a href="/tro-ly-ai/">Skill cho AI Agent</a><a href="/#theme">Theme và màn chờ</a><a href="/may-ho-tro/">Máy Sunmi hỗ trợ</a><a href="/#vo">Vỏ gắn tường</a><a href="/co-gi-moi/">Có gì mới</a><a href="/#hoi">Hỏi đáp</a><a href="/may/">Máy của tôi</a><a href="/en/whats-new/" hreflang="en" lang="en">English</a></div></details>
 </header>
 <main id="chinh" class="van nhatky">
 <h1>Lumio đã đổi những gì</h1>
 <p class="gt">Mọi điểm mới từ bản chính thức đầu tiên tới nay, mới nhất ở trên. Phần nào mới thử trong máy ảo đều ghi rõ.</p>
-<ul class="mucluc"><li><a href="#v120">1.2.0</a></li><li><a href="#v111">1.1.1</a></li><li><a href="#v110">1.1.0</a></li><li><a href="#v100">1.0.0</a></li><li><a href="#ha">Home Assistant</a></li><li><a href="#skill">Skill cho AI</a></li><li><a href="#kho">Kho giao diện</a></li><li><a href="#flasher">LumioFlasher</a></li></ul>
+<ul class="mucluc"><li><a href="#v121">1.2.1</a></li><li><a href="#v120">1.2.0</a></li><li><a href="#v111">1.1.1</a></li><li><a href="#v110">1.1.0</a></li><li><a href="#v100">1.0.0</a></li><li><a href="#ha">Home Assistant</a></li><li><a href="#skill">Skill cho AI</a></li><li><a href="#kho">Kho giao diện</a></li><li><a href="#flasher">LumioFlasher</a></li></ul>
+
+<article id="v121"><h2>Lumio 1.2.1</h2><p class="ban">02/01/2027, cho V1s và P1 (4G)</p>
+ <img src="/anh/d-khoi-vi.webp" width="1280" height="720" alt="Màn đỏ báo Có khói ở bếp, với nút Đã biết">
+ <div class="cot">
+ <div><h3>An toàn</h3><ul>
+  <li>Báo khói, gas, khí CO, rò nước: mọi màn sáng lên và kêu lặp lại tới khi có người bấm Đã biết. Bật sẵn, kêu cả trong giờ yên lặng, tắt ở Cài đặt, Âm thanh. Đây là lời nhắc thêm, không thay đầu báo cháy.</li>
+  <li>Mở cổng, mở cửa ngay trên hình camera, giữ nút một giây.</li>
+  <li>Khóa chạm 30 giây để lau màn.</li></ul></div>
+ <div><h3>Gọi, hẹn giờ, đêm và sáng</h3><ul>
+  <li>Gọi thoại giữa các màn Lumio trong nhà. Tắt sẵn, micro chỉ mở khi bạn gọi hoặc bấm Nghe.</li>
+  <li>Hẹn giờ bằng giọng nói, đồng hồ đếm ngược nằm trên màn chính.</li>
+  <li>Đèn ngủ ba màu, báo thức sáng dần như bình minh.</li>
+  <li>Mã QR cho khách vào Wi-Fi.</li></ul></div>
+ <div><h3>Màn chính và thẻ</h3><ul>
+  <li>Chạm vào thẻ để mở to: 24 giờ vừa qua, điện, pin, chế độ. Chọn được loại thẻ nào chạm vào thì mở.</li>
+  <li>Chữ có năm kiểu, bốn cỡ tới 145%, bốn độ đậm.</li>
+  <li>Thẻ hẹn giờ, danh sách chọn, cảm biến CO₂, pin và bộ nhớ trong.</li>
+  <li>Lịch theme theo dịp, thêm được sinh nhật âm lịch hoặc dương lịch.</li></ul></div>
+ <div><h3>Điện và thiết bị</h3><ul>
+  <li>Thẻ Điện mặt trời tự sắp: tám kiểu nhà, màu tường, màu mái, chọn số nào hiện, điện chạy đúng chiều.</li>
+  <li>Đọc thẳng biến tần Luxpower qua Wi-Fi, không cần Home Assistant. Thử nghiệm, chưa thử với biến tần thật.</li>
+  <li>Trang Thiết bị Tuya chạy trong mạng nhà. Thử nghiệm, chưa thử với thiết bị thật.</li>
+  <li>Ghép loa Bluetooth để nghe nhạc, tắt sẵn. Đã thử với loa thật trên V1s Ver 2, các đời khác chưa thử.</li></ul></div>
+ <div><h3>Cài đặt và giữ máy</h3><ul>
+  <li>Cài đặt xếp lại thành bảy nhóm, chạm nhóm nào thì các trang con mở ngay bên dưới.</li>
+  <li>Hướng dẫn từng bước chỉ ngay trên màn chỗ có phần mới, bỏ qua được.</li>
+  <li>Tự kiểm tra cảm ứng, loa, micro, camera, Wi-Fi, nguồn và nhiệt trong chưa đầy một phút.</li>
+  <li>Tự giữ một địa chỉ IP cố định trong nhà, bật sẵn trên cả bốn đời máy. Muốn để router cấp như trước thì đổi ngay trên màn.</li>
+  <li>Máy nào đã mất số MAC của nhà máy nay giữ một số MAC Wi-Fi cố định, ở cả bốn đời máy. Router sẽ thấy máy như một thiết bị mới đúng một lần: có đặt địa chỉ hay lọc theo MAC thì làm lại. Phần khởi động mới này đã chạy trên V1s Ver 2 và P1 (4G) Ver 1 thật, hai đời kia mới thử trong máy ảo.</li>
+  <li>Máy còn gắn pin xem được phần trăm pin. Tắt sẵn, muốn bật phải đọc cảnh báo và nhập mã PIN.</li>
+  <li>Sao lưu thẻ và cài đặt để đổi máy, không lưu mã PIN và Wi-Fi.</li>
+  <li>Cập nhật tích hợp Lumio của Home Assistant ngay từ màn, có hỏi mã PIN.</li>
+  <li>Chương trình Beta cho ai muốn dùng bản thử sớm. Vào đó thì máy gửi nhật ký hệ thống về Lumio sau khi che mật khẩu và thông tin riêng. Rời lúc nào cũng được.</li></ul></div>
+ <div><h3>Đã sửa</h3><ul>
+  <li>Bấm công tắc, đèn, điều hòa chỉ còn kêu một tiếng.</li>
+  <li>Ngôn ngữ đã chọn trong Cài đặt được giữ nguyên sau khi khởi động lại.</li>
+  <li>Màn chờ có cảnh động vẽ ít hơn và đứng yên khi máy nóng.</li>
+  <li>Nút Khởi động lại trong Cài đặt chạy được, không còn báo ROM chưa cho phép.</li>
+  <li>Tắt máy, khởi động lại và cập nhật có màn của Lumio thay cho hộp trắng cũ. Riêng lần lên 1.2.1 vẫn thấy hộp cũ một lần cuối.</li>
+  <li>Cắm điện là vào thẳng Lumio. V1s Ver 2 lên sau khoảng 30 giây, trước là 50, đo một lần trên máy thật. Các đời khác chưa đo.</li></ul></div>
+ </div>
+ <p class="ban">Bản này đã chạy trên một máy V1s Ver 2 và một máy P1 (4G) Ver 1 thật, thời gian thử ngắn. V1s Ver 1 và P1 (4G) Ver 2 mới thử trong máy ảo, chưa chạy trên máy thật. Phần nào dùng tới Home Assistant thì cần tích hợp từ 0.9.0.</p>
+ <p class="hang"><a class="nut" href="/#cap-nhat">Cách lên 1.2.1</a><a class="nut vienn" href="/huong-dan/">Hướng dẫn dùng từng tính năng</a><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-releases/releases">Ghi chú đầy đủ trên GitHub</a></p>
+</article>
 
 <article id="v120"><h2>Lumio 1.2.0</h2><p class="ban">01/01/2027, cho V1s và P1 (4G)</p>
- <img src="/anh/m-keo-vi.webp" width="1280" height="646" alt="Bảng kéo xuống mới: độ sáng, âm lượng, đèn, điều hòa, rèm, quạt, khóa cửa">
+ <img src="/anh/m-keo-120-vi.webp" width="1280" height="646" loading="lazy" alt="Bảng kéo xuống mới: độ sáng, âm lượng, đèn, điều hòa, rèm, quạt, khóa cửa">
  <div class="cot">
  <div><h3>Màn chính</h3><ul>
   <li>Bảng kéo xuống tự xếp: chọn đèn, rèm, ngữ cảnh, đổi chỗ và đổi cỡ từng ô.</li>
@@ -71,7 +115,7 @@
   <li>Máy đã đăng ký báo tình trạng khoảng 5 phút một lần, trước đây khoảng mỗi giờ.</li></ul></div>
  </div>
  <p class="ban">Đã chạy trên máy V1s Ver 2 thật, và một máy P1 (4G) Ver 2 thật đã lên bản này qua mạng. Thời gian thử còn ngắn. V1s Ver 1 và P1 (4G) Ver 1 mới kiểm trên máy tính và máy ảo.</p>
- <p class="hang"><a class="nut" href="/#cap-nhat">Cách lên 1.2.0</a><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-releases/releases">Ghi chú đầy đủ trên GitHub</a></p>
+ <p class="hang"><a class="nut vienn" href="https://github.com/Felix-Nguyen05/lumio-releases/releases/tag/v1.2.0">Ghi chú đầy đủ trên GitHub</a></p>
 </article>
 
 <article id="v111"><h2>Lumio 1.1.1</h2><p class="ban">31/12/2026</p>
@@ -112,15 +156,17 @@
  <li>Đăng ký máy với Lumio để được hỗ trợ từ xa, mặc định tắt.</li></ul>
 </article>
 
-<article id="ha"><h2>Tích hợp Home Assistant</h2><p class="ban">0.9.0, 0.8.1 và 0.7.0 phát hành 01/01/2027, 0.6.0 phát hành 31/12/2026</p>
+<article id="ha"><h2>Tích hợp Home Assistant</h2><p class="ban">0.9.0 phát hành 01/01/2027, 0.8.1 và 0.7.0 phát hành 01/01/2027, 0.6.0 phát hành 31/12/2026</p>
  <h3>0.9.0</h3>
  <ul>
- <li>Nói ở một màn để nhắn cả nhà: “thông báo cả nhà xuống ăn cơm”. Các màn kia hiện chữ lớn và đọc to. Cần ứng dụng trên màn từ 1.2.0.</li>
- <li>Thiết bị Tuya chạy ngay trong mạng nhà, không qua máy chủ Tuya. Thử nghiệm, chưa thử đủ thiết bị thật.</li>
+ <li>Báo khói, gas, khí CO, rò nước trên mọi màn và điện thoại tới khi có người bấm Đã biết. Cần ứng dụng trên màn từ 1.2.1.</li>
+ <li>Hẹn giờ bằng giọng nói, cần Home Assistant 2026.12 trở lên. Nói ở một màn để nhắn cả nhà: các màn kia hiện chữ lớn và đọc to.</li>
  <li>Mỗi màn có một thực thể Trợ lý, để tự động hóa biết lúc nào có người đang nói với màn.</li>
- <li>Nhắc khi Home Assistant cũ hơn 2026.12.2, bản vá một lỗ hổng bảo mật nghiêm trọng.</li>
- <li>Quạt trần có hình riêng, và hình quạt chỉ quay cánh.</li></ul>
- <p class="ban">Ghi chú trên GitHub có thêm vài phần cần ứng dụng 1.2.1 trên màn. Trang này sẽ kể khi bản đó phát hành.</p>
+ <li>Sắp thẻ Điện mặt trời bằng kéo thả trên máy tính hoặc điện thoại, thấy ngay thẻ sẽ hiện trên màn ra sao.</li>
+ <li>Số của một hay nhiều biến tần Luxpower do màn đọc, và thiết bị Tuya chạy trong mạng nhà. Cả hai đang thử nghiệm.</li>
+ <li>Chạy bài tự kiểm tra máy và chụp màn hình của màn để gửi kèm khi báo lỗi. Chỗ nhập PIN và mật khẩu bị che.</li>
+ <li>Gửi số đếm cách dùng cho Lumio, chỉ khi bạn đồng ý.</li>
+ <li>Nhắc khi Home Assistant cũ hơn 2026.12.2, bản vá một lỗ hổng bảo mật nghiêm trọng.</li></ul>
  <h3>0.8.1</h3>
  <img class="rong" src="/anh/ha-sao-luu-vi.webp" width="1600" height="613" loading="lazy" alt="Mục Sao lưu trong Home Assistant: ba màn, mỗi màn có nút Lưu ngay và Khôi phục, bên dưới là Tải tệp về và Mở tệp đã tải">
  <ul><li>Home Assistant tự giữ bản lưu cài đặt và cách xếp thẻ của từng màn, mỗi ngày và sau mỗi lần sửa. Dùng được với Lumio từ 1.1.0.</li>
@@ -185,8 +231,8 @@
 </main>
 <footer class="chan">
  <nav aria-label="Cuối trang">
-  <div><h2>Tải về</h2><a href="/lumioflasher/">LumioFlasher cho Windows</a><a href="https://github.com/Felix-Nguyen05/lumio-ha/releases/latest/download/lumio_panel.zip">Tích hợp Home Assistant (ZIP)</a><a href="/tro-ly-ai/">Skill cho AI Agent</a><a href="/lumioflasher/#rom">ROM Lumio 1.2.0</a></div>
-  <div><h2>Hướng dẫn</h2><a href="/lumioflasher/#nap">Cài Lumio lên máy</a><a href="/home-assistant/">Cài và ghép Home Assistant</a><a href="/#cap-nhat">Cập nhật lên bản mới</a><a href="/#hoi">Hỏi đáp</a></div>
+  <div><h2>Tải về</h2><a href="/lumioflasher/">LumioFlasher cho Windows</a><a href="https://github.com/Felix-Nguyen05/lumio-ha/releases/latest/download/lumio_panel.zip">Tích hợp Home Assistant (ZIP)</a><a href="/tro-ly-ai/">Skill cho AI Agent</a><a href="/lumioflasher/#rom">ROM Lumio 1.2.1</a></div>
+  <div><h2>Hướng dẫn</h2><a href="/lumioflasher/#nap">Cài Lumio lên máy</a><a href="/home-assistant/">Cài và ghép Home Assistant</a><a href="/huong-dan/">Dùng từng tính năng</a><a href="/mang-wifi/">Tách mạng Wi-Fi</a><a href="/#cap-nhat">Cập nhật lên bản mới</a><a href="/#hoi">Hỏi đáp</a></div>
   <div><h2>Lumio</h2><a href="/co-gi-moi/">Mọi thay đổi qua từng bản</a><a href="/#thu">Chạm thử giao diện</a><a href="/may-ho-tro/">Máy Sunmi hỗ trợ</a><a href="/#vo">Vỏ gắn tường</a><a href="/may/">Máy của tôi</a></div>
   <div><h2>Liên hệ</h2><a href="https://felixnguyen.tech/gop-y-lumio/">Báo lỗi, góp ý</a><a href="https://felixnguyen.tech/">Felix Nguyễn</a><a href="https://github.com/Felix-Nguyen05">GitHub</a><a href="/quyen-rieng-tu/">Quyền riêng tư</a></div>
  </nav>
