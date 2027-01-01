@@ -93,7 +93,11 @@
     <div class="skkhoi" data-ai="khac"><p><b>AI khác.</b> AI không có mục skill vẫn dùng được, miễn là nó chạy lệnh được trên máy bạn. Giải nén tệp rồi dán câu này, thay phần trong ngoặc bằng chỗ bạn vừa giải nén.</p>
      <div class="skma"><p id="l-kh">Đọc tệp SKILL.md trong thư mục (đường dẫn tới lumio-ha-support) và làm theo để hỗ trợ nhà tôi.</p><button class="chep" type="button" data-chep="l-kh" hidden>Chép câu này</button></div></div>
    </li>
-   <li><h4>Mở lại AI rồi nói</h4><div class="skma"><p id="cau-kiem">Kiểm tra Home Assistant nhà tôi</p><button class="chep" type="button" data-chep="cau-kiem" hidden>Chép câu này</button></div></li>
+   <li><h4>Mở lại AI rồi gọi skill</h4>
+    <div class="skkhoi" data-ai="claude"><p><b>Claude Code gọi bằng lệnh gạch chéo.</b> Gõ lệnh, dấu cách, rồi gõ việc cần làm.</p>
+     <div class="skma"><code id="l-gc">/lumio-ha-support Kiểm tra Home Assistant nhà tôi</code><button class="chep" type="button" data-chep="l-gc" hidden>Chép lệnh</button></div>
+     <p>Không nhớ lệnh thì nói thẳng câu này, AI tự nhận ra skill.</p></div>
+    <div class="skma"><p id="cau-kiem">Kiểm tra Home Assistant nhà tôi</p><button class="chep" type="button" data-chep="cau-kiem" hidden>Chép câu này</button></div></li>
   </ol></div>
  <p class="an2" role="status" aria-live="polite" id="baochep" data-xong="Đã chép" data-hong="Không chép được, bạn bôi đen rồi chép tay"></p>
 </section>
@@ -157,7 +161,7 @@
 <section class="hoi" id="hoi" aria-labelledby="t-hoi">
  <div><h2 id="t-hoi">Trục trặc và câu hỏi</h2><p class="gt">Chưa thấy câu của bạn? Gửi cho Lumio, kèm ảnh màn hình nếu có.</p><p class="hang sklienhe"><a class="nut vienn" href="https://felixnguyen.tech/gop-y-lumio/">Gửi góp ý</a></p></div>
  <div>
-  <details><summary>AI nói không biết skill này</summary><p>Đóng hẳn AI rồi mở lại. Vẫn chưa được thì xem trong thư mục skill có đúng tệp lumio-ha-support/SKILL.md không. Giải nén bằng chuột hay sinh thừa một lớp thư mục trùng tên.</p></details>
+  <details><summary>AI nói không biết skill, hoặc không thấy lệnh gạch chéo</summary><p>Đóng hẳn AI rồi mở lại. Vẫn chưa được thì xem trong thư mục skill có đúng tệp lumio-ha-support/SKILL.md không. Giải nén bằng chuột hay sinh thừa một lớp thư mục trùng tên.</p></details>
   <details><summary>AI không tìm thấy Home Assistant</summary><p>Xem máy tính có chung mạng không, đừng ở Wi-Fi khách, và tắt VPN. Rồi chép địa chỉ bạn hay mở, ví dụ http://homeassistant.local:8123, gửi cho AI.</p></details>
   <details><summary>Đăng nhập xong vẫn báo thiếu quyền</summary><p>Tài khoản đó không phải quản trị. Nhờ chủ nhà đăng nhập, hoặc nâng quyền trong Home Assistant, mục Cài đặt, Người.</p></details>
   <details><summary>AI hỏi cài Python</summary><p>Công cụ của skill cần Python 3.9 trở lên. Máy chưa có thì AI hỏi bạn rồi cài giúp.</p></details>

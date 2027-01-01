@@ -93,7 +93,11 @@
     <div class="skkhoi" data-ai="khac"><p><b>Another AI.</b> An AI without skills works too, as long as it can run commands on your computer. Extract the file, then paste this and replace the part in brackets with where you extracted it.</p>
      <div class="skma"><p id="l-kh">Read SKILL.md in the folder (path to lumio-ha-support) and follow it to help with my home.</p><button class="chep" type="button" data-chep="l-kh" hidden>Copy this</button></div></div>
    </li>
-   <li><h4>Restart the AI and say</h4><div class="skma"><p id="cau-kiem">Check my Home Assistant</p><button class="chep" type="button" data-chep="cau-kiem" hidden>Copy this</button></div></li>
+   <li><h4>Restart the AI and call the skill</h4>
+    <div class="skkhoi" data-ai="claude"><p><b>Claude Code has a slash command.</b> Type the command, a space, then what you need.</p>
+     <div class="skma"><code id="l-gc">/lumio-ha-support Check my Home Assistant</code><button class="chep" type="button" data-chep="l-gc" hidden>Copy command</button></div>
+     <p>No need to remember the command. Say this and the AI finds the skill itself.</p></div>
+    <div class="skma"><p id="cau-kiem">Check my Home Assistant</p><button class="chep" type="button" data-chep="cau-kiem" hidden>Copy this</button></div></li>
   </ol></div>
  <p class="an2" role="status" aria-live="polite" id="baochep" data-xong="Copied" data-hong="Could not copy. Select the text and copy it yourself"></p>
 </section>
@@ -157,7 +161,7 @@
 <section class="hoi" id="hoi" aria-labelledby="t-hoi">
  <div><h2 id="t-hoi">Problems and questions</h2><p class="gt">Do not see yours? Send it to Lumio, with a screenshot if you have one.</p><p class="hang sklienhe"><a class="nut vienn" href="https://felixnguyen.tech/en/lumio-feedback/">Send feedback</a></p></div>
  <div>
-  <details><summary>The AI does not know the skill</summary><p>Close the AI completely and open it again. If that does not help, check that the skills folder contains lumio-ha-support/SKILL.md. Extracting by mouse often adds a second folder with the same name.</p></details>
+  <details><summary>The AI does not know the skill, or the slash command is missing</summary><p>Close the AI completely and open it again. If that does not help, check that the skills folder contains lumio-ha-support/SKILL.md. Extracting by mouse often adds a second folder with the same name.</p></details>
   <details><summary>The AI cannot find Home Assistant</summary><p>Make sure the computer is on the same network, not the guest Wi-Fi, and that any VPN is off. Then send the AI the address you normally open, such as http://homeassistant.local:8123.</p></details>
   <details><summary>I signed in but it says I need more rights</summary><p>That account is not an administrator. Ask the owner of the home to sign in, or change the role in Home Assistant under Settings, People.</p></details>
   <details><summary>The AI asks to install Python</summary><p>The skill’s tools need Python 3.9 or later. If your computer does not have it, the AI asks you and then installs it.</p></details>
