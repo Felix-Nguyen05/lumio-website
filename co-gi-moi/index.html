@@ -15,7 +15,7 @@
 <meta property="og:image" content="https://lumio.felixnguyen.tech/anh/chia-se-vi.jpg">
 <meta name="color-scheme" content="dark light">
 <link rel="icon" href="/anh/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/site.css?v=6eae7b61">
+<link rel="stylesheet" href="/site.css?v=e1b277ea">
 </head>
 <body>
 <a class="nhay" href="#chinh">Tới nội dung chính</a>
@@ -51,7 +51,7 @@
   <li>Đặt giờ tắt màn ban đêm, mặc định tắt.</li></ul></div>
  <div><h3>Theme và cả nhà</h3><ul>
   <li>Mười ba bộ theme theo dịp, tới ngày lễ máy tự đổi. Mới thử trong máy ảo.</li>
-  <li>Nhắn chữ giữa các màn, chế độ bảo trì, chép cài đặt từ màn này sang màn khác. Cần tích hợp 0.7.0. Nhắn chữ và chép giữa hai màn thật chưa được thử.</li>
+  <li>Nhắn chữ giữa các màn, chế độ bảo trì, chép cài đặt từ màn này sang màn khác. Cần tích hợp từ 0.7.0. Nhắn chữ và chép giữa hai màn thật chưa được thử.</li>
   <li>Máy đã đăng ký báo tình trạng khoảng 5 phút một lần, trước đây khoảng mỗi giờ.</li></ul></div>
  </div>
  <p class="ban">Đã chạy trên một máy V1s Ver 2 thật, thời gian thử còn ngắn. V1s Ver 1 và P1 (4G) mới kiểm trên máy tính và máy ảo.</p>
@@ -96,7 +96,14 @@
  <li>Đăng ký máy với Lumio để được hỗ trợ từ xa, mặc định tắt.</li></ul>
 </article>
 
-<article id="ha"><h2>Tích hợp Home Assistant</h2><p class="ban">0.7.0 phát hành 01/01/2027, 0.6.0 phát hành 31/12/2026</p>
+<article id="ha"><h2>Tích hợp Home Assistant</h2><p class="ban">0.8.1 và 0.7.0 phát hành 01/01/2027, 0.6.0 phát hành 31/12/2026</p>
+ <h3>0.8.1</h3>
+ <img class="rong" src="/anh/ha-sao-luu-vi.webp" width="1600" height="613" loading="lazy" alt="Mục Sao lưu trong Home Assistant: ba màn, mỗi màn có nút Lưu ngay và Khôi phục, bên dưới là Tải tệp về và Mở tệp đã tải">
+ <ul><li>Home Assistant tự giữ bản lưu cài đặt và cách xếp thẻ của từng màn, mỗi ngày và sau mỗi lần sửa. Dùng được với Lumio từ 1.1.0.</li>
+ <li>Máy hỏng thì ghép máy mới rồi khôi phục. Chuyển sang Home Assistant khác thì tải tệp về và mở ở bên kia, có bước xem trước và nút Hoàn tác. Khôi phục mới thử trong máy ảo.</li>
+ <li>Chọn giọng trợ lý trong một danh sách, nghe thử ngay trên điện thoại hay máy tính.</li>
+ <li>Nhà có nhiều màn: router đổi địa chỉ mạng thì Home Assistant tự tìm lại đúng màn, không đòi ghép lại.</li>
+ <li>Màn chính tự xếp không còn thẻ bị cắt ở mép.</li></ul>
  <div class="hamay"><img src="/anh/ha-rieng-vi.webp" width="780" height="1688" loading="lazy" alt="Trang riêng của một màn"><img src="/anh/ha-phong-vi.webp" width="780" height="1688" loading="lazy" alt="Trang Phòng khách"><img src="/anh/ha-man-vi.webp" width="780" height="1688" loading="lazy" alt="Trang Màn Lumio"></div>
  <div class="cot">
  <div><h3>0.7.0</h3><ul>
@@ -122,8 +129,10 @@
  <li>Tải và đổi ngay trên máy, hoặc đổi từ Home Assistant.</li></ul>
 </article>
 
-<article id="flasher"><h2>LumioFlasher 0.23.0</h2><p class="ban">01/01/2027</p>
- <ul><li>Hình và phim máy trong vỏ Lumio mới, chỉ từng động tác, khoanh sáng phím phải nhấn.</li>
+<article id="flasher"><h2>LumioFlasher 0.24.0</h2><p class="ban">0.24.0 và 0.23.0 phát hành 01/01/2027</p>
+ <ul><li>Tự báo khi có bản mới và cập nhật ngay trong ứng dụng, có kiểm chữ ký Lumio. Đang sao lưu hay nạp máy thì đợi xong mới cập nhật.</li>
+ <li>Đang dùng 0.23.0 trở về trước thì tải tay bản này một lần.</li>
+ <li>Hình và phim máy trong vỏ Lumio mới, chỉ từng động tác, khoanh sáng phím phải nhấn.</li>
  <li>Mỗi bước cho biết màn hình máy phải đang hiện gì.</li>
  <li>Máy còn vỏ Sunmi vẫn dùng được. P1 (4G) có phần nhắc riêng.</li>
  <li>Bản này đã qua kiểm thử tự động, chưa nạp thử trên máy thật.</li></ul>

@@ -15,7 +15,7 @@
 <meta property="og:image" content="https://lumio.felixnguyen.tech/anh/chia-se-en.jpg">
 <meta name="color-scheme" content="dark light">
 <link rel="icon" href="/anh/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/site.css?v=6eae7b61">
+<link rel="stylesheet" href="/site.css?v=e1b277ea">
 </head>
 <body>
 <a class="nhay" href="#chinh">Skip to content</a>
@@ -51,7 +51,7 @@
   <li>Set night hours for the screen to turn off. Off by default.</li></ul></div>
  <div><h3>Themes and the whole home</h3><ul>
   <li>Thirteen holiday sets that switch on by themselves. Tested only in a virtual machine so far.</li>
-  <li>Text messages between panels, maintenance mode, and copying settings from one panel to another. Needs integration 0.7.0. Messages and copying have not been tried between two real panels yet.</li>
+  <li>Text messages between panels, maintenance mode, and copying settings from one panel to another. Needs integration 0.7.0 or later. Messages and copying have not been tried between two real panels yet.</li>
   <li>Registered panels report their state about every 5 minutes; before, it was about every hour.</li></ul></div>
  </div>
  <p class="ban">It has run on one real V1s Ver 2, in a short test. The V1s Ver 1 and P1 (4G) builds have only been checked on a computer and in a virtual machine.</p>
@@ -96,7 +96,14 @@
  <li>Register a panel with Lumio for remote help. Off by default.</li></ul>
 </article>
 
-<article id="ha"><h2>Home Assistant integration</h2><p class="ban">0.7.0 on 1 January 2027, 0.6.0 on 31 December 2026</p>
+<article id="ha"><h2>Home Assistant integration</h2><p class="ban">0.8.1 and 0.7.0 on 1 January 2027, 0.6.0 on 31 December 2026</p>
+ <h3>0.8.1</h3>
+ <img class="rong" src="/anh/ha-sao-luu-en.webp" width="1600" height="613" loading="lazy" alt="The Backup section in Home Assistant: three panels, each with Back up now and Restore, and below them Download file and Open a file">
+ <ul><li>Home Assistant keeps a backup of each panel’s settings and cards, every day and after every change. Works with Lumio 1.1.0 or later.</li>
+ <li>If a panel breaks, pair a new one and restore. To move to another Home Assistant, download the file and open it there, with a preview and an Undo button. Restoring has only been tested in a virtual machine.</li>
+ <li>Choose the assistant’s voice from one list and hear it first on your phone or computer.</li>
+ <li>With several panels, Home Assistant finds the right one again when the router changes its address, and no longer asks you to pair it.</li>
+ <li>Cards are no longer cut at the edge of a home screen that arranges itself.</li></ul>
  <div class="hamay"><img src="/anh/ha-rieng-en.webp" width="780" height="1688" loading="lazy" alt="One panel’s own page"><img src="/anh/ha-phong-en.webp" width="780" height="1688" loading="lazy" alt="The Living room page"><img src="/anh/ha-man-en.webp" width="780" height="1688" loading="lazy" alt="The Lumio panels page"></div>
  <div class="cot">
  <div><h3>0.7.0</h3><ul>
@@ -122,8 +129,10 @@
  <li>Download and switch on the panel, or from Home Assistant.</li></ul>
 </article>
 
-<article id="flasher"><h2>LumioFlasher 0.23.0</h2><p class="ban">1 January 2027</p>
- <ul><li>Pictures and films of the panel in the new Lumio case show every move and ring the keys to press.</li>
+<article id="flasher"><h2>LumioFlasher 0.24.0</h2><p class="ban">0.24.0 and 0.23.0 on 1 January 2027</p>
+ <ul><li>Tells you about a new version and updates itself inside the app, after checking Lumio’s signature. It waits while a backup or an install is running.</li>
+ <li>On 0.23.0 or older, download this version by hand once.</li>
+ <li>Pictures and films of the panel in the new Lumio case show every move and ring the keys to press.</li>
  <li>Each step tells you what the panel’s own screen should show.</li>
  <li>It still supports panels in the Sunmi case, and the P1 (4G) gets its own reminders.</li>
  <li>This version passed automated tests and has not installed a real device yet.</li></ul>
