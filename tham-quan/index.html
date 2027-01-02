@@ -32,13 +32,13 @@
 <link rel="apple-touch-icon" href="/anh/icon-180.png">
 <link rel="preload" href="/phong/lumio-regular.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" as="image" href="/anh/nha-thong-minh-hoang-hon-1600.webp" imagesrcset="/anh/nha-thong-minh-hoang-hon-800.webp 800w, /anh/nha-thong-minh-hoang-hon-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
-<link rel="stylesheet" href="/site.css?v=08e17c93">
+<link rel="stylesheet" href="/site.css?v=c2c0673b">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumio", "item": "https://lumio.felixnguyen.tech/"}, {"@type": "ListItem", "position": 2, "name": "Nhà tham quan 3D", "item": "https://lumio.felixnguyen.tech/tham-quan/"}]}, {"@type": "WebApplication", "@id": "https://lumio.felixnguyen.tech/tham-quan/#app", "name": "Nhà tham quan Lumio", "applicationCategory": "MultimediaApplication", "operatingSystem": "Web", "browserRequirements": "WebGL 2", "description": "Căn nhà thông minh 3D chạy trong trình duyệt: đi từng phòng, điều khiển thiết bị, xem tháo lắp màn Lumio", "screenshot": "https://lumio.felixnguyen.tech/anh/nha-thong-minh-hoang-hon-1600.webp", "url": "https://lumio.felixnguyen.tech/tham-quan/", "inLanguage": ["vi", "en"], "author": {"@id": "https://lumio.felixnguyen.tech/#felix"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "VND"}}, {"@type": "FAQPage", "@id": "https://lumio.felixnguyen.tech/tham-quan/#hoi", "inLanguage": "vi", "mainEntity": [{"@type": "Question", "name": "Xem nhà 3D này có cần cài gì không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Trang chạy thẳng trong Chrome, Edge, Firefox hoặc Safari bản mới, trên máy tính, máy tính bảng và điện thoại. Trình duyệt quá cũ không có WebGL 2 thì trang sẽ báo rõ."}}, {"@type": "Question", "name": "Trên điện thoại chạy chậm thì làm sao?", "acceptedAnswer": {"@type": "Answer", "text": "Bấm dấu ? ở góc trên, chọn Chất lượng hình rồi chọn Nhẹ. Đóng bớt thẻ và ứng dụng khác cũng giúp cảnh mượt hơn. Máy tính có card đồ họa nên chọn Cao để thấy đẹp nhất."}}, {"@type": "Question", "name": "Bấm trong nhà này có ảnh hưởng tới nhà thật của tôi không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Mọi thiết bị đều là mẫu và chỉ sống trong trang này. Trang không hỏi tài khoản, không nối với Home Assistant của bạn."}}, {"@type": "Question", "name": "Trang có thu tiếng nói của tôi không?", "acceptedAnswer": {"@type": "Answer", "text": "Lumio không thu và không lưu. Nếu bạn bấm micro để ra lệnh, trình duyệt sẽ tự nghe và đổi thành chữ, có trình duyệt gửi tiếng nói tới hãng làm ra nó để làm việc này. Không muốn vậy thì gõ câu lệnh."}}, {"@type": "Question", "name": "Màn Lumio thật có điều khiển được như trong cảnh không?", "acceptedAnswer": {"@type": "Answer", "text": "Có, với thiết bị đã có trong Home Assistant: đèn, rèm, điều hòa, quạt, khóa, loa và tivi. Cảnh 3D vẽ lại giao diện của màn thật, vài chi tiết có thể khác với bản đang phát hành."}}]}]}</script>
 </head>
 <body class="sk fl tq">
 <a class="nhay" href="#chinh">Tới nội dung chính</a>
 <header class="dau">
- <a class="logo" href="/" aria-label="Lumio"><img src="/anh/mark.svg" alt="" width="34" height="36"><img src="/anh/wordmark.svg" alt="Lumio" width="140" height="30"></a>
+ <a class="logo" href="/" aria-label="Lumio"><picture><source media="(max-width: 36rem) and (prefers-color-scheme: light)" srcset="/anh/lumio-bieu-trung-mau-nen-sang.svg" width="34" height="36"><source media="(max-width: 36rem)" srcset="/anh/lumio-bieu-trung-mau-nen-toi.svg" width="34" height="36"><source media="(prefers-color-scheme: light)" srcset="/anh/lumio-ngang-mau-nen-sang.svg"><img src="/anh/lumio-ngang-mau-nen-toi.svg" alt="" width="130" height="40"></picture></a>
  <nav aria-label="Trang chính"><a href="/lumioflasher/">LumioFlasher</a><a href="/home-assistant/">Home Assistant</a><a href="/huong-dan/">Hướng dẫn</a><a href="/tro-ly-ai/">Skill cho AI</a><a href="/co-gi-moi/">Có gì mới</a></nav>
  <a class="tieng rong" href="/may/">Máy của tôi</a>
  <a class="tieng rong" href="/en/smart-home-tour/" hreflang="en" lang="en">English</a>
@@ -50,6 +50,7 @@
 
 <section class="tqmo">
  <img src="/anh/nha-thong-minh-hoang-hon-800.webp" srcset="/anh/nha-thong-minh-hoang-hon-800.webp 800w, /anh/nha-thong-minh-hoang-hon-1600.webp 1600w" sizes="100vw" width="1600" height="900" fetchpriority="high" alt="Căn nhà thông minh hai tầng lúc hoàng hôn, đèn trong nhà và ngoài sân đã bật">
+ <p class="ban tqnhan">Hình dựng 3D</p>
  <div class="loi">
   <h1>Tham quan nhà thông minh Lumio bằng 3D</h1>
   <p>Đi từ cổng vào từng phòng, chạm vào màn trên tường và xem đèn, rèm, điều hòa đổi theo. Chạy ngay trong trình duyệt, không cần cài.</p>
@@ -61,6 +62,7 @@
 <section class="tqphong" aria-labelledby="t-phong">
  <h2 id="t-phong">Đi qua từng phòng</h2>
  <p class="gt">Bấm nút chạy để đi hết nhà trong khoảng một phút rưỡi. Thích chỗ nào thì dừng lại, bấm Tự đi và bước quanh như đang ở đó.</p>
+ <p class="ban tqghi">Các hình dưới đây là hình dựng 3D.</p>
  <ul>
   <li><img src="/anh/nha-san-vuon-800.webp" srcset="/anh/nha-san-vuon-800.webp 800w, /anh/nha-san-vuon-1600.webp 1600w" sizes="(max-width: 45rem) 100vw, 50vw" width="1600" height="900" loading="lazy" alt="Nhìn từ trên cao xuống sân vườn, hồ bơi và căn nhà hai tầng có dàn pin trên mái"><h3>Sân vườn</h3><p>Cổng tự mở khi bạn về tới. Đèn lối đi sáng lên lúc trời tối.</p></li>
   <li><img src="/anh/nha-phong-khach-800.webp" srcset="/anh/nha-phong-khach-800.webp 800w, /anh/nha-phong-khach-1600.webp 1600w" sizes="(max-width: 45rem) 100vw, 50vw" width="1600" height="900" loading="lazy" alt="Phòng khách ban ngày, cửa kính mở ra vườn"><h3>Phòng khách</h3><p>Điều hòa, tivi, rèm, quạt, loa và đèn đều nằm trên một màn.</p></li>
@@ -72,6 +74,7 @@
 <section class="tqphan" id="phan" aria-labelledby="t-phan">
  <h2 id="t-phan">Tám phần để tự tay thử</h2>
  <p class="gt">Bấm một phần là vào thẳng chỗ đó trong nhà.</p>
+ <p class="ban tqghi">Các hình dưới đây là hình dựng 3D.</p>
  <ul>
   <li><a href="/demo/nha/#dk"><img src="/anh/nha-man-lumio-800.webp" srcset="/anh/nha-man-lumio-800.webp 800w, /anh/nha-man-lumio-1600.webp 1600w" sizes="(max-width: 45rem) 100vw, (max-width: 75rem) 50vw, 25vw" width="1600" height="900" loading="lazy" alt="Màn Lumio trên tường phòng khách lúc chiều tối"><b>Chạm vào màn Lumio</b><span>Mỗi thẻ gửi lệnh tới một thiết bị trong nhà. Đèn sáng, rèm chạy, cổng mở ngay trước mắt.</span></a></li>
   <li><a href="/demo/nha/#dt"><img src="/anh/nha-dien-thoai-800.webp" srcset="/anh/nha-dien-thoai-800.webp 800w, /anh/nha-dien-thoai-1600.webp 1600w" sizes="(max-width: 45rem) 100vw, (max-width: 75rem) 50vw, 25vw" width="1600" height="900" loading="lazy" alt="Bàn tay cầm điện thoại điều khiển căn nhà"><b>Ra lệnh bằng điện thoại</b><span>Gõ hoặc nói tiếng Việt: “bật đèn phòng khách”. Màn trên tường đổi theo.</span></a></li>
