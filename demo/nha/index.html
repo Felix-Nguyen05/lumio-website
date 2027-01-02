@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self' blob:; font-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types lumio">
+<title>Nhà tham quan 3D | Lumio</title>
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#0d0e10">
+<meta property="og:title" content="Tham quan nhà thông minh Lumio bằng 3D">
+<meta property="og:description" content="Đi từng phòng, chạm vào màn trên tường, xem cả nhà đổi theo.">
+<meta property="og:image" content="https://lumio.felixnguyen.tech/anh/link-tham-quan-vi-2.jpg">
+<link rel="icon" href="/anh/icon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="/anh/icon-lumio.svg" sizes="any" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="nha.css?v=506dec20">
+</head>
+<body>
+<canvas id="canh" tabindex="0" aria-label="Cảnh 3D ngôi nhà và máy Lumio. Kéo để xoay, cuộn để phóng."></canvas>
+<div id="nhan" aria-hidden="true"></div>
+
+<header id="dau">
+  <nav id="che-do" role="tablist" aria-label="Phần mô phỏng">
+    <button role="tab" data-cd="tham">Tham quan</button>
+    <button role="tab" data-cd="thao">Tháo V1s</button>
+    <button role="tab" data-cd="ban">Lắp trên bàn</button>
+    <button role="tab" data-cd="tuong">Gắn lên tường</button>
+    <button role="tab" data-cd="mt">Máy tính</button>
+    <button role="tab" data-cd="dk">Điều khiển</button>
+    <button role="tab" data-cd="dt">Điện thoại</button>
+    <button role="tab" data-cd="bay">Flycam</button>
+    <button role="tab" data-cd="lk">Linh kiện</button>
+  </nav>
+  <div id="gio" role="group" aria-label="Thời điểm trong ngày">
+    <button data-gio="ngay">Ngày</button><button data-gio="chieu">Chiều tối</button><button data-gio="dem">Đêm</button>
+  </div>
+</header>
+
+<section id="the" aria-live="polite"></section>
+<aside id="cat" hidden></aside>
+<div id="di" hidden aria-label="Nút di chuyển"><button data-di="t" aria-label="Tiến">↑</button><button data-di="l" aria-label="Sang trái">←</button><button data-di="s" aria-label="Lùi">↓</button><button data-di="p" aria-label="Sang phải">→</button></div>
+
+<footer id="chan" hidden>
+  <button id="truoc" aria-label="Bước trước"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button id="chay" aria-label="Chạy"></button>
+  <button id="sau" aria-label="Bước sau"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  <div id="vach" role="slider" tabindex="0" aria-label="Tiến trình" aria-valuemin="0" aria-valuemax="100"></div>
+  <button id="toc" aria-label="Tốc độ">1×</button>
+</footer>
+
+<button id="tieng" aria-label="Bật tiếng"></button>
+<button id="hoi" aria-label="Về ngôi nhà này">?</button>
+<dialog id="ve">
+  <h2 tabindex="-1" autofocus>Về ngôi nhà này</h2>
+  <p>Vỏ, bo và linh kiện lấy từ bản vẽ thật của vỏ Lumio. Khung trước và ba phím đã in thử, dùng được, chưa đo trên bản in. Nắp lưng mới in mẫu nhỏ, đế tường và hộp nguồn chưa in thử.</p>
+  <ul>
+    <li>Căn nhà, đồ đạc và dụng cụ là minh họa. Bàn tay chỉ vẽ ở bước giữ phím nạp ROM và khi cầm điện thoại, các bước khác dụng cụ tự di chuyển.</li>
+    <li>Màn Lumio vẽ theo giao diện thật (1280 × 720). Nhà, thiết bị và số liệu trên màn là dữ liệu mẫu.</li>
+    <li>App trên điện thoại là giao diện tự vẽ cho cảnh này. Câu lệnh tiếng Việt chạy bằng bộ luật nhỏ ngay trong trang, không phải trợ lý thật của Lumio, và chỉ điều khiển cảnh này.</li>
+    <li>Nói bằng micro: phần nghe chữ do trình duyệt của bạn làm, có trình duyệt gửi tiếng nói tới hãng của nó để nhận chữ. Trang này không thu, không lưu tiếng nói. Trang chỉ nhớ mức hình và việc bật tiếng trong trình duyệt của bạn.</li>
+    <li>Máy Sunmi V1s dựng theo ảnh và video tháo máy thật, nhiều kích thước là ước lượng. Đường xoay và luồn cáp màn tính trên máy tính theo mô hình đó, chưa quay phim đối chiếu. Chưa có số đo nhiệt độ và thời gian sấy màn.</li>
+    <li>Đế âm vuông 82 × 82 × 50 và chữ nhật 106 × 65 × 45 là mẫu tham chiếu, lòng đế là ước lượng. Đo hộp thật trước khi mua.</li>
+    <li>Bộ nguồn 5 V, chân giắc nguồn lưng và vít tường chưa chốt. 220 V không đi vào hộp in. Việc điện 220 V do thợ điện làm.</li>
+    <li>Màn LumioFlasher vẽ theo phần mềm thật, tiến độ chạy nhanh hơn thật. Khi nạp ROM hãy theo hướng dẫn chính thức.</li>
+    <li>Máy in, laptop, PC, bàn nâng hạ, dàn pin, biến tần, pin lưu trữ và tủ điện là hình minh họa, không phải sơ đồ đấu dây. Phần mềm trên màn chỉ chạy trong cảnh, không nối với máy thật.</li>
+    <li>Lumio nối với Home Assistant qua mạng trong nhà, ghép bằng mã 6 số. Tia sáng khi điều khiển là phần thêm cho dễ nhìn.</li>
+    <li>Gió, lá và cỏ tính theo vật lý rút gọn, đủ để nhìn như thật, không phải bài tính khí động.</li>
+  </ul>
+  <p class="nho">Bàn tay: WebXR Input Profiles, © 2019 Amazon (MIT). Mẫu đồ đạc và ảnh vật liệu: Poly Haven, ambientCG (CC0). Dựng hình: three.js (MIT). Âm thanh: tự tổng hợp trong trang, không dùng bản thu. Chữ: Be Vietnam Pro (OFL).</p>
+  <div class="chon" id="hinh" role="group" aria-label="Chất lượng hình"><span>Chất lượng hình</span><button data-hinh="td">Tự động</button><button data-hinh="nhe">Nhẹ</button><button data-hinh="cao">Cao</button></div>
+  <p><a href="/tham-quan/">Về trang giới thiệu Lumio</a></p>
+  <form method="dialog"><button>Đóng</button></form>
+</dialog>
+
+<div id="tai"><div><h1>Lumio trong nhà</h1><p id="tai-chu">Đang tải căn nhà</p><div id="tai-vach"><i></i></div><a href="/tham-quan/">Về trang giới thiệu</a></div></div>
+<script type="module" src="nha.js?v=37c8e522"></script>
+</body>
+</html>

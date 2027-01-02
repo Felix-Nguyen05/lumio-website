@@ -26,10 +26,10 @@
 <link rel="icon" href="/anh/icon-192.png" sizes="192x192" type="image/png">
 <link rel="icon" href="/anh/icon-lumio.svg" sizes="any" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/anh/icon-180.png">
-<link rel="stylesheet" href="/site.css?v=cb52a0c5">
+<link rel="stylesheet" href="/site.css?v=3a811d93">
 <script src="/chung.js?v=90329170" defer></script>
 <script src="/tro-ly.js?v=06170ba3" defer></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumio", "item": "https://lumio.felixnguyen.tech/en/"}, {"@type": "ListItem", "position": 2, "name": "Skill for AI agents", "item": "https://lumio.felixnguyen.tech/en/ai-assistant/"}]}, {"@id": "https://lumio.felixnguyen.tech/tro-ly-ai/#app", "name": "Lumio HA Support", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows, macOS, Linux", "downloadUrl": "https://github.com/Felix-Nguyen05/lumio-ha/raw/main/skills/lumio.zip", "description": "Skill for AI agents that checks and fixes Home Assistant and asks before changing anything", "screenshot": "https://lumio.felixnguyen.tech/anh/sk-kiem-en.webp", "@type": "SoftwareApplication", "url": "https://lumio.felixnguyen.tech/en/ai-assistant/", "inLanguage": ["vi", "en"], "author": {"@id": "https://lumio.felixnguyen.tech/#felix"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "VND"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumio", "item": "https://lumio.felixnguyen.tech/en/"}, {"@type": "ListItem", "position": 2, "name": "Skill for AI agents", "item": "https://lumio.felixnguyen.tech/en/ai-assistant/"}]}, {"@type": "SoftwareApplication", "@id": "https://lumio.felixnguyen.tech/tro-ly-ai/#app", "name": "Lumio HA Support", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows, macOS, Linux", "downloadUrl": "https://github.com/Felix-Nguyen05/lumio-ha/raw/main/skills/lumio.zip", "description": "Skill for AI agents that checks and fixes Home Assistant and asks before changing anything", "screenshot": "https://lumio.felixnguyen.tech/anh/sk-kiem-en.webp", "url": "https://lumio.felixnguyen.tech/en/ai-assistant/", "inLanguage": ["vi", "en"], "author": {"@id": "https://lumio.felixnguyen.tech/#felix"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "VND"}}]}</script>
 </head>
 <body class="sk">
 <a class="nhay" href="#chinh">Skip to content</a>
@@ -39,7 +39,7 @@
  <a class="tieng rong" href="/may/">My panels</a>
  <a class="tieng rong" href="/tro-ly-ai/" hreflang="vi" lang="vi">Tiếng Việt</a>
  <a class="nut nuttai" href="/en/#tai">Download</a>
- <details class="menu"><summary>Menu</summary><div><a href="/en/lumioflasher/">LumioFlasher: install Lumio</a><a href="/en/home-assistant/">Home Assistant integration</a><a href="/en/guides/">Guides for every feature</a><a href="/en/ai-assistant/">Skill for AI agents</a><a href="/en/#theme">Themes and screensavers</a><a href="/en/supported-devices/">Supported devices</a><a href="/en/#vo">Wall case</a><a href="/en/whats-new/">What’s new</a><a href="/en/#hoi">Questions</a><a href="/may/">My panels</a><a href="/tro-ly-ai/" hreflang="vi" lang="vi">Tiếng Việt</a></div></details>
+ <details class="menu"><summary>Menu</summary><div><a href="/en/lumioflasher/">LumioFlasher: install Lumio</a><a href="/en/home-assistant/">Home Assistant integration</a><a href="/en/guides/">Guides for every feature</a><a href="/en/ai-assistant/">Skill for AI agents</a><a href="/en/#theme">Themes and screensavers</a><a href="/en/smart-home-tour/">3D smart home tour</a><a href="/en/supported-devices/">Supported devices</a><a href="/en/#vo">Wall case</a><a href="/en/whats-new/">What’s new</a><a href="/en/#hoi">Questions</a><a href="/may/">My panels</a><a href="/tro-ly-ai/" hreflang="vi" lang="vi">Tiếng Việt</a></div></details>
 </header>
 <main id="chinh">
 
@@ -199,7 +199,7 @@
   <div><dt>No ADB on the computer</dt><dd>The AI downloads Google’s own version after you agree and keeps it in its own folder. It needs no administrator rights and can be removed.</dd></div>
   <div><dt>What it never does</dt><dd>It never installs firmware, wipes data, or adds or removes apps on the panel. Firmware is the job of <a href="/en/lumioflasher/">LumioFlasher</a>.</dd></div>
  </dl>
- <p class="ban">Needs skill 1.2.0 or later. Tried on a Linux computer with Lumio 1.2.0 in a virtual machine. Not yet tried from start to end with a real panel, Windows or macOS.</p>
+ <p class="ban">Needs skill 1.2.0 or later. Reading the state and taking a picture of the screen were tried on a real P1 (4G) Ver 1 with Lumio 1.2.1, on Windows 11. Copying pictures, typing and restarting were tried in an emulator only. Not tried yet: a real V1s, macOS, entering the PIN on the panel.</p>
 </section>
 
 <section class="rieng skquyen" aria-labelledby="t-quyen">
@@ -234,7 +234,7 @@
  <nav aria-label="Footer">
   <div><h2>Downloads</h2><a href="/en/lumioflasher/">LumioFlasher for Windows</a><a href="https://github.com/Felix-Nguyen05/lumio-ha/releases/latest/download/lumio_panel.zip">Home Assistant integration (ZIP)</a><a href="/en/ai-assistant/">Skill for AI agents</a><a href="/en/lumioflasher/#rom">Lumio 1.2.1 ROM</a></div>
   <div><h2>Guides</h2><a href="/en/lumioflasher/#nap">Install Lumio</a><a href="/en/home-assistant/">Set up Home Assistant</a><a href="/en/guides/">Use every feature</a><a href="/en/home-network/">Separate Wi-Fi</a><a href="/en/#cap-nhat">Update to a new version</a><a href="/en/#hoi">Questions</a></div>
-  <div><h2>Lumio</h2><a href="/en/whats-new/">Release history</a><a href="/en/#thu">Try the interface</a><a href="/en/supported-devices/">Supported devices</a><a href="/en/#vo">Wall case</a><a href="/may/">My panels</a></div>
+  <div><h2>Lumio</h2><a href="/en/whats-new/">Release history</a><a href="/en/smart-home-tour/">3D smart home tour</a><a href="/en/#thu">Try the interface</a><a href="/en/supported-devices/">Supported devices</a><a href="/en/#vo">Wall case</a><a href="/may/">My panels</a></div>
   <div><h2>Contact</h2><a href="https://felixnguyen.tech/en/lumio-feedback/">Report a problem</a><a href="https://felixnguyen.tech/">Felix Nguyễn</a><a href="https://github.com/Felix-Nguyen05">GitHub</a><a href="/en/privacy/">Privacy</a></div>
  </nav>
  <p>Lumio is an independent project. Sunmi, Home Assistant and the brand names on this site belong to their respective owners.</p>

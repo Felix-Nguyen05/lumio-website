@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self' blob:; font-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types lumio">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>3D Smart Home Tour with Home Assistant Panels | Lumio</title>
+<meta name="description" content="Walk through a 3D smart home with a Lumio panel on the wall. Switch lights, draw curtains, open the gate, then see the panel built and mounted. No install.">
+<link rel="canonical" href="https://lumio.felixnguyen.tech/en/smart-home-tour/">
+<link rel="alternate" hreflang="vi" href="https://lumio.felixnguyen.tech/tham-quan/">
+<link rel="alternate" hreflang="en" href="https://lumio.felixnguyen.tech/en/smart-home-tour/">
+<link rel="alternate" hreflang="x-default" href="https://lumio.felixnguyen.tech/tham-quan/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lumio">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Tour a smart home with Lumio, in 3D">
+<meta property="og:description" content="Walk from room to room, tap the panel on the wall and watch the house respond.">
+<meta property="og:url" content="https://lumio.felixnguyen.tech/en/smart-home-tour/">
+<meta property="og:image" content="https://lumio.felixnguyen.tech/anh/link-tham-quan-en-2.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="A 3D smart home at dusk with its lights on">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0e1014" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f4f1">
+<link rel="icon" href="/anh/icon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="/anh/icon-96.png" sizes="96x96" type="image/png">
+<link rel="icon" href="/anh/icon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="/anh/icon-lumio.svg" sizes="any" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/anh/icon-180.png">
+<link rel="preload" href="/phong/lumio-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" as="image" href="/anh/nha-thong-minh-hoang-hon-1600.webp" imagesrcset="/anh/nha-thong-minh-hoang-hon-800.webp 800w, /anh/nha-thong-minh-hoang-hon-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
+<link rel="stylesheet" href="/site.css?v=3a811d93">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://lumio.felixnguyen.tech/#felix", "name": "Felix Nguyễn", "url": "https://felixnguyen.tech/", "sameAs": ["https://github.com/Felix-Nguyen05"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumio", "item": "https://lumio.felixnguyen.tech/en/"}, {"@type": "ListItem", "position": 2, "name": "3D smart home tour", "item": "https://lumio.felixnguyen.tech/en/smart-home-tour/"}]}, {"@type": "WebApplication", "@id": "https://lumio.felixnguyen.tech/tham-quan/#app", "name": "Lumio smart home tour", "applicationCategory": "MultimediaApplication", "operatingSystem": "Web", "browserRequirements": "WebGL 2", "description": "A 3D smart home in the browser: walk the rooms, control devices, watch a Lumio panel being built", "screenshot": "https://lumio.felixnguyen.tech/anh/nha-thong-minh-hoang-hon-1600.webp", "url": "https://lumio.felixnguyen.tech/en/smart-home-tour/", "inLanguage": ["vi", "en"], "author": {"@id": "https://lumio.felixnguyen.tech/#felix"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "VND"}}, {"@type": "FAQPage", "@id": "https://lumio.felixnguyen.tech/en/smart-home-tour/#hoi", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Do I need to install anything to see the 3D house?", "acceptedAnswer": {"@type": "Answer", "text": "No. It runs in a recent Chrome, Edge, Firefox or Safari on a computer, tablet or phone. If the browser is too old for WebGL 2, the page tells you so."}}, {"@type": "Question", "name": "What if it runs slowly on my phone?", "acceptedAnswer": {"@type": "Answer", "text": "Tap the ? in the corner and set Chất lượng hình (picture quality) to Nhẹ (light). Closing other tabs and apps helps too. On a computer with a graphics card, pick Cao (high) for the best picture."}}, {"@type": "Question", "name": "Will anything I tap affect my real home?", "acceptedAnswer": {"@type": "Answer", "text": "No. Every device here is a sample that lives only on this page. It asks for no account and does not connect to your Home Assistant."}}, {"@type": "Question", "name": "Does the page record my voice?", "acceptedAnswer": {"@type": "Answer", "text": "Lumio does not record or store it. If you tap the microphone, your browser turns speech into text, and some browsers send the audio to their maker to do that. Type the command if you would rather not."}}, {"@type": "Question", "name": "Does a real Lumio panel control things like this?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, for devices you have in Home Assistant: lights, curtains, air conditioners, fans, locks, speakers and TVs. The scene redraws the real interface, so small details may differ from the released version."}}]}]}</script>
+</head>
+<body class="sk fl tq">
+<a class="nhay" href="#chinh">Skip to content</a>
+<header class="dau">
+ <a class="logo" href="/en/"><img src="/anh/mark.svg" alt="" width="34" height="36"><img src="/anh/wordmark.svg" alt="Lumio" width="140" height="30"></a>
+ <nav aria-label="Main"><a href="/en/lumioflasher/">LumioFlasher</a><a href="/en/home-assistant/">Home Assistant</a><a href="/en/guides/">Guides</a><a href="/en/ai-assistant/">AI skill</a><a href="/en/whats-new/">What’s new</a></nav>
+ <a class="tieng rong" href="/may/">My panels</a>
+ <a class="tieng rong" href="/tham-quan/" hreflang="vi" lang="vi">Tiếng Việt</a>
+ <a class="nut nuttai" href="/en/#tai">Download</a>
+ <details class="menu"><summary>Menu</summary><div><a href="/en/lumioflasher/">LumioFlasher: install Lumio</a><a href="/en/home-assistant/">Home Assistant integration</a><a href="/en/guides/">Guides for every feature</a><a href="/en/ai-assistant/">Skill for AI agents</a><a href="/en/#theme">Themes and screensavers</a><a href="/en/smart-home-tour/">3D smart home tour</a><a href="/en/supported-devices/">Supported devices</a><a href="/en/#vo">Wall case</a><a href="/en/whats-new/">What’s new</a><a href="/en/#hoi">Questions</a><a href="/may/">My panels</a><a href="/tham-quan/" hreflang="vi" lang="vi">Tiếng Việt</a></div></details>
+</header>
+<main id="chinh">
+
+<section class="tqmo">
+ <img src="/anh/nha-thong-minh-hoang-hon-800.webp" srcset="/anh/nha-thong-minh-hoang-hon-800.webp 800w, /anh/nha-thong-minh-hoang-hon-1600.webp 1600w" sizes="100vw" width="1600" height="900" fetchpriority="high" alt="A two-storey smart home at dusk with the indoor and garden lights on">
+ <div class="loi">
+  <h1>Tour a Lumio smart home in 3D</h1>
+  <p>Walk in through the gate, tap the panel on the wall and watch the lights, curtains and air conditioning respond. It runs in your browser, nothing to install.</p>
+  <p class="hang"><a class="nut nutto" href="/demo/nha/">Step inside</a><a class="nut vienn" href="#phan">Choose a part</a></p>
+  <p class="ban">The first visit downloads about 16 MB, so Wi-Fi is best. Labels inside the house are in Vietnamese.</p>
+ </div>
+</section>
+
+<section class="tqphong" aria-labelledby="t-phong">
+ <h2 id="t-phong">Walk from room to room</h2>
+ <p class="gt">Press play for a walk through the whole house, about a minute and a half. Stop anywhere, choose Tự đi (walk freely) and look around.</p>
+ <ul>
+  <li><img src="/anh/nha-san-vuon-800.webp" srcset="/anh/nha-san-vuon-800.webp 800w, /anh/nha-san-vuon-1600.webp 1600w" sizes="(max-width: 45rem) 100vw, 50vw" width="1600" height="900" loading="lazy" alt="The garden, pool and two-storey house with solar panels, seen from above"><h3>The garden</h3><p>The gate opens as you arrive, and the path lights come on at dusk.</p></li>
+  <li><img src="/anh/nha-phong-khach-800.webp" srcset="/anh/nha-phong-khach-800.webp 800w, /anh/nha-phong-khach-1600.webp 1600w" sizes="(max-width: 45rem) 100vw, 50vw" width="1600" height="900" loading="lazy" alt="The living room by day, with glass doors to the garden"><h3>The living room</h3><p>Air conditioning, TV, curtains, fan, speaker and lights, all on one panel.</p></li>
+  <li><img src="/anh/nha-bep-800.webp" srcset="/anh/nha-bep-800.webp 800w, /anh/nha-bep-1600.webp 1600w" sizes="(max-width: 45rem) 100vw, 50vw" width="1600" height="900" loading="lazy" alt="An open kitchen with a wooden dining table and pendant lights"><h3>Kitchen and dining</h3><p>Kitchen lights and pendants share one group, so one tap lights both.</p></li>
+  <li><img src="/anh/nha-phong-may-home-assistant-800.webp" srcset="/anh/nha-phong-may-home-assistant-800.webp 800w, /anh/nha-phong-may-home-assistant-1600.webp 1600w" sizes="(max-width: 45rem) 100vw, 50vw" width="1600" height="900" loading="lazy" alt="A Home Assistant server rack and a storage box on a wooden cabinet"><h3>The server room</h3><p>Where Home Assistant, the backup battery and the storage live.</p></li>
+ </ul>
+</section>
+
+<section class="tqphan" id="phan" aria-labelledby="t-phan">
+ <h2 id="t-phan">Eight things to try yourself</h2>
+ <p class="gt">Each one opens right at that spot in the house.</p>
+ <ul>
+  <li><a href="/demo/nha/#dk"><img src="/anh/nha-man-lumio-800.webp" srcset="/anh/nha-man-lumio-800.webp 800w, /anh/nha-man-lumio-1600.webp 1600w" sizes="(max-width: 45rem) 100vw, (max-width: 75rem) 50vw, 25vw" width="1600" height="900" loading="lazy" alt="A Lumio panel on the living room wall at dusk"><b>Tap the Lumio panel</b><span>Each card commands a device in the house. Lights, curtains and the gate respond right away.</span></a></li>
+  <li><a href="/demo/nha/#dt"><img src="/anh/nha-dien-thoai-800.webp" srcset="/anh/nha-dien-thoai-800.webp 800w, /anh/nha-dien-thoai-1600.webp 1600w" sizes="(max-width: 45rem) 100vw, (max-width: 75rem) 50vw, 25vw" width="1600" height="900" loading="lazy" alt="A hand holding a phone that controls the house"><b>Use your phone</b><span>Type or say a command in Vietnamese. The panel on the wall follows.</span></a></li>
+  <li><a href="/demo/nha/#bay"><img src="/anh/nha-mai-pin-800.webp" srcset="/anh/nha-mai-pin-800.webp 800w, /anh/nha-mai-pin-1600.webp 1600w" sizes="(max-width: 45rem) 100vw, (max-width: 75rem) 50vw, 25vw" width="1600" height="900" loading="lazy" alt="Solar panels on the roof"><b>Fly around the house</b><span>A drone view over the garden, up to 12 solar panels, then down to the inverter and battery.</span></a></li>
+  <li><a href="/demo/nha/#mt"><img src="/anh/nha-laptop-nap-rom-800.webp" srcset="/anh/nha-laptop-nap-rom-800.webp 800w, /anh/nha-laptop-nap-rom-1600.webp 1600w" sizes="(max-width: 45rem) 100vw, (max-width: 75rem) 50vw, 25vw" width="1600" height="900" loading="lazy" alt="A laptop running LumioFlasher on the workbench"><b>Practise the install</b><span>Plug in the cable and click through LumioFlasher with no risk to a real device.</span></a></li>
+  <li><a href="/demo/nha/#thao"><img src="/anh/nha-thao-v1s-800.webp" srcset="/anh/nha-thao-v1s-800.webp 800w, /anh/nha-thao-v1s-1600.webp 1600w" sizes="(max-width: 45rem) 100vw, (max-width: 75rem) 50vw, 25vw" width="1600" height="900" loading="lazy" alt="An open Sunmi V1s showing its board and printer"><b>Take a Sunmi V1s apart</b><span>23 steps to remove the screen, board, camera, speaker and microphone.</span></a></li>
+  <li><a href="/demo/nha/#ban"><img src="/anh/nha-lap-tren-ban-800.webp" srcset="/anh/nha-lap-tren-ban-800.webp 800w, /anh/nha-lap-tren-ban-1600.webp 1600w" sizes="(max-width: 45rem) 100vw, (max-width: 75rem) 50vw, 25vw" width="1600" height="900" loading="lazy" alt="A screwdriver fixing the board into the white Lumio frame"><b>Build the Lumio case</b><span>29 steps on the bench, with a cutaway of every screw.</span></a></li>
+  <li><a href="/demo/nha/#tuong"><img src="/anh/nha-gan-tuong-800.webp" srcset="/anh/nha-gan-tuong-800.webp 800w, /anh/nha-gan-tuong-1600.webp 1600w" sizes="(max-width: 45rem) 100vw, (max-width: 75rem) 50vw, 25vw" width="1600" height="900" loading="lazy" alt="The wall base being screwed to the wall box"><b>Mount it on the wall</b><span>10 steps, from marking the wall to first start. Choose a square or rectangular wall box.</span></a></li>
+  <li><a href="/demo/nha/#lk"><img src="/anh/nha-linh-kien-800.webp" srcset="/anh/nha-linh-kien-800.webp 800w, /anh/nha-linh-kien-1600.webp 1600w" sizes="(max-width: 45rem) 100vw, (max-width: 75rem) 50vw, 25vw" width="1600" height="900" loading="lazy" alt="Screen, frame, board and back cover pulled apart in layers"><b>See every part</b><span>Pull the panel into layers and tap a part to see where it goes and what it does.</span></a></li>
+ </ul>
+</section>
+
+<section class="skcan" aria-labelledby="t-di">
+ <h2 id="t-di">How to get around</h2>
+ <dl>
+  <div><dt>On a computer</dt><dd>Drag to look around. Choose Tự đi, then use W A S D or the arrow keys and hold Shift to go faster. Doors open as you come close.</dd></div>
+  <div><dt>On a phone or tablet</dt><dd>Swipe to look, pinch to zoom, hold the arrow buttons to walk. Turn the device sideways for a wider view.</dd></div>
+  <div><dt>Day, dusk, night</dt><dd>Switch the time of day at the top to see the house light up. Choose Bật tiếng to hear the chime, the curtains and the birds outside.</dd></div>
+ </dl>
+</section>
+
+<section class="rieng" aria-labelledby="t-that">
+ <h2 id="t-that">What is real and what is for show</h2>
+ <div class="hai">
+  <div><h3>Based on the real thing</h3><p>The Lumio case and its parts come from the drawings used for printing. The panel follows the real interface. The steps follow Lumio’s own assembly guide.</p></div>
+  <div><h3>For illustration</h3><p>The house, furniture, energy figures and wiring are made up. The Sunmi V1s is modelled from photos, so some sizes are estimates. Do not wire anything from this scene: leave mains power to an electrician.</p></div>
+ </div>
+</section>
+
+<section class="hoi" id="hoi" aria-labelledby="t-hoi">
+ <h2 id="t-hoi">Questions</h2>
+ <div><details><summary>Do I need to install anything to see the 3D house?</summary><p>No. It runs in a recent Chrome, Edge, Firefox or Safari on a computer, tablet or phone. If the browser is too old for WebGL 2, the page tells you so.</p></details><details><summary>What if it runs slowly on my phone?</summary><p>Tap the ? in the corner and set Chất lượng hình (picture quality) to Nhẹ (light). Closing other tabs and apps helps too. On a computer with a graphics card, pick Cao (high) for the best picture.</p></details><details><summary>Will anything I tap affect my real home?</summary><p>No. Every device here is a sample that lives only on this page. It asks for no account and does not connect to your Home Assistant.</p></details><details><summary>Does the page record my voice?</summary><p>Lumio does not record or store it. If you tap the microphone, your browser turns speech into text, and some browsers send the audio to their maker to do that. Type the command if you would rather not.</p></details><details><summary>Does a real Lumio panel control things like this?</summary><p>Yes, for devices you have in Home Assistant: lights, curtains, air conditioners, fans, locks, speakers and TVs. The scene redraws the real interface, so small details may differ from the released version.</p></details></div>
+</section>
+
+<section class="tqcuoi" aria-labelledby="t-cuoi">
+ <h2 id="t-cuoi">Want this on your own wall?</h2>
+ <p>Lumio runs on the Sunmi V1s and P1 (4G) and connects to the Home Assistant you already have.</p>
+ <p class="hang"><a class="nut" href="/en/supported-devices/">See supported devices</a><a class="nut vienn" href="/en/lumioflasher/">How to install</a></p>
+</section>
+</main>
+<footer class="chan">
+ <nav aria-label="Footer">
+  <div><h2>Downloads</h2><a href="/en/lumioflasher/">LumioFlasher for Windows</a><a href="https://github.com/Felix-Nguyen05/lumio-ha/releases/latest/download/lumio_panel.zip">Home Assistant integration (ZIP)</a><a href="/en/ai-assistant/">Skill for AI agents</a><a href="/en/lumioflasher/#rom">Lumio 1.2.1 ROM</a></div>
+  <div><h2>Guides</h2><a href="/en/lumioflasher/#nap">Install Lumio</a><a href="/en/home-assistant/">Set up Home Assistant</a><a href="/en/guides/">Use every feature</a><a href="/en/home-network/">Separate Wi-Fi</a><a href="/en/#cap-nhat">Update to a new version</a><a href="/en/#hoi">Questions</a></div>
+  <div><h2>Lumio</h2><a href="/en/whats-new/">Release history</a><a href="/en/smart-home-tour/">3D smart home tour</a><a href="/en/#thu">Try the interface</a><a href="/en/supported-devices/">Supported devices</a><a href="/en/#vo">Wall case</a><a href="/may/">My panels</a></div>
+  <div><h2>Contact</h2><a href="https://felixnguyen.tech/en/lumio-feedback/">Report a problem</a><a href="https://felixnguyen.tech/">Felix Nguyễn</a><a href="https://github.com/Felix-Nguyen05">GitHub</a><a href="/en/privacy/">Privacy</a></div>
+ </nav>
+ <p>Lumio is an independent project. Sunmi, Home Assistant and the brand names on this site belong to their respective owners.</p>
+</footer>
+</body>
+</html>
